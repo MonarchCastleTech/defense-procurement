@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-11-29T20:48:49.975218+00:00",
+    "generated": "2026-11-30T08:53:37.479845+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 17.4,
-    "raw_score": 17.4,
+    "score": 17.7,
+    "raw_score": 17.7,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Defense procurement acceleration pressure is baseline at 17.4/100.",
+    "headline": "Defense procurement acceleration pressure is baseline at 17.7/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
@@ -26,12 +26,82 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 583,
-      "current_14d_weekly_equivalent": 37.0,
-      "baseline_weekly_median": 42.0,
-      "anomaly_z": -1.69,
+      "coverage": 589,
+      "current_14d_weekly_equivalent": 33.0,
+      "baseline_weekly_median": 40.5,
+      "anomaly_z": -1.45,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "id": "829131-2026",
+          "date": "2026-11-30",
+          "title": "Germany – Military vehicles and associated parts – 6003022136-BAAINBw E2.3Y_E23Y003267",
+          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+          "country": "DEU",
+          "cpv": [
+            "35400000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/829131-2026"
+        },
+        {
+          "id": "830960-2026",
+          "date": "2026-11-30",
+          "title": "Germany – Military electronic systems – Kauf: Abwehr von weitreichenden One-Way-Effectors mit Hubschraubern (VA965)",
+          "buyer": "Planungsamt der Bundeswehr Referat I 1 (4)",
+          "country": "DEU",
+          "cpv": [
+            "35700000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/830960-2026"
+        },
+        {
+          "id": "829751-2026",
+          "date": "2026-11-30",
+          "title": "Slovenia – Ammunition – Naboji 9 x 19 mm",
+          "buyer": "MINISTRSTVO ZA OBRAMBO",
+          "country": "SVN",
+          "cpv": [
+            "35330000",
+            "35331000",
+            "35331500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/829751-2026"
+        },
+        {
+          "id": "828217-2026",
+          "date": "2026-11-30",
+          "title": "Ireland – IT services: consulting, software development, Internet and support – Provision of Market Intelligence Services to Support the Operation of Ireland’s Foreign Investment Screening Mechanism",
+          "buyer": "The Department of Enterprise Tourism and Employment",
+          "country": "IRL",
+          "cpv": [
+            "72000000",
+            "35721000",
+            "79000000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/828217-2026"
+        },
+        {
+          "id": "828779-2026",
+          "date": "2026-11-30",
+          "title": "Netherlands – Parts for military aerospace equipment – Spare parts & training MAAS",
+          "buyer": "Ministerie van Defensie",
+          "country": "NLD",
+          "cpv": [
+            "35640000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/828779-2026"
+        },
+        {
+          "id": "830605-2026",
+          "date": "2026-11-30",
+          "title": "Poland – Electronic intelligence system – Zakup systemu detekcji i neutralizacji Bezzałogowych Statków Powietrznych dla PGE GiEK S.A. Oddział: KWB, ELB, KWT, ELT oraz ELO",
+          "buyer": "PGE GÓRNICTWO I ENERGETYKA KONWENCJONALNA SPÓŁKA AKCYJNA",
+          "country": "POL",
+          "cpv": [
+            "35721000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/830605-2026"
+        },
         {
           "id": "827889-2026",
           "date": "2026-11-27",
@@ -157,81 +227,9 @@
             "35422000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/820380-2026"
-        },
-        {
-          "id": "819821-2026",
-          "date": "2026-11-25",
-          "title": "Poland – Explosives – Dostawa materiałów wybuchowych, środków inicjujących wybuch, środków pozoracji oraz materiałów eksploatacyjnych na potrzeby realizacji szkoleń przez CSSG w Kętrzynie oraz na potrzeby W-MOSG",
-          "buyer": "WARMIŃSKO-MAZURSKI ODDZIAŁ STRAŻY GRANICZNEJ im. gen. bryg. Stefana Pasławskiego",
-          "country": "POL",
-          "cpv": [
-            "24600000",
-            "24615000",
-            "24612200",
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/819821-2026"
-        },
-        {
-          "id": "819333-2026",
-          "date": "2026-11-25",
-          "title": "Estonia – Communications equipment – Kõrvaklapid ja rääkimislülitid",
-          "buyer": "Riigi Kaitseinvesteeringute Keskus",
-          "country": "EST",
-          "cpv": [
-            "32570000",
-            "35422000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/819333-2026"
-        },
-        {
-          "id": "817910-2026",
-          "date": "2026-11-25",
-          "title": "Spain – Military electronic systems – 20266369 Adquisición de un entrenador cognitivo",
-          "buyer": "Dirección de Adquisiciones del Mando de Apoyo Logístico del Ejército del Aire y del Espacio",
-          "country": "ESP",
-          "cpv": [
-            "35700000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/817910-2026"
-        },
-        {
-          "id": "818604-2026",
-          "date": "2026-11-25",
-          "title": "Spain – Ammunition for firearms and warfare – Suministro de munición de calibre .338",
-          "buyer": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
-          "country": "ESP",
-          "cpv": [
-            "35331000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/818604-2026"
-        },
-        {
-          "id": "819844-2026",
-          "date": "2026-11-25",
-          "title": "Netherlands – Unmanned aerial vehicles – Unmanned Aircraft Systems (UAS)",
-          "buyer": "Belastingdienst, IUC Belastingdienst",
-          "country": "NLD",
-          "cpv": [
-            "35613000",
-            "34711200",
-            "50211000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/819844-2026"
-        },
-        {
-          "id": "820117-2026",
-          "date": "2026-11-25",
-          "title": "Sweden – Machine guns – Prototype M230LF Dual Feed",
-          "buyer": "FMV",
-          "country": "SWE",
-          "cpv": [
-            "35321300"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/820117-2026"
         }
       ],
-      "source_collected_at": "2026-11-29T20:48:49.975218+00:00"
+      "source_collected_at": "2026-11-30T08:53:37.479845+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -242,8 +240,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 17,
-      "freshness_factor": 0.86,
+      "reporting_lag_days": 18,
+      "freshness_factor": 0.85,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -263,6 +261,15 @@
           "agency": "Department of the Air Force",
           "description": "USCG AVIATION TRAINING CENTER (ATC) GROUND SUPPORT EQUIPMENT (GSE) MAINTENANCE, MOBILE, AL",
           "naics": "336411"
+        },
+        {
+          "date": "2026-08-27",
+          "award_id": "SPE4A726PG031",
+          "recipient": "LIGHTNING DIVERSION SYSTEMS, LLC",
+          "amount": 9295.39,
+          "agency": "Defense Logistics Agency",
+          "description": "8512335372!LIGHTING DIVERTER",
+          "naics": "336413"
         },
         {
           "date": "2026-08-27",
@@ -407,30 +414,21 @@
           "agency": "Defense Logistics Agency",
           "description": "8512323700!MOULAGE SET,WAR WOUNDS",
           "naics": "336413"
-        },
-        {
-          "date": "2026-08-20",
-          "award_id": "W58RGZ14C0018",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 0.0,
-          "agency": "Department of the Army",
-          "description": "TO RESOLVE CDR CN189742, NEW FUNDING IS NEEDED TO PAY THE INVOICE.",
-          "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-11-29T20:48:49.975218+00:00"
+      "source_collected_at": "2026-11-30T08:53:37.479845+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 40.6,
+      "score": 42.5,
       "status": "WATCH",
       "weight": 0.2,
       "available": true,
       "retained": false,
       "coverage": 69,
       "current_14d_weekly_equivalent": 14.5,
-      "baseline_weekly_median": 5.0,
-      "anomaly_z": 1.28,
+      "baseline_weekly_median": 5.5,
+      "anomaly_z": 1.52,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
         {
@@ -578,7 +576,7 @@
           "age": 25
         }
       ],
-      "source_collected_at": "2026-11-29T20:48:49.975218+00:00"
+      "source_collected_at": "2026-11-30T08:53:37.479845+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -601,7 +599,7 @@
           "abstract": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
         }
       ],
-      "source_collected_at": "2026-11-29T20:48:49.975218+00:00"
+      "source_collected_at": "2026-11-30T08:53:37.479845+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -634,15 +632,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-11-29T20:48:49.975218+00:00"
+      "source_collected_at": "2026-11-30T08:53:37.479845+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-01T22:16:01.289528+00:00",
-      "score": 24.4,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-02T06:39:46.850575+00:00",
       "score": 16.9,
@@ -936,6 +929,11 @@
     {
       "generated": "2026-11-29T20:48:49.975218+00:00",
       "score": 17.4,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-11-30T08:53:37.479845+00:00",
+      "score": 17.7,
       "status": "BASELINE"
     }
   ],
