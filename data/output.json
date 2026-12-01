@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-11-30T08:53:37.479845+00:00",
+    "generated": "2026-12-01T02:58:08.182838+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -26,12 +26,138 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 589,
-      "current_14d_weekly_equivalent": 33.0,
-      "baseline_weekly_median": 40.5,
-      "anomaly_z": -1.45,
+      "coverage": 579,
+      "current_14d_weekly_equivalent": 32.5,
+      "baseline_weekly_median": 41.5,
+      "anomaly_z": -1.73,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "id": "834616-2026",
+          "date": "2026-12-01",
+          "title": "Poland – Military vehicles and associated parts – DOSTAWA POJAZDÓW WOJSKOWYCH (INTERWENCYJNYCH) DLA ŻW - zadanie nr 2",
+          "buyer": "ODDZIAŁ ZABEZPIECZENIA ŻANDARMERII WOJSKOWEJ",
+          "country": "POL",
+          "cpv": [
+            "35400000",
+            "35412400",
+            "34113000",
+            "34113300"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/834616-2026"
+        },
+        {
+          "id": "834557-2026",
+          "date": "2026-12-01",
+          "title": "Norway – Closed-circuit surveillance system – Breathing and movement sensors (PBS)",
+          "buyer": "Politiets fellestjenester",
+          "country": "NOR",
+          "cpv": [
+            "32235000",
+            "35125000",
+            "35125100",
+            "35125110"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/834557-2026"
+        },
+        {
+          "id": "835011-2026",
+          "date": "2026-12-01",
+          "title": "Spain – Firearms – Suministro RSW para USV.",
+          "buyer": "Intendente de Rota",
+          "country": "ESP",
+          "cpv": [
+            "35320000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/835011-2026"
+        },
+        {
+          "id": "833485-2026",
+          "date": "2026-12-01",
+          "title": "Estonia – Grenades – Käsigranaadid",
+          "buyer": "Riigi Kaitseinvesteeringute Keskus",
+          "country": "EST",
+          "cpv": [
+            "35331300"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/833485-2026"
+        },
+        {
+          "id": "834234-2026",
+          "date": "2026-12-01",
+          "title": "France – Commissioning of heating installations – Maintenance, diagnostic, mise à niveau et exploitation des GTB des bâtiments et des collèges du Département des Pyrénées-Atlantiques",
+          "buyer": "Département des Pyrénées-Atlantiques",
+          "country": "FRA",
+          "cpv": [
+            "50721000",
+            "35710000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/834234-2026"
+        },
+        {
+          "id": "833978-2026",
+          "date": "2026-12-01",
+          "title": "Germany – Ammunition – Rahmenvereinbarung über die Lieferung von Trainingsmunition MEN PTP 2.0",
+          "buyer": "Landespolizeidirektion Saarland",
+          "country": "DEU",
+          "cpv": [
+            "35330000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/833978-2026"
+        },
+        {
+          "id": "834283-2026",
+          "date": "2026-12-01",
+          "title": "Sweden – Unmanned aerial vehicles – UAS, Inspektions-ROV, tillbehör och support",
+          "buyer": "Sjöfartsverket",
+          "country": "SWE",
+          "cpv": [
+            "35613000",
+            "34711200"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/834283-2026"
+        },
+        {
+          "id": "832064-2026",
+          "date": "2026-12-01",
+          "title": "France – Administrative social services – Prestations d'accompagnement renforcé des participants du Plan Local pour l'Insertion et l'Emploi (PLIE) de l'Espace Sud Martinique",
+          "buyer": "Communauté d'Agglomération de l'Espace Sud Martinique (972)",
+          "country": "FRA",
+          "cpv": [
+            "85321000",
+            "35322000",
+            "85322000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/832064-2026"
+        },
+        {
+          "id": "833649-2026",
+          "date": "2026-12-01",
+          "title": "Poland – Road construction works – Projekt i budowa obwodnicy Kołbieli w ciągu drogi krajowej nr 50",
+          "buyer": "Skarb Państwa. Generalny Dyrektor Dróg Krajowych i Autostrad. Prowadzący postępowanie: Generalna Dyrekcja Dróg Krajowych i Autostrad Oddział w Warszawie.",
+          "country": "POL",
+          "cpv": [
+            "45233120",
+            "31527260",
+            "34922100",
+            "35710000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/833649-2026"
+        },
+        {
+          "id": "835165-2026",
+          "date": "2026-12-01",
+          "title": "Poland – Road construction works – Projekt i budowa obwodnicy Kołbieli w ciągu drogi krajowej nr 50",
+          "buyer": "Skarb Państwa. Generalny Dyrektor Dróg Krajowych i Autostrad. Prowadzący postępowanie: Generalna Dyrekcja Dróg Krajowych i Autostrad Oddział w Warszawie.",
+          "country": "POL",
+          "cpv": [
+            "45233120",
+            "31527260",
+            "34922100",
+            "35710000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/835165-2026"
+        },
         {
           "id": "829131-2026",
           "date": "2026-11-30",
@@ -53,19 +179,6 @@
             "35700000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/830960-2026"
-        },
-        {
-          "id": "829751-2026",
-          "date": "2026-11-30",
-          "title": "Slovenia – Ammunition – Naboji 9 x 19 mm",
-          "buyer": "MINISTRSTVO ZA OBRAMBO",
-          "country": "SVN",
-          "cpv": [
-            "35330000",
-            "35331000",
-            "35331500"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/829751-2026"
         },
         {
           "id": "828217-2026",
@@ -92,6 +205,19 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/828779-2026"
         },
         {
+          "id": "829751-2026",
+          "date": "2026-11-30",
+          "title": "Slovenia – Ammunition – Naboji 9 x 19 mm",
+          "buyer": "MINISTRSTVO ZA OBRAMBO",
+          "country": "SVN",
+          "cpv": [
+            "35330000",
+            "35331000",
+            "35331500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/829751-2026"
+        },
+        {
           "id": "830605-2026",
           "date": "2026-11-30",
           "title": "Poland – Electronic intelligence system – Zakup systemu detekcji i neutralizacji Bezzałogowych Statków Powietrznych dla PGE GiEK S.A. Oddział: KWB, ELB, KWT, ELT oraz ELO",
@@ -101,135 +227,9 @@
             "35721000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/830605-2026"
-        },
-        {
-          "id": "827889-2026",
-          "date": "2026-11-27",
-          "title": "Estonia – Ammunition for firearms and warfare – 40mm, 23mm relvade ning 76mm, 40mm ja 23mm laskemoona ostmine koos elutsükli tagamisega",
-          "buyer": "Riigi Kaitseinvesteeringute Keskus",
-          "country": "EST",
-          "cpv": [
-            "35331000",
-            "35320000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/827889-2026"
-        },
-        {
-          "id": "825979-2026",
-          "date": "2026-11-27",
-          "title": "Finland – Structure and mechanical spare parts for military aerospace equipment – Hawk Mk51, Mk51A ja Mk66 -suihkuharjoituskoneiden jarrujen varaosia",
-          "buyer": "Puolustusvoimat",
-          "country": "FIN",
-          "cpv": [
-            "35641000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/825979-2026"
-        },
-        {
-          "id": "825321-2026",
-          "date": "2026-11-27",
-          "title": "Poland – Explosives – Dostawa materiałów wybuchowych, środków inicjujących wybuch, środków pozoracji oraz materiałów eksploatacyjnych na potrzeby realizacji szkoleń przez CSSG w Kętrzynie oraz na potrzeby W-MOSG",
-          "buyer": "WARMIŃSKO-MAZURSKI ODDZIAŁ STRAŻY GRANICZNEJ im. gen. bryg. Stefana Pasławskiego",
-          "country": "POL",
-          "cpv": [
-            "24600000",
-            "24615000",
-            "24612200",
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/825321-2026"
-        },
-        {
-          "id": "820587-2026",
-          "date": "2026-11-26",
-          "title": "Czechia – Firearms – Pistole pro speciální síly s příslušenstvím",
-          "buyer": "Ministerstvo obrany",
-          "country": "CZE",
-          "cpv": [
-            "35320000",
-            "35341000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/820587-2026"
-        },
-        {
-          "id": "821696-2026",
-          "date": "2026-11-26",
-          "title": "Germany – Radar detectors – Rahmenvereinbarung über die Lieferung von mobilen Drohnendetektoren auf Radarbasis, Radar Panel Echo Guard",
-          "buyer": "Freistaat Bayern, vertreten durch das Logistikzentrum der Bayerischen Polizei (LZBP)",
-          "country": "DEU",
-          "cpv": [
-            "35121900",
-            "35722000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/821696-2026"
-        },
-        {
-          "id": "822218-2026",
-          "date": "2026-11-26",
-          "title": "Ireland – Surface surveying services – Drone Surveying Services",
-          "buyer": "Office of Public Works (OPW)",
-          "country": "IRL",
-          "cpv": [
-            "71353000",
-            "34711200",
-            "35613000",
-            "38296000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/822218-2026"
-        },
-        {
-          "id": "820153-2026",
-          "date": "2026-11-25",
-          "title": "France – Police equipment – Fourniture d’équipements et de matériels pour les missions de police de l’environnement",
-          "buyer": "OFFICE FRANCAIS DE LA BIODIVERSITE",
-          "country": "FRA",
-          "cpv": [
-            "35200000",
-            "35341000",
-            "18143000",
-            "35815100"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/820153-2026"
-        },
-        {
-          "id": "817602-2026",
-          "date": "2026-11-25",
-          "title": "Norway – Armoured personnel carriers – Procurement of a framework agreement for the purchase of armoured vehicles",
-          "buyer": "Utenriksdepartementet",
-          "country": "NOR",
-          "cpv": [
-            "35412200",
-            "35000000",
-            "35400000",
-            "35410000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/817602-2026"
-        },
-        {
-          "id": "817872-2026",
-          "date": "2026-11-25",
-          "title": "Lithuania – Rifles – PUSIAU AUTOMATINIS 12 KALIBRO LYGIAVAMZDIS ŠAUTUVAS",
-          "buyer": "GYNYBOS RESURSŲ AGENTŪRA PRIE KAM",
-          "country": "LTU",
-          "cpv": [
-            "35321200"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/817872-2026"
-        },
-        {
-          "id": "820380-2026",
-          "date": "2026-11-25",
-          "title": "Estonia – Communications equipment – RACAL",
-          "buyer": "Riigi Kaitseinvesteeringute Keskus",
-          "country": "EST",
-          "cpv": [
-            "32570000",
-            "35422000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/820380-2026"
         }
       ],
-      "source_collected_at": "2026-11-30T08:53:37.479845+00:00"
+      "source_collected_at": "2026-12-01T02:58:08.182838+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -240,8 +240,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 18,
-      "freshness_factor": 0.85,
+      "reporting_lag_days": 19,
+      "freshness_factor": 0.84,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -416,21 +416,31 @@
           "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-11-30T08:53:37.479845+00:00"
+      "source_collected_at": "2026-12-01T02:58:08.182838+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 42.5,
+      "score": 42.3,
       "status": "WATCH",
       "weight": 0.2,
       "available": true,
       "retained": false,
-      "coverage": 69,
-      "current_14d_weekly_equivalent": 14.5,
-      "baseline_weekly_median": 5.5,
-      "anomaly_z": 1.52,
+      "coverage": 70,
+      "current_14d_weekly_equivalent": 16.0,
+      "baseline_weekly_median": 5.0,
+      "anomaly_z": 1.48,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
+        {
+          "date": "2026-11-30",
+          "title": "How Drones Are Changing Warfare",
+          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2026/11/30/how-drones-are-changing-warfare",
+          "terms": [
+            "drone"
+          ],
+          "weight": 3,
+          "age": 0
+        },
         {
           "date": "2026-11-27",
           "title": "Nato Allies Conduct Drills In Biannual Integrated Air And Missile Defence Exercise Ramstein Legacy",
@@ -439,7 +449,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-11-27",
@@ -449,7 +459,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-11-19",
@@ -460,7 +470,7 @@
             "drone"
           ],
           "weight": 5,
-          "age": 10
+          "age": 11
         },
         {
           "date": "2026-11-19",
@@ -470,7 +480,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 10
+          "age": 11
         },
         {
           "date": "2026-11-19",
@@ -481,7 +491,7 @@
             "drone"
           ],
           "weight": 4,
-          "age": 10
+          "age": 11
         },
         {
           "date": "2026-11-19",
@@ -491,7 +501,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 10
+          "age": 11
         },
         {
           "date": "2026-11-19",
@@ -502,7 +512,7 @@
             "drone"
           ],
           "weight": 4,
-          "age": 10
+          "age": 11
         },
         {
           "date": "2026-11-18",
@@ -512,7 +522,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-11-18",
@@ -522,7 +532,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-11-12",
@@ -532,7 +542,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 17
+          "age": 18
         },
         {
           "date": "2026-11-10",
@@ -542,7 +552,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 19
+          "age": 20
         },
         {
           "date": "2026-11-06",
@@ -552,7 +562,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 23
+          "age": 24
         },
         {
           "date": "2026-11-05",
@@ -563,20 +573,10 @@
             "drone"
           ],
           "weight": 5,
-          "age": 24
-        },
-        {
-          "date": "2026-11-04",
-          "title": "Transatlantic Defence Industrial Cooperation In Action",
-          "url": "https://www.nato.int/en/multimedia/multimedia/audios/2026/07/07/transatlantic-defence-industrial-cooperation-in-action",
-          "terms": [
-            "industrial"
-          ],
-          "weight": 2.5,
           "age": 25
         }
       ],
-      "source_collected_at": "2026-11-30T08:53:37.479845+00:00"
+      "source_collected_at": "2026-12-01T02:58:08.182838+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -599,7 +599,7 @@
           "abstract": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
         }
       ],
-      "source_collected_at": "2026-11-30T08:53:37.479845+00:00"
+      "source_collected_at": "2026-12-01T02:58:08.182838+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -632,15 +632,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-11-30T08:53:37.479845+00:00"
+      "source_collected_at": "2026-12-01T02:58:08.182838+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-02T06:39:46.850575+00:00",
-      "score": 16.9,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-02T21:52:34.891652+00:00",
       "score": 16.9,
@@ -933,6 +928,11 @@
     },
     {
       "generated": "2026-11-30T08:53:37.479845+00:00",
+      "score": 17.7,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-01T02:58:08.182838+00:00",
       "score": 17.7,
       "status": "BASELINE"
     }
