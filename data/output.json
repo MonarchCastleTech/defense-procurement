@@ -1,21 +1,23 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-01T02:58:08.182838+00:00",
-    "mode": "live",
+    "generated": "2026-12-02T03:22:24.816730+00:00",
+    "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–90 days",
     "classification": "procurement-acceleration-screening-not-conflict-probability-or-contract-forecast",
     "coverage": "5/5",
-    "confidence": "HIGH",
-    "source_notes": []
+    "confidence": "MEDIUM",
+    "source_notes": [
+      "eu_notices: retained (HTTPError)"
+    ]
   },
   "warning": {
-    "score": 17.7,
-    "raw_score": 17.7,
+    "score": 18.6,
+    "raw_score": 18.6,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Defense procurement acceleration pressure is baseline at 17.7/100.",
+    "headline": "Defense procurement acceleration pressure is baseline at 18.6/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
@@ -25,7 +27,7 @@
       "status": "WATCH",
       "weight": 0.3,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 579,
       "current_14d_weekly_equivalent": 32.5,
       "baseline_weekly_median": 41.5,
@@ -229,7 +231,8 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/830605-2026"
         }
       ],
-      "source_collected_at": "2026-12-01T02:58:08.182838+00:00"
+      "source_collected_at": "2026-12-01T02:58:08.182838+00:00",
+      "retained_reason": "HTTPError"
     },
     "us_awards": {
       "key": "us_awards",
@@ -240,8 +243,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 19,
-      "freshness_factor": 0.84,
+      "reporting_lag_days": 20,
+      "freshness_factor": 0.83,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -261,6 +264,15 @@
           "agency": "Department of the Air Force",
           "description": "USCG AVIATION TRAINING CENTER (ATC) GROUND SUPPORT EQUIPMENT (GSE) MAINTENANCE, MOBILE, AL",
           "naics": "336411"
+        },
+        {
+          "date": "2026-08-27",
+          "award_id": "SPE7L126F154N",
+          "recipient": "RTP ARMOR, LLC",
+          "amount": 15509.89,
+          "agency": "Defense Logistics Agency",
+          "description": "8512335252!BARREL CONVERSION KIT,RIFLE",
+          "naics": "332994"
         },
         {
           "date": "2026-08-27",
@@ -405,30 +417,21 @@
           "agency": "Department of the Air Force",
           "description": "AFLCMC/WI",
           "naics": "336413"
-        },
-        {
-          "date": "2026-08-20",
-          "award_id": "SPE2DH26V2878",
-          "recipient": "AMERICAN 3B SCIENTIFIC, L.P.",
-          "amount": 2856.0,
-          "agency": "Defense Logistics Agency",
-          "description": "8512323700!MOULAGE SET,WAR WOUNDS",
-          "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-01T02:58:08.182838+00:00"
+      "source_collected_at": "2026-12-02T03:22:24.816730+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 42.3,
+      "score": 39.1,
       "status": "WATCH",
       "weight": 0.2,
       "available": true,
       "retained": false,
       "coverage": 70,
-      "current_14d_weekly_equivalent": 16.0,
-      "baseline_weekly_median": 5.0,
-      "anomaly_z": 1.48,
+      "current_14d_weekly_equivalent": 13.5,
+      "baseline_weekly_median": 7.0,
+      "anomaly_z": 1.1,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
         {
@@ -439,7 +442,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-11-27",
@@ -449,7 +452,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-11-27",
@@ -459,7 +462,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-11-19",
@@ -470,7 +473,7 @@
             "drone"
           ],
           "weight": 5,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-11-19",
@@ -480,7 +483,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-11-19",
@@ -491,7 +494,7 @@
             "drone"
           ],
           "weight": 4,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-11-19",
@@ -501,7 +504,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-11-19",
@@ -512,7 +515,7 @@
             "drone"
           ],
           "weight": 4,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-11-18",
@@ -522,7 +525,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 12
+          "age": 13
         },
         {
           "date": "2026-11-18",
@@ -532,7 +535,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 12
+          "age": 13
         },
         {
           "date": "2026-11-12",
@@ -542,7 +545,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 18
+          "age": 19
         },
         {
           "date": "2026-11-10",
@@ -552,7 +555,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 20
+          "age": 21
         },
         {
           "date": "2026-11-06",
@@ -562,7 +565,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 24
+          "age": 25
         },
         {
           "date": "2026-11-05",
@@ -573,10 +576,10 @@
             "drone"
           ],
           "weight": 5,
-          "age": 25
+          "age": 26
         }
       ],
-      "source_collected_at": "2026-12-01T02:58:08.182838+00:00"
+      "source_collected_at": "2026-12-02T03:22:24.816730+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -599,11 +602,11 @@
           "abstract": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
         }
       ],
-      "source_collected_at": "2026-12-01T02:58:08.182838+00:00"
+      "source_collected_at": "2026-12-02T03:22:24.816730+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
-      "score": 1.4,
+      "score": 16.8,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
@@ -614,9 +617,9 @@
         {
           "id": "PCOPPUSDM",
           "label": "Global copper",
-          "latest_date": "2026-09-01",
-          "latest_value": 14473.06,
-          "change_pct": 0.99,
+          "latest_date": "2026-10-01",
+          "latest_value": 14507.97,
+          "change_pct": 0.24,
           "robust_z": -0.42,
           "score": 0,
           "url": "https://fred.stlouisfed.org/series/PCOPPUSDM"
@@ -624,23 +627,18 @@
         {
           "id": "PNICKUSDM",
           "label": "Global nickel",
-          "latest_date": "2026-09-01",
-          "latest_value": 16323.82,
-          "change_pct": -2.53,
-          "robust_z": -0.58,
-          "score": 3.0,
+          "latest_date": "2026-10-01",
+          "latest_value": 15436.32,
+          "change_pct": -5.28,
+          "robust_z": -1.44,
+          "score": 37.4,
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-01T02:58:08.182838+00:00"
+      "source_collected_at": "2026-12-02T03:22:24.816730+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-02T21:52:34.891652+00:00",
-      "score": 16.9,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-03T07:09:10.454160+00:00",
       "score": 15.3,
@@ -934,6 +932,11 @@
     {
       "generated": "2026-12-01T02:58:08.182838+00:00",
       "score": 17.7,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-02T03:22:24.816730+00:00",
+      "score": 18.6,
       "status": "BASELINE"
     }
   ],
