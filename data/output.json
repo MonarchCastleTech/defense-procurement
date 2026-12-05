@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-04T21:06:55.361220+00:00",
+    "generated": "2026-12-05T08:16:54.500399+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -26,7 +26,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 582,
+      "coverage": 570,
       "current_14d_weekly_equivalent": 38.0,
       "baseline_weekly_median": 42.0,
       "anomaly_z": -1.8,
@@ -215,7 +215,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/839689-2026"
         }
       ],
-      "source_collected_at": "2026-12-04T21:06:55.361220+00:00"
+      "source_collected_at": "2026-12-05T08:16:54.500399+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -226,8 +226,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 22,
-      "freshness_factor": 0.82,
+      "reporting_lag_days": 23,
+      "freshness_factor": 0.81,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -402,7 +402,7 @@
           "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-04T21:06:55.361220+00:00"
+      "source_collected_at": "2026-12-05T08:16:54.500399+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -561,7 +561,7 @@
           "age": 28
         }
       ],
-      "source_collected_at": "2026-12-04T21:06:55.361220+00:00"
+      "source_collected_at": "2026-12-05T08:16:54.500399+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -576,7 +576,7 @@
       "anomaly_z": 0.0,
       "method": "Defense Acquisition Regulations System publication velocity; rules weighted 1.5.",
       "evidence": [],
-      "source_collected_at": "2026-12-04T21:06:55.361220+00:00"
+      "source_collected_at": "2026-12-05T08:16:54.500399+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -609,15 +609,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-04T21:06:55.361220+00:00"
+      "source_collected_at": "2026-12-05T08:16:54.500399+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-04T19:58:26.363633+00:00",
-      "score": 23.1,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-05T07:14:08.814747+00:00",
       "score": 21.8,
@@ -910,6 +905,11 @@
     },
     {
       "generated": "2026-12-04T21:06:55.361220+00:00",
+      "score": 15.2,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-05T08:16:54.500399+00:00",
       "score": 15.2,
       "status": "BASELINE"
     }
