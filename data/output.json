@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-06T08:00:24.431313+00:00",
+    "generated": "2026-12-06T20:50:33.867317+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -215,7 +215,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/839689-2026"
         }
       ],
-      "source_collected_at": "2026-12-06T08:00:24.431313+00:00"
+      "source_collected_at": "2026-12-06T20:50:33.867317+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -402,7 +402,7 @@
           "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-06T08:00:24.431313+00:00"
+      "source_collected_at": "2026-12-06T20:50:33.867317+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -425,7 +425,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-11-30",
@@ -435,7 +435,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 5
+          "age": 6
         },
         {
           "date": "2026-11-27",
@@ -445,7 +445,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 8
+          "age": 9
         },
         {
           "date": "2026-11-27",
@@ -455,7 +455,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 8
+          "age": 9
         },
         {
           "date": "2026-11-19",
@@ -466,7 +466,7 @@
             "drone"
           ],
           "weight": 5,
-          "age": 16
+          "age": 17
         },
         {
           "date": "2026-11-19",
@@ -476,7 +476,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 16
+          "age": 17
         },
         {
           "date": "2026-11-19",
@@ -487,7 +487,7 @@
             "drone"
           ],
           "weight": 4,
-          "age": 16
+          "age": 17
         },
         {
           "date": "2026-11-19",
@@ -497,7 +497,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 16
+          "age": 17
         },
         {
           "date": "2026-11-19",
@@ -508,7 +508,7 @@
             "drone"
           ],
           "weight": 4,
-          "age": 16
+          "age": 17
         },
         {
           "date": "2026-11-18",
@@ -518,7 +518,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 17
+          "age": 18
         },
         {
           "date": "2026-11-18",
@@ -528,7 +528,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 17
+          "age": 18
         },
         {
           "date": "2026-11-12",
@@ -538,7 +538,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 23
+          "age": 24
         },
         {
           "date": "2026-11-10",
@@ -548,7 +548,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 25
+          "age": 26
         },
         {
           "date": "2026-11-06",
@@ -558,10 +558,10 @@
             "drone"
           ],
           "weight": 3,
-          "age": 29
+          "age": 30
         }
       ],
-      "source_collected_at": "2026-12-06T08:00:24.431313+00:00"
+      "source_collected_at": "2026-12-06T20:50:33.867317+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -576,7 +576,7 @@
       "anomaly_z": 0.0,
       "method": "Defense Acquisition Regulations System publication velocity; rules weighted 1.5.",
       "evidence": [],
-      "source_collected_at": "2026-12-06T08:00:24.431313+00:00"
+      "source_collected_at": "2026-12-06T20:50:33.867317+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -609,15 +609,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-06T08:00:24.431313+00:00"
+      "source_collected_at": "2026-12-06T20:50:33.867317+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-06T07:13:53.501998+00:00",
-      "score": 23.3,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-06T19:38:14.082936+00:00",
       "score": 23.3,
@@ -910,6 +905,11 @@
     },
     {
       "generated": "2026-12-06T08:00:24.431313+00:00",
+      "score": 15.2,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-06T20:50:33.867317+00:00",
       "score": 15.2,
       "status": "BASELINE"
     }
