@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-05T20:48:45.479316+00:00",
+    "generated": "2026-12-06T08:00:24.431313+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -26,23 +26,12 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 569,
+      "coverage": 568,
       "current_14d_weekly_equivalent": 38.0,
       "baseline_weekly_median": 42.0,
       "anomaly_z": -1.8,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
-        {
-          "id": "845203-2026",
-          "date": "2026-12-04",
-          "title": "Portugal – Military vehicles and associated parts – GT-CT- 5026015073 - Aquisição de 02 (duas) Viaturas de Combate a Incêndios Florestais (VCIF)",
-          "buyer": "Estado Maior da Força Aérea",
-          "country": "PRT",
-          "cpv": [
-            "35400000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/845203-2026"
-        },
         {
           "id": "844940-2026",
           "date": "2026-12-04",
@@ -53,6 +42,17 @@
             "35410000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/844940-2026"
+        },
+        {
+          "id": "845203-2026",
+          "date": "2026-12-04",
+          "title": "Portugal – Military vehicles and associated parts – GT-CT- 5026015073 - Aquisição de 02 (duas) Viaturas de Combate a Incêndios Florestais (VCIF)",
+          "buyer": "Estado Maior da Força Aérea",
+          "country": "PRT",
+          "cpv": [
+            "35400000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/845203-2026"
         },
         {
           "id": "845474-2026",
@@ -66,15 +66,15 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/845474-2026"
         },
         {
-          "id": "845340-2026",
+          "id": "843893-2026",
           "date": "2026-12-04",
-          "title": "Spain – Shells – Adquisición de munición ACA de 105 MM",
-          "buyer": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
-          "country": "ESP",
+          "title": "Lithuania – Weapons, ammunition and associated parts – Automatinių šautuvų G36KA4 ugnies ir garso slopintuvai",
+          "buyer": "GYNYBOS RESURSŲ AGENTŪRA PRIE KAM",
+          "country": "LTU",
           "cpv": [
-            "35331200"
+            "35300000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/845340-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/843893-2026"
         },
         {
           "id": "842949-2026",
@@ -88,6 +88,17 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/842949-2026"
         },
         {
+          "id": "845340-2026",
+          "date": "2026-12-04",
+          "title": "Spain – Shells – Adquisición de munición ACA de 105 MM",
+          "buyer": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
+          "country": "ESP",
+          "cpv": [
+            "35331200"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/845340-2026"
+        },
+        {
           "id": "846501-2026",
           "date": "2026-12-04",
           "title": "Romania – Command, control, communication and computer systems – Furnizare cu instalare sistem integrat de comunicatii pentru nava maritima",
@@ -97,17 +108,6 @@
             "35710000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/846501-2026"
-        },
-        {
-          "id": "843893-2026",
-          "date": "2026-12-04",
-          "title": "Lithuania – Weapons, ammunition and associated parts – Automatinių šautuvų G36KA4 ugnies ir garso slopintuvai",
-          "buyer": "GYNYBOS RESURSŲ AGENTŪRA PRIE KAM",
-          "country": "LTU",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/843893-2026"
         },
         {
           "id": "846277-2026",
@@ -121,17 +121,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/846277-2026"
         },
         {
-          "id": "843191-2026",
-          "date": "2026-12-04",
-          "title": "Portugal – Parts of military vehicles – DAT 5026001231 - AQUISIÇÃO DE 11 (ONZE) DEPÓSITOS DE COMBUSTÍVEL REBOCÁVEIS, DESTINADOS AO ABASTECIMENTO DE GASÓLEO, GASOLINA E JP-8",
-          "buyer": "Estado Maior da Força Aérea",
-          "country": "PRT",
-          "cpv": [
-            "35420000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/843191-2026"
-        },
-        {
           "id": "845839-2026",
           "date": "2026-12-04",
           "title": "Switzerland – Foundry moulds – IWB, Wasserleitungsrohre (Guss) und Formstücke",
@@ -142,6 +131,17 @@
             "35341100"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/845839-2026"
+        },
+        {
+          "id": "843191-2026",
+          "date": "2026-12-04",
+          "title": "Portugal – Parts of military vehicles – DAT 5026001231 - AQUISIÇÃO DE 11 (ONZE) DEPÓSITOS DE COMBUSTÍVEL REBOCÁVEIS, DESTINADOS AO ABASTECIMENTO DE GASÓLEO, GASOLINA E JP-8",
+          "buyer": "Estado Maior da Força Aérea",
+          "country": "PRT",
+          "cpv": [
+            "35420000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/843191-2026"
         },
         {
           "id": "845183-2026",
@@ -215,7 +215,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/839689-2026"
         }
       ],
-      "source_collected_at": "2026-12-05T20:48:45.479316+00:00"
+      "source_collected_at": "2026-12-06T08:00:24.431313+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -226,8 +226,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 23,
-      "freshness_factor": 0.81,
+      "reporting_lag_days": 24,
+      "freshness_factor": 0.8,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -402,7 +402,7 @@
           "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-05T20:48:45.479316+00:00"
+      "source_collected_at": "2026-12-06T08:00:24.431313+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -561,7 +561,7 @@
           "age": 29
         }
       ],
-      "source_collected_at": "2026-12-05T20:48:45.479316+00:00"
+      "source_collected_at": "2026-12-06T08:00:24.431313+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -576,7 +576,7 @@
       "anomaly_z": 0.0,
       "method": "Defense Acquisition Regulations System publication velocity; rules weighted 1.5.",
       "evidence": [],
-      "source_collected_at": "2026-12-05T20:48:45.479316+00:00"
+      "source_collected_at": "2026-12-06T08:00:24.431313+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -609,15 +609,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-05T20:48:45.479316+00:00"
+      "source_collected_at": "2026-12-06T08:00:24.431313+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-05T20:12:58.031161+00:00",
-      "score": 21.8,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-06T07:13:53.501998+00:00",
       "score": 23.3,
@@ -910,6 +905,11 @@
     },
     {
       "generated": "2026-12-05T20:48:45.479316+00:00",
+      "score": 15.2,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-06T08:00:24.431313+00:00",
       "score": 15.2,
       "status": "BASELINE"
     }
