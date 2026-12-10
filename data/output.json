@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-09T11:52:50.126755+00:00",
+    "generated": "2026-12-10T03:29:25.562946+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -11,27 +11,112 @@
     "source_notes": []
   },
   "warning": {
-    "score": 19.0,
-    "raw_score": 19.0,
+    "score": 21.2,
+    "raw_score": 21.2,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Defense procurement acceleration pressure is baseline at 19.0/100.",
+    "headline": "Defense procurement acceleration pressure is baseline at 21.2/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
     "eu_notices": {
       "key": "eu_notices",
-      "score": 30.3,
+      "score": 33.9,
       "status": "WATCH",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 582,
-      "current_14d_weekly_equivalent": 39.5,
-      "baseline_weekly_median": 41.0,
-      "anomaly_z": -0.29,
+      "coverage": 577,
+      "current_14d_weekly_equivalent": 41.5,
+      "baseline_weekly_median": 39.5,
+      "anomaly_z": 0.45,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "id": "859676-2026",
+          "date": "2026-12-10",
+          "title": "Spain – Security cameras – Suministro, instalación y mantenimiento de ocho cámaras de lectura de matrículas OCR LPR y cuatro cámaras de videovigilancia en accesos de San Isidro y Médano, Municipio de Granadilla de Abona.",
+          "buyer": "Junta de Gobierno Local del Ayuntamiento de Granadilla de Abona",
+          "country": "ESP",
+          "cpv": [
+            "35125300",
+            "35120000",
+            "35722000",
+            "45316210"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/859676-2026"
+        },
+        {
+          "id": "858500-2026",
+          "date": "2026-12-10",
+          "title": "Spain – Light firearms – Suministro de armas cortas para la Policía Local de Elche",
+          "buyer": "Junta de Gobierno del Ayuntamiento de Elche",
+          "country": "ESP",
+          "cpv": [
+            "35321000",
+            "35321100"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/858500-2026"
+        },
+        {
+          "id": "860001-2026",
+          "date": "2026-12-10",
+          "title": "Ireland – Unmanned aerial vehicles – UCDOPP5646 Request for Tender for the Supply, Delivery and Commissioning of a Survey Grade VTOL Fixed Wing UAV System with RGB, LiDAR and Multispectral Sensors",
+          "buyer": "University College Dublin ( UCD )",
+          "country": "IRL",
+          "cpv": [
+            "35613000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/860001-2026"
+        },
+        {
+          "id": "857497-2026",
+          "date": "2026-12-10",
+          "title": "Latvia – Weapons, ammunition and associated parts – Granātmetēju munīcijas un rokas granātu iegāde uz 3 gadiem",
+          "buyer": "Nodrošinājuma valsts aģentūra",
+          "country": "LVA",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/857497-2026"
+        },
+        {
+          "id": "860100-2026",
+          "date": "2026-12-10",
+          "title": "Slovakia – Mechanical spare parts for military vehicles – Nákup ND do tanku Leopard 2A4",
+          "buyer": "Ministerstvo obrany Slovenskej republiky",
+          "country": "SVK",
+          "cpv": [
+            "35421000",
+            "34312500",
+            "34320000",
+            "34913000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/860100-2026"
+        },
+        {
+          "id": "860560-2026",
+          "date": "2026-12-10",
+          "title": "Lithuania – Rifles – PUSIAU AUTOMATINIS 12 KALIBRO LYGIAVAMZDIS ŠAUTUVAS",
+          "buyer": "GYNYBOS RESURSŲ AGENTŪRA PRIE KAM",
+          "country": "LTU",
+          "cpv": [
+            "35321200"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/860560-2026"
+        },
+        {
+          "id": "860010-2026",
+          "date": "2026-12-10",
+          "title": "Belgium – Belts – meerjarige raamovereenkomst van leveringen voor de aankoop van gordels en toebehoren & holsters ten voordele van de geïntegreerde politie gestructureerd op 2 niveaus",
+          "buyer": "Police Fédérale",
+          "country": "BEL",
+          "cpv": [
+            "18425000",
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/860010-2026"
+        },
         {
           "id": "854496-2026",
           "date": "2026-12-09",
@@ -123,18 +208,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/857118-2026"
         },
         {
-          "id": "856627-2026",
-          "date": "2026-12-09",
-          "title": "Germany – Ammunition – Herstellung und Lieferung von Signal, Rauch, DM22, PT, Rauchstrich, orange (LR62)",
-          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
-          "country": "DEU",
-          "cpv": [
-            "35330000",
-            "39225500"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/856627-2026"
-        },
-        {
           "id": "855646-2026",
           "date": "2026-12-09",
           "title": "France – Bombs – Acquisition de bombes classe 250 kg, ainsi que d’accessoires et prestations associés",
@@ -146,91 +219,19 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/855646-2026"
         },
         {
-          "id": "851122-2026",
-          "date": "2026-12-08",
-          "title": "Finland – Surveillance and security systems and devices – Turvallisuustekniikka 2026–2030",
-          "buyer": "Liikenteenohjausyhtiö Fintraffic Oy",
-          "country": "FIN",
-          "cpv": [
-            "35120000",
-            "98395000",
-            "71354200",
-            "31682500"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/851122-2026"
-        },
-        {
-          "id": "851498-2026",
-          "date": "2026-12-08",
-          "title": "Estonia – Various chemical products – Rehvide ost",
-          "buyer": "Riigi Kaitseinvesteeringute Keskus",
-          "country": "EST",
-          "cpv": [
-            "24960000",
-            "34352000",
-            "22450000",
-            "35420000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/851498-2026"
-        },
-        {
-          "id": "851158-2026",
-          "date": "2026-12-08",
-          "title": "Bulgaria – Firearms – „Придобиване на стрелково оръжие, чрез сключване на рамкови споразумения по шест самостоятелно обособени позиции“",
-          "buyer": "Министерство на отбраната",
-          "country": "BGR",
-          "cpv": [
-            "35320000",
-            "35321100"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/851158-2026"
-        },
-        {
-          "id": "851433-2026",
-          "date": "2026-12-08",
-          "title": "Portugal – Firearms – Aquisição de Espingarda de Precisão Accuracy International, para a GNR, no âmbito do DLPIEFSS",
-          "buyer": "Secretaria-Geral do Ministério da Administração Interna",
-          "country": "PRT",
-          "cpv": [
-            "35320000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/851433-2026"
-        },
-        {
-          "id": "853511-2026",
-          "date": "2026-12-08",
-          "title": "Italy – Military aircrafts – Procedura ristretta per la fornitura di n. 3 Aerei",
-          "buyer": "Ministero dell'Interno - Dipartimento P.S.",
-          "country": "ITA",
-          "cpv": [
-            "35610000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/853511-2026"
-        },
-        {
-          "id": "853424-2026",
-          "date": "2026-12-08",
-          "title": "Germany – Intelligence, surveillance, target acquisition and reconnaissance – Kauf eines Mobilfunkaufklärungssystems",
-          "buyer": "Thüringer Polizei, Landespolizeidirektion, Sachgebiet 24",
+          "id": "856627-2026",
+          "date": "2026-12-09",
+          "title": "Germany – Ammunition – Herstellung und Lieferung von Signal, Rauch, DM22, PT, Rauchstrich, orange (LR62)",
+          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
           "country": "DEU",
           "cpv": [
-            "35720000"
+            "35330000",
+            "39225500"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/853424-2026"
-        },
-        {
-          "id": "853277-2026",
-          "date": "2026-12-08",
-          "title": "Bulgaria – Military spacecrafts – „Придобиване на безпилотни летателни системи“, разделена на две обособени позиции: Обособена позиция № 1 „Придобиване на безпилотна летателна система КЛАС I – МИНИ“; Обособена позиция № 2 „Придобиване на безпилотна летателна система КЛАС I – МАЛКИ“",
-          "buyer": "Министерство на отбраната",
-          "country": "BGR",
-          "cpv": [
-            "35630000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/853277-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/856627-2026"
         }
       ],
-      "source_collected_at": "2026-12-09T11:52:50.126755+00:00"
+      "source_collected_at": "2026-12-10T03:29:25.562946+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -241,8 +242,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 27,
-      "freshness_factor": 0.78,
+      "reporting_lag_days": 28,
+      "freshness_factor": 0.77,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -417,21 +418,51 @@
           "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-09T11:52:50.126755+00:00"
+      "source_collected_at": "2026-12-10T03:29:25.562946+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 41.2,
-      "status": "WATCH",
+      "score": 46.6,
+      "status": "ELEVATED",
       "weight": 0.2,
       "available": true,
       "retained": false,
-      "coverage": 73,
-      "current_14d_weekly_equivalent": 15.0,
-      "baseline_weekly_median": 7.0,
-      "anomaly_z": 1.35,
+      "coverage": 76,
+      "current_14d_weekly_equivalent": 19.5,
+      "baseline_weekly_median": 6.0,
+      "anomaly_z": 2.02,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
+        {
+          "date": "2026-12-09",
+          "title": "Nato And Gulf Partners Boost Cooperation Against Drones",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/09/nato-and-gulf-partners-boost-cooperation-against-drones",
+          "terms": [
+            "drone"
+          ],
+          "weight": 3,
+          "age": 0
+        },
+        {
+          "date": "2026-12-09",
+          "title": "New Drones Tested At Nato Exercise In Portugal",
+          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2022/09/28/new-drones-tested-at-nato-exercise-in-portugal",
+          "terms": [
+            "drone"
+          ],
+          "weight": 3,
+          "age": 0
+        },
+        {
+          "date": "2026-12-09",
+          "title": "Dutch German And Norwegian Soldiers Test Ground Based Air Defence Systems In Greece",
+          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2022/10/21/dutch-german-and-norwegian-soldiers-test-ground-based-air-defence-systems-in-greece",
+          "terms": [
+            "air-defence"
+          ],
+          "weight": 3,
+          "age": 0
+        },
         {
           "date": "2026-12-08",
           "title": "Meet Linda A Dutch Aerospace Engineer Working On Missile Defence",
@@ -461,7 +492,7 @@
             "drone"
           ],
           "weight": 4.5,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-07",
@@ -471,7 +502,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-07",
@@ -482,7 +513,7 @@
             "drone"
           ],
           "weight": 4.5,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-07",
@@ -492,7 +523,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-02",
@@ -502,7 +533,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-11-30",
@@ -512,7 +543,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 8
+          "age": 9
         },
         {
           "date": "2026-11-27",
@@ -522,7 +553,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-11-27",
@@ -532,7 +563,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-11-19",
@@ -544,40 +575,9 @@
           ],
           "weight": 5,
           "age": 20
-        },
-        {
-          "date": "2026-11-19",
-          "title": "Nato And Cyber Industry Leaders Discuss Enhanced Cooperation For Cyberspace Defence",
-          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/11/19/nato-and-cyber-industry-leaders-discuss-enhanced-cooperation-for-cyberspace-defence",
-          "terms": [
-            "industry"
-          ],
-          "weight": 2.5,
-          "age": 20
-        },
-        {
-          "date": "2026-11-19",
-          "title": "Nato Defence Ministers Focus On Deterrence Counter Drone Initiatives Defence Investment And Support To Ukraine",
-          "url": "https://www.nato.int/en/news-and-events/articles/news/2025/10/15/nato-defence-ministers-focus-on-deterrence-counter-drone-initiatives-defence-investment-and-support-to-ukraine",
-          "terms": [
-            "investment",
-            "drone"
-          ],
-          "weight": 4,
-          "age": 20
-        },
-        {
-          "date": "2026-11-19",
-          "title": "Nato And Cyber Industry Leaders Discuss Enhanced Cooperation For Cyberspace Defence",
-          "url": "https://www.nato.int/fr/news-and-events/articles/news/2026/11/19/nato-and-cyber-industry-leaders-discuss-enhanced-cooperation-for-cyberspace-defence",
-          "terms": [
-            "industry"
-          ],
-          "weight": 2.5,
-          "age": 20
         }
       ],
-      "source_collected_at": "2026-12-09T11:52:50.126755+00:00"
+      "source_collected_at": "2026-12-10T03:29:25.562946+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -592,7 +592,7 @@
       "anomaly_z": 0.0,
       "method": "Defense Acquisition Regulations System publication velocity; rules weighted 1.5.",
       "evidence": [],
-      "source_collected_at": "2026-12-09T11:52:50.126755+00:00"
+      "source_collected_at": "2026-12-10T03:29:25.562946+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -625,15 +625,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-09T11:52:50.126755+00:00"
+      "source_collected_at": "2026-12-10T03:29:25.562946+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-08T06:33:51.731486+00:00",
-      "score": 23.2,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-08T18:01:43.568279+00:00",
       "score": 23.1,
@@ -927,6 +922,11 @@
     {
       "generated": "2026-12-09T11:52:50.126755+00:00",
       "score": 19.0,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-10T03:29:25.562946+00:00",
+      "score": 21.2,
       "status": "BASELINE"
     }
   ],
