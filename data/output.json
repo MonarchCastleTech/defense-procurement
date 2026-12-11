@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-10T23:22:11.013191+00:00",
+    "generated": "2026-12-11T15:37:54.239005+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -11,25 +11,25 @@
     "source_notes": []
   },
   "warning": {
-    "score": 23.7,
-    "raw_score": 23.7,
+    "score": 24.2,
+    "raw_score": 24.2,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Defense procurement acceleration pressure is baseline at 23.7/100.",
+    "headline": "Defense procurement acceleration pressure is baseline at 24.2/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
     "eu_notices": {
       "key": "eu_notices",
-      "score": 33.9,
+      "score": 35.7,
       "status": "WATCH",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 583,
-      "current_14d_weekly_equivalent": 41.5,
-      "baseline_weekly_median": 39.5,
-      "anomaly_z": 0.45,
+      "coverage": 578,
+      "current_14d_weekly_equivalent": 43.5,
+      "baseline_weekly_median": 42.0,
+      "anomaly_z": 0.67,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
         {
@@ -150,17 +150,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/860001-2026"
         },
         {
-          "id": "857497-2026",
-          "date": "2026-12-10",
-          "title": "Latvia – Weapons, ammunition and associated parts – Granātmetēju munīcijas un rokas granātu iegāde uz 3 gadiem",
-          "buyer": "Nodrošinājuma valsts aģentūra",
-          "country": "LVA",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/857497-2026"
-        },
-        {
           "id": "860560-2026",
           "date": "2026-12-10",
           "title": "Lithuania – Rifles – PUSIAU AUTOMATINIS 12 KALIBRO LYGIAVAMZDIS ŠAUTUVAS",
@@ -170,6 +159,17 @@
             "35321200"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/860560-2026"
+        },
+        {
+          "id": "857497-2026",
+          "date": "2026-12-10",
+          "title": "Latvia – Weapons, ammunition and associated parts – Granātmetēju munīcijas un rokas granātu iegāde uz 3 gadiem",
+          "buyer": "Nodrošinājuma valsts aģentūra",
+          "country": "LVA",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/857497-2026"
         },
         {
           "id": "860100-2026",
@@ -221,7 +221,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/854496-2026"
         }
       ],
-      "source_collected_at": "2026-12-10T23:22:11.013191+00:00"
+      "source_collected_at": "2026-12-11T15:37:54.239005+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -232,8 +232,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 28,
-      "freshness_factor": 0.77,
+      "reporting_lag_days": 29,
+      "freshness_factor": 0.76,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -408,19 +408,19 @@
           "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-10T23:22:11.013191+00:00"
+      "source_collected_at": "2026-12-11T15:37:54.239005+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 50.5,
+      "score": 49.9,
       "status": "ELEVATED",
       "weight": 0.2,
       "available": true,
       "retained": false,
-      "coverage": 80,
-      "current_14d_weekly_equivalent": 24.5,
+      "coverage": 82,
+      "current_14d_weekly_equivalent": 24.0,
       "baseline_weekly_median": 6.0,
-      "anomaly_z": 2.77,
+      "anomaly_z": 2.43,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
         {
@@ -431,7 +431,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-10",
@@ -441,7 +441,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-10",
@@ -451,6 +451,26 @@
             "air-defence"
           ],
           "weight": 3,
+          "age": 1
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Neptune Strike Tests Nato Air And Naval Power With Drones",
+          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2022/11/11/neptune-strike-tests-nato-air-and-naval-power-with-drones",
+          "terms": [
+            "drone"
+          ],
+          "weight": 3,
+          "age": 1
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Allied Fighter Jets Exercise Nuclear Deterrence Capabilities In Exercise Steadfast Noon",
+          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2022/11/04/allied-fighter-jets-exercise-nuclear-deterrence-capabilities-in-exercise-steadfast-noon",
+          "terms": [
+            "capabilities"
+          ],
+          "weight": 2,
           "age": 0
         },
         {
@@ -461,7 +481,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-09",
@@ -481,7 +501,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-09",
@@ -501,7 +521,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-08",
@@ -511,7 +531,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-07",
@@ -544,29 +564,9 @@
           ],
           "weight": 4.5,
           "age": 3
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Allied Aircraft Exercise Natos Nuclear Deterrence Capability In Exercise Steadfast Noon",
-          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2023/10/20/allied-aircraft-exercise-natos-nuclear-deterrence-capability-in-exercise-steadfast-noon",
-          "terms": [
-            "capability"
-          ],
-          "weight": 2,
-          "age": 3
-        },
-        {
-          "date": "2026-12-02",
-          "title": "Boosting Defence Industry Makes Nato Stronger And Our People Safer",
-          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2024/12/17/boosting-defence-industry-makes-nato-stronger-and-our-people-safer",
-          "terms": [
-            "industry"
-          ],
-          "weight": 2.5,
-          "age": 8
         }
       ],
-      "source_collected_at": "2026-12-10T23:22:11.013191+00:00"
+      "source_collected_at": "2026-12-11T15:37:54.239005+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -596,7 +596,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-10T23:22:11.013191+00:00"
+      "source_collected_at": "2026-12-11T15:37:54.239005+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -629,15 +629,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-10T23:22:11.013191+00:00"
+      "source_collected_at": "2026-12-11T15:37:54.239005+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-08T22:22:58.177411+00:00",
-      "score": 23.1,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-09T07:03:26.509887+00:00",
       "score": 23.1,
@@ -931,6 +926,11 @@
     {
       "generated": "2026-12-10T23:22:11.013191+00:00",
       "score": 23.7,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-11T15:37:54.239005+00:00",
+      "score": 24.2,
       "status": "BASELINE"
     }
   ],
