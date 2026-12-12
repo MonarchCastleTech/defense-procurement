@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-11T15:37:54.239005+00:00",
+    "generated": "2026-12-12T09:52:09.612208+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 24.2,
-    "raw_score": 24.2,
+    "score": 24.3,
+    "raw_score": 24.3,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Defense procurement acceleration pressure is baseline at 24.2/100.",
+    "headline": "Defense procurement acceleration pressure is baseline at 24.3/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
@@ -26,7 +26,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 578,
+      "coverage": 575,
       "current_14d_weekly_equivalent": 43.5,
       "baseline_weekly_median": 42.0,
       "anomaly_z": 0.67,
@@ -44,28 +44,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/860769-2026"
         },
         {
-          "id": "861220-2026",
-          "date": "2026-12-11",
-          "title": "Sweden – Weapons, ammunition and associated parts – Weapon Slings",
-          "buyer": "FMV",
-          "country": "SWE",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/861220-2026"
-        },
-        {
-          "id": "861830-2026",
-          "date": "2026-12-11",
-          "title": "France – Weapons, ammunition and associated parts – ACHAT D'ARMES, MUNITIONS ET ACCESSOIRES POUR LA POLICE MUNICIPALE",
-          "buyer": "VILLE DE CLERMONT-FERRAND",
-          "country": "FRA",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/861830-2026"
-        },
-        {
           "id": "862277-2026",
           "date": "2026-12-11",
           "title": "Ireland – Water-treatment chemicals – A11 Engine Water Treatment",
@@ -80,17 +58,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/862277-2026"
         },
         {
-          "id": "862252-2026",
-          "date": "2026-12-11",
-          "title": "France – Weapons, ammunition and associated parts – Fourniture de munitions de défense de calibre 40 x 46mm au profit des forces de la sécurité intérieure et de la direction de l'administration pénitentiaire",
-          "buyer": "DEPAFI",
-          "country": "FRA",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/862252-2026"
-        },
-        {
           "id": "861316-2026",
           "date": "2026-12-11",
           "title": "Spain – Shells – Adquisición de munición ACA de 105 MM",
@@ -102,6 +69,17 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/861316-2026"
         },
         {
+          "id": "861220-2026",
+          "date": "2026-12-11",
+          "title": "Sweden – Weapons, ammunition and associated parts – Weapon Slings",
+          "buyer": "FMV",
+          "country": "SWE",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/861220-2026"
+        },
+        {
           "id": "861404-2026",
           "date": "2026-12-11",
           "title": "Sweden – Weapons, ammunition and associated parts – Weapon Slings",
@@ -111,6 +89,28 @@
             "35300000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/861404-2026"
+        },
+        {
+          "id": "861830-2026",
+          "date": "2026-12-11",
+          "title": "France – Weapons, ammunition and associated parts – ACHAT D'ARMES, MUNITIONS ET ACCESSOIRES POUR LA POLICE MUNICIPALE",
+          "buyer": "VILLE DE CLERMONT-FERRAND",
+          "country": "FRA",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/861830-2026"
+        },
+        {
+          "id": "862252-2026",
+          "date": "2026-12-11",
+          "title": "France – Weapons, ammunition and associated parts – Fourniture de munitions de défense de calibre 40 x 46mm au profit des forces de la sécurité intérieure et de la direction de l'administration pénitentiaire",
+          "buyer": "DEPAFI",
+          "country": "FRA",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/862252-2026"
         },
         {
           "id": "858500-2026",
@@ -150,17 +150,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/860001-2026"
         },
         {
-          "id": "860560-2026",
-          "date": "2026-12-10",
-          "title": "Lithuania – Rifles – PUSIAU AUTOMATINIS 12 KALIBRO LYGIAVAMZDIS ŠAUTUVAS",
-          "buyer": "GYNYBOS RESURSŲ AGENTŪRA PRIE KAM",
-          "country": "LTU",
-          "cpv": [
-            "35321200"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/860560-2026"
-        },
-        {
           "id": "857497-2026",
           "date": "2026-12-10",
           "title": "Latvia – Weapons, ammunition and associated parts – Granātmetēju munīcijas un rokas granātu iegāde uz 3 gadiem",
@@ -170,6 +159,17 @@
             "35300000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/857497-2026"
+        },
+        {
+          "id": "860560-2026",
+          "date": "2026-12-10",
+          "title": "Lithuania – Rifles – PUSIAU AUTOMATINIS 12 KALIBRO LYGIAVAMZDIS ŠAUTUVAS",
+          "buyer": "GYNYBOS RESURSŲ AGENTŪRA PRIE KAM",
+          "country": "LTU",
+          "cpv": [
+            "35321200"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/860560-2026"
         },
         {
           "id": "860100-2026",
@@ -221,7 +221,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/854496-2026"
         }
       ],
-      "source_collected_at": "2026-12-11T15:37:54.239005+00:00"
+      "source_collected_at": "2026-12-12T09:52:09.612208+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -232,8 +232,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 29,
-      "freshness_factor": 0.76,
+      "reporting_lag_days": 30,
+      "freshness_factor": 0.75,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -255,6 +255,51 @@
           "naics": "336411"
         },
         {
+          "date": "2026-09-11",
+          "award_id": "FA811025F0002",
+          "recipient": "NORTHROP GRUMMAN SYSTEMS CORP",
+          "amount": 1176831.0,
+          "agency": "Department of the Air Force",
+          "description": "B-2 HARDWARE SUSTAINMENT ENGINEERING (HWSE)",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-11",
+          "award_id": "FA861626FB005",
+          "recipient": "NORTHROP GRUMMAN SYSTEMS CORP",
+          "amount": 849011.0,
+          "agency": "Department of the Air Force",
+          "description": "ENTERPRISE SUPPORT DELIVERY ORDER PRODUCT SERVICE CODE: R408",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-10",
+          "award_id": "SPE7LX26FZ13X",
+          "recipient": "SIG SAUER INC.",
+          "amount": 1350.0,
+          "agency": "Defense Logistics Agency",
+          "description": "4572988708!SIGHT ASSEMBLY,REAR,RIFLE",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-10",
+          "award_id": "SPE7LX26FZ13Y",
+          "recipient": "SIG SAUER INC.",
+          "amount": 877.5,
+          "agency": "Defense Logistics Agency",
+          "description": "4572988715!SIGHT ASSEMBLY,FRON",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-09",
+          "award_id": "FA811026FB021",
+          "recipient": "NORTHROP GRUMMAN SYSTEMS CORP",
+          "amount": 6305011.0,
+          "agency": "Department of the Air Force",
+          "description": "B-2 SPECIAL TEST EQUIPMENT (STE) PILOT ALERT SYSTEM (PAS) IAW PWS",
+          "naics": "336411"
+        },
+        {
           "date": "2026-09-09",
           "award_id": "SPE4A626FDJ9K",
           "recipient": "HUDSON TECHNOLOGIES COMPANY",
@@ -270,6 +315,15 @@
           "amount": 4722.06,
           "agency": "Defense Logistics Agency",
           "description": "4572980023!MONOCHLORODIFLUOROMETHANE",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-09",
+          "award_id": "SPE4A526F9176",
+          "recipient": "HONEYWELL INTERNATIONAL INC.",
+          "amount": 4363.55,
+          "agency": "Defense Logistics Agency",
+          "description": "8512352056!RETAINER,PACKING",
           "naics": "336413"
         },
         {
@@ -310,12 +364,30 @@
         },
         {
           "date": "2026-09-04",
+          "award_id": "SPE4A726F031D",
+          "recipient": "COASTAL SEAT CUSHIONS INC",
+          "amount": 2560.0,
+          "agency": "Defense Logistics Agency",
+          "description": "8512353645!ARMREST,AIRCRAFT",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-04",
           "award_id": "SPE7LX26FZ12D",
           "recipient": "OSHKOSH DEFENSE LLC",
           "amount": 25.44,
           "agency": "Defense Logistics Agency",
           "description": "4572933145!SCREW,CAP,HEXAGON HEAD",
           "naics": "332994"
+        },
+        {
+          "date": "2026-09-03",
+          "award_id": "FA861626FB008",
+          "recipient": "NORTHROP GRUMMAN SYSTEMS CORP",
+          "amount": 16100094.0,
+          "agency": "Department of the Air Force",
+          "description": "B-2 MODERNIZATION AND SUSTAINMENT",
+          "naics": "336411"
         },
         {
           "date": "2026-09-03",
@@ -334,95 +406,33 @@
           "agency": "Defense Logistics Agency",
           "description": "ACTUATOR,ELECTRIC",
           "naics": "336413"
-        },
-        {
-          "date": "2026-09-03",
-          "award_id": "SPE4A726PG271",
-          "recipient": "DELA TECHNOLOGY CORPORATION",
-          "amount": 134862.0,
-          "agency": "Defense Logistics Agency",
-          "description": "8512348090!NOZZLE,FUEL SPRAY",
-          "naics": "336412"
-        },
-        {
-          "date": "2026-09-03",
-          "award_id": "H9223926FE070",
-          "recipient": "TEAL DRONES INC",
-          "amount": 63560.8,
-          "agency": "U.S. Special Operations Command",
-          "description": "DATSS CALL REFERENCE QUOTE NUMBER Q-01705 DATED 01 SEPT 2026",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-03",
-          "award_id": "SPE4A526F9140",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 10158.0,
-          "agency": "Defense Logistics Agency",
-          "description": "8512348738!FAN,TUBEAXIAL",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-03",
-          "award_id": "SPE4A526F8001",
-          "recipient": "HAMILTON SUNDSTRAND CORPORATION",
-          "amount": 4464.46,
-          "agency": "Defense Logistics Agency",
-          "description": "8512247445!TERMINAL,LUG",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-03",
-          "award_id": "SPE4AX26F437H",
-          "recipient": "3M COMPANY",
-          "amount": 2625.42,
-          "agency": "Defense Logistics Agency",
-          "description": "8512351032!INSULATION SLEEVING,ELECTRICA",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-03",
-          "award_id": "SPE7L126FAMW2",
-          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
-          "amount": 2386.56,
-          "agency": "Defense Logistics Agency",
-          "description": "4572915513!PARTS KIT,FUEL INJECTION NOZZLE",
-          "naics": "332994"
-        },
-        {
-          "date": "2026-09-03",
-          "award_id": "SPE4A526F7346",
-          "recipient": "HONEYWELL INTERNATIONAL INC.",
-          "amount": 1045.66,
-          "agency": "Defense Logistics Agency",
-          "description": "8512198689!KNOB,AIRCRAFT,MATER",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-03",
-          "award_id": "SPE4A626F236J",
-          "recipient": "HONEYWELL INTERNATIONAL INC.",
-          "amount": 876.28,
-          "agency": "Defense Logistics Agency",
-          "description": "8512226994!BRACKET,MOUNTING",
-          "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-11T15:37:54.239005+00:00"
+      "source_collected_at": "2026-12-12T09:52:09.612208+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 49.9,
+      "score": 50.5,
       "status": "ELEVATED",
       "weight": 0.2,
       "available": true,
       "retained": false,
-      "coverage": 82,
-      "current_14d_weekly_equivalent": 24.0,
+      "coverage": 83,
+      "current_14d_weekly_equivalent": 25.5,
       "baseline_weekly_median": 6.0,
-      "anomaly_z": 2.43,
+      "anomaly_z": 2.63,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
+        {
+          "date": "2026-12-11",
+          "title": "Nato And Gulf Partners Boost Cooperation Against Drones",
+          "url": "https://www.nato.int/fr/news-and-events/articles/news/2026/12/09/nato-and-gulf-partners-boost-cooperation-against-drones",
+          "terms": [
+            "drone"
+          ],
+          "weight": 3,
+          "age": 1
+        },
         {
           "date": "2026-12-10",
           "title": "Nato And Gulf Partners Boost Cooperation Against Drones",
@@ -471,7 +481,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-10",
@@ -491,7 +501,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-09",
@@ -511,7 +521,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-08",
@@ -531,7 +541,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-12-07",
@@ -542,7 +552,7 @@
             "drone"
           ],
           "weight": 4.5,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-12-07",
@@ -552,21 +562,10 @@
             "capability"
           ],
           "weight": 2,
-          "age": 3
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Nato Works With Industry Partners On Counter Drone Technology",
-          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2023/09/22/nato-works-with-industry-partners-on-counter-drone-technology",
-          "terms": [
-            "industry",
-            "drone"
-          ],
-          "weight": 4.5,
-          "age": 3
+          "age": 4
         }
       ],
-      "source_collected_at": "2026-12-11T15:37:54.239005+00:00"
+      "source_collected_at": "2026-12-12T09:52:09.612208+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -596,7 +595,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-11T15:37:54.239005+00:00"
+      "source_collected_at": "2026-12-12T09:52:09.612208+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -629,15 +628,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-11T15:37:54.239005+00:00"
+      "source_collected_at": "2026-12-12T09:52:09.612208+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-09T07:03:26.509887+00:00",
-      "score": 23.1,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-09T22:38:31.306110+00:00",
       "score": 23.0,
@@ -931,6 +925,11 @@
     {
       "generated": "2026-12-11T15:37:54.239005+00:00",
       "score": 24.2,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-12T09:52:09.612208+00:00",
+      "score": 24.3,
       "status": "BASELINE"
     }
   ],
