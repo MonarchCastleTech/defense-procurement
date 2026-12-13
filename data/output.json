@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-12T09:52:09.612208+00:00",
+    "generated": "2026-12-13T04:48:54.456601+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -44,18 +44,15 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/860769-2026"
         },
         {
-          "id": "862277-2026",
+          "id": "861220-2026",
           "date": "2026-12-11",
-          "title": "Ireland – Water-treatment chemicals – A11 Engine Water Treatment",
-          "buyer": "Irish Defence Forces_1144",
-          "country": "IRL",
+          "title": "Sweden – Weapons, ammunition and associated parts – Weapon Slings",
+          "buyer": "FMV",
+          "country": "SWE",
           "cpv": [
-            "24962000",
-            "42122161",
-            "45232430",
-            "35421100"
+            "35300000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/862277-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/861220-2026"
         },
         {
           "id": "861316-2026",
@@ -67,17 +64,6 @@
             "35331200"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/861316-2026"
-        },
-        {
-          "id": "861220-2026",
-          "date": "2026-12-11",
-          "title": "Sweden – Weapons, ammunition and associated parts – Weapon Slings",
-          "buyer": "FMV",
-          "country": "SWE",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/861220-2026"
         },
         {
           "id": "861404-2026",
@@ -100,6 +86,20 @@
             "35300000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/861830-2026"
+        },
+        {
+          "id": "862277-2026",
+          "date": "2026-12-11",
+          "title": "Ireland – Water-treatment chemicals – A11 Engine Water Treatment",
+          "buyer": "Irish Defence Forces_1144",
+          "country": "IRL",
+          "cpv": [
+            "24962000",
+            "42122161",
+            "45232430",
+            "35421100"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/862277-2026"
         },
         {
           "id": "862252-2026",
@@ -221,7 +221,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/854496-2026"
         }
       ],
-      "source_collected_at": "2026-12-12T09:52:09.612208+00:00"
+      "source_collected_at": "2026-12-13T04:48:54.456601+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -232,8 +232,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 30,
-      "freshness_factor": 0.75,
+      "reporting_lag_days": 31,
+      "freshness_factor": 0.74,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -408,7 +408,7 @@
           "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-12T09:52:09.612208+00:00"
+      "source_collected_at": "2026-12-13T04:48:54.456601+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -441,7 +441,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-10",
@@ -451,7 +451,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-10",
@@ -461,7 +461,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-10",
@@ -471,7 +471,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-10",
@@ -481,7 +481,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-10",
@@ -491,7 +491,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-09",
@@ -501,7 +501,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-09",
@@ -511,7 +511,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-09",
@@ -521,7 +521,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-08",
@@ -531,7 +531,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-12-08",
@@ -552,7 +552,7 @@
             "drone"
           ],
           "weight": 4.5,
-          "age": 4
+          "age": 5
         },
         {
           "date": "2026-12-07",
@@ -562,10 +562,10 @@
             "capability"
           ],
           "weight": 2,
-          "age": 4
+          "age": 5
         }
       ],
-      "source_collected_at": "2026-12-12T09:52:09.612208+00:00"
+      "source_collected_at": "2026-12-13T04:48:54.456601+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -574,12 +574,33 @@
       "weight": 0.15,
       "available": true,
       "retained": false,
-      "coverage": 11,
+      "coverage": 14,
       "current_14d_weekly_equivalent": 1.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.65,
       "method": "Defense Acquisition Regulations System publication velocity; rules weighted 1.5.",
       "evidence": [
+        {
+          "date": "2026-12-14",
+          "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 219, Small Business Programs",
+          "type": "Notice",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25307/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-219",
+          "abstract": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 251, Use of Government Sources by Contractors",
+          "type": "Notice",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25306/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-251",
+          "abstract": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 247, Transportation and Related Clauses",
+          "type": "Notice",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25305/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-247",
+          "abstract": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
         {
           "date": "2026-12-10",
           "title": "Modernizing Department of Defense Profit Policy",
@@ -595,7 +616,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-12T09:52:09.612208+00:00"
+      "source_collected_at": "2026-12-13T04:48:54.456601+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -628,15 +649,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-12T09:52:09.612208+00:00"
+      "source_collected_at": "2026-12-13T04:48:54.456601+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-09T22:38:31.306110+00:00",
-      "score": 23.0,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-10T07:39:10.863560+00:00",
       "score": 22.8,
@@ -929,6 +945,11 @@
     },
     {
       "generated": "2026-12-12T09:52:09.612208+00:00",
+      "score": 24.3,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-13T04:48:54.456601+00:00",
       "score": 24.3,
       "status": "BASELINE"
     }
