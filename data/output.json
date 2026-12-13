@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-13T04:48:54.456601+00:00",
+    "generated": "2026-12-13T22:06:23.479728+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -26,7 +26,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 575,
+      "coverage": 576,
       "current_14d_weekly_equivalent": 43.5,
       "baseline_weekly_median": 42.0,
       "anomaly_z": 0.67,
@@ -44,17 +44,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/860769-2026"
         },
         {
-          "id": "861220-2026",
-          "date": "2026-12-11",
-          "title": "Sweden – Weapons, ammunition and associated parts – Weapon Slings",
-          "buyer": "FMV",
-          "country": "SWE",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/861220-2026"
-        },
-        {
           "id": "861316-2026",
           "date": "2026-12-11",
           "title": "Spain – Shells – Adquisición de munición ACA de 105 MM",
@@ -64,6 +53,17 @@
             "35331200"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/861316-2026"
+        },
+        {
+          "id": "861220-2026",
+          "date": "2026-12-11",
+          "title": "Sweden – Weapons, ammunition and associated parts – Weapon Slings",
+          "buyer": "FMV",
+          "country": "SWE",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/861220-2026"
         },
         {
           "id": "861404-2026",
@@ -88,6 +88,17 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/861830-2026"
         },
         {
+          "id": "862252-2026",
+          "date": "2026-12-11",
+          "title": "France – Weapons, ammunition and associated parts – Fourniture de munitions de défense de calibre 40 x 46mm au profit des forces de la sécurité intérieure et de la direction de l'administration pénitentiaire",
+          "buyer": "DEPAFI",
+          "country": "FRA",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/862252-2026"
+        },
+        {
           "id": "862277-2026",
           "date": "2026-12-11",
           "title": "Ireland – Water-treatment chemicals – A11 Engine Water Treatment",
@@ -100,29 +111,6 @@
             "35421100"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/862277-2026"
-        },
-        {
-          "id": "862252-2026",
-          "date": "2026-12-11",
-          "title": "France – Weapons, ammunition and associated parts – Fourniture de munitions de défense de calibre 40 x 46mm au profit des forces de la sécurité intérieure et de la direction de l'administration pénitentiaire",
-          "buyer": "DEPAFI",
-          "country": "FRA",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/862252-2026"
-        },
-        {
-          "id": "858500-2026",
-          "date": "2026-12-10",
-          "title": "Spain – Light firearms – Suministro de armas cortas para la Policía Local de Elche",
-          "buyer": "Junta de Gobierno del Ayuntamiento de Elche",
-          "country": "ESP",
-          "cpv": [
-            "35321000",
-            "35321100"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/858500-2026"
         },
         {
           "id": "859676-2026",
@@ -139,6 +127,18 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/859676-2026"
         },
         {
+          "id": "858500-2026",
+          "date": "2026-12-10",
+          "title": "Spain – Light firearms – Suministro de armas cortas para la Policía Local de Elche",
+          "buyer": "Junta de Gobierno del Ayuntamiento de Elche",
+          "country": "ESP",
+          "cpv": [
+            "35321000",
+            "35321100"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/858500-2026"
+        },
+        {
           "id": "860001-2026",
           "date": "2026-12-10",
           "title": "Ireland – Unmanned aerial vehicles – UCDOPP5646 Request for Tender for the Supply, Delivery and Commissioning of a Survey Grade VTOL Fixed Wing UAV System with RGB, LiDAR and Multispectral Sensors",
@@ -148,28 +148,6 @@
             "35613000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/860001-2026"
-        },
-        {
-          "id": "857497-2026",
-          "date": "2026-12-10",
-          "title": "Latvia – Weapons, ammunition and associated parts – Granātmetēju munīcijas un rokas granātu iegāde uz 3 gadiem",
-          "buyer": "Nodrošinājuma valsts aģentūra",
-          "country": "LVA",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/857497-2026"
-        },
-        {
-          "id": "860560-2026",
-          "date": "2026-12-10",
-          "title": "Lithuania – Rifles – PUSIAU AUTOMATINIS 12 KALIBRO LYGIAVAMZDIS ŠAUTUVAS",
-          "buyer": "GYNYBOS RESURSŲ AGENTŪRA PRIE KAM",
-          "country": "LTU",
-          "cpv": [
-            "35321200"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/860560-2026"
         },
         {
           "id": "860100-2026",
@@ -186,6 +164,28 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/860100-2026"
         },
         {
+          "id": "860560-2026",
+          "date": "2026-12-10",
+          "title": "Lithuania – Rifles – PUSIAU AUTOMATINIS 12 KALIBRO LYGIAVAMZDIS ŠAUTUVAS",
+          "buyer": "GYNYBOS RESURSŲ AGENTŪRA PRIE KAM",
+          "country": "LTU",
+          "cpv": [
+            "35321200"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/860560-2026"
+        },
+        {
+          "id": "857497-2026",
+          "date": "2026-12-10",
+          "title": "Latvia – Weapons, ammunition and associated parts – Granātmetēju munīcijas un rokas granātu iegāde uz 3 gadiem",
+          "buyer": "Nodrošinājuma valsts aģentūra",
+          "country": "LVA",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/857497-2026"
+        },
+        {
           "id": "860010-2026",
           "date": "2026-12-10",
           "title": "Belgium – Belts – meerjarige raamovereenkomst van leveringen voor de aankoop van gordels en toebehoren & holsters ten voordele van de geïntegreerde politie gestructureerd op 2 niveaus",
@@ -198,6 +198,17 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/860010-2026"
         },
         {
+          "id": "854496-2026",
+          "date": "2026-12-09",
+          "title": "Slovenia – Rockets – Nakup raket IRIS-T SLM",
+          "buyer": "MINISTRSTVO ZA OBRAMBO",
+          "country": "SVN",
+          "cpv": [
+            "35333200"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/854496-2026"
+        },
+        {
           "id": "855756-2026",
           "date": "2026-12-09",
           "title": "Germany – Ammunition – Herstellung und Lieferung von Signal, Schall, DM27 oder DM27A1, PT, Schallmess (LR55)",
@@ -208,20 +219,9 @@
             "39225500"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/855756-2026"
-        },
-        {
-          "id": "854496-2026",
-          "date": "2026-12-09",
-          "title": "Slovenia – Rockets – Nakup raket IRIS-T SLM",
-          "buyer": "MINISTRSTVO ZA OBRAMBO",
-          "country": "SVN",
-          "cpv": [
-            "35333200"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/854496-2026"
         }
       ],
-      "source_collected_at": "2026-12-13T04:48:54.456601+00:00"
+      "source_collected_at": "2026-12-13T22:06:23.479728+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -288,6 +288,15 @@
           "amount": 877.5,
           "agency": "Defense Logistics Agency",
           "description": "4572988715!SIGHT ASSEMBLY,FRON",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-10",
+          "award_id": "SPE7LX26FZ14B",
+          "recipient": "SIG SAUER INC.",
+          "amount": 145.0,
+          "agency": "Defense Logistics Agency",
+          "description": "4572988728!SCREW,MACHINE",
           "naics": "332994"
         },
         {
@@ -363,6 +372,15 @@
           "naics": "336413"
         },
         {
+          "date": "2026-09-07",
+          "award_id": "SPE4A626FDF0C",
+          "recipient": "HUDSON TECHNOLOGIES COMPANY",
+          "amount": 14614.8,
+          "agency": "Defense Logistics Agency",
+          "description": "4572948098!R-407A REFRIGERANT",
+          "naics": "336413"
+        },
+        {
           "date": "2026-09-04",
           "award_id": "SPE4A726F031D",
           "recipient": "COASTAL SEAT CUSHIONS INC",
@@ -388,27 +406,9 @@
           "agency": "Department of the Air Force",
           "description": "B-2 MODERNIZATION AND SUSTAINMENT",
           "naics": "336411"
-        },
-        {
-          "date": "2026-09-03",
-          "award_id": "FA862025FB031",
-          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
-          "amount": 3296762.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-03",
-          "award_id": "SPRMM126PGB82",
-          "recipient": "DELA TECHNOLOGY CORPORATION",
-          "amount": 416610.0,
-          "agency": "Defense Logistics Agency",
-          "description": "ACTUATOR,ELECTRIC",
-          "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-13T04:48:54.456601+00:00"
+      "source_collected_at": "2026-12-13T22:06:23.479728+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -431,7 +431,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-10",
@@ -441,7 +441,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-10",
@@ -451,7 +451,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-10",
@@ -461,7 +461,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-10",
@@ -471,7 +471,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-10",
@@ -481,7 +481,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-10",
@@ -491,7 +491,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-09",
@@ -501,7 +501,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-12-09",
@@ -511,7 +511,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-12-09",
@@ -521,7 +521,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-12-08",
@@ -531,7 +531,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 4
+          "age": 5
         },
         {
           "date": "2026-12-08",
@@ -541,7 +541,7 @@
             "industry"
           ],
           "weight": 2.5,
-          "age": 4
+          "age": 5
         },
         {
           "date": "2026-12-07",
@@ -552,7 +552,7 @@
             "drone"
           ],
           "weight": 4.5,
-          "age": 5
+          "age": 6
         },
         {
           "date": "2026-12-07",
@@ -562,10 +562,10 @@
             "capability"
           ],
           "weight": 2,
-          "age": 5
+          "age": 6
         }
       ],
-      "source_collected_at": "2026-12-13T04:48:54.456601+00:00"
+      "source_collected_at": "2026-12-13T22:06:23.479728+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -616,7 +616,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-13T04:48:54.456601+00:00"
+      "source_collected_at": "2026-12-13T22:06:23.479728+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -649,15 +649,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-13T04:48:54.456601+00:00"
+      "source_collected_at": "2026-12-13T22:06:23.479728+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-10T07:39:10.863560+00:00",
-      "score": 22.8,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-10T19:56:02.208354+00:00",
       "score": 22.8,
@@ -950,6 +945,11 @@
     },
     {
       "generated": "2026-12-13T04:48:54.456601+00:00",
+      "score": 24.3,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-13T22:06:23.479728+00:00",
       "score": 24.3,
       "status": "BASELINE"
     }
