@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-16T08:46:13.528172+00:00",
+    "generated": "2026-12-16T21:19:48.890768+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -26,12 +26,23 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 576,
+      "coverage": 577,
       "current_14d_weekly_equivalent": 42.0,
       "baseline_weekly_median": 41.0,
       "anomaly_z": 0.19,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "id": "871550-2026",
+          "date": "2026-12-16",
+          "title": "Germany – Command, control, communication and computer systems – Lieferung, Installation und Inbetriebnahme von Leitstellentechniken u. d. Ausrüstung der Stabsstelle",
+          "buyer": "Landratsamt Ortenaukreis",
+          "country": "DEU",
+          "cpv": [
+            "35710000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/871550-2026"
+        },
         {
           "id": "872347-2026",
           "date": "2026-12-16",
@@ -45,15 +56,15 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/872347-2026"
         },
         {
-          "id": "871550-2026",
+          "id": "871735-2026",
           "date": "2026-12-16",
-          "title": "Germany – Command, control, communication and computer systems – Lieferung, Installation und Inbetriebnahme von Leitstellentechniken u. d. Ausrüstung der Stabsstelle",
-          "buyer": "Landratsamt Ortenaukreis",
-          "country": "DEU",
+          "title": "Poland – Electronic intelligence system – Zakup systemu detekcji i neutralizacji Bezzałogowych Statków Powietrznych dla PGE GiEK S.A. Oddział: KWB, ELB, KWT, ELT oraz ELO",
+          "buyer": "PGE GÓRNICTWO I ENERGETYKA KONWENCJONALNA SPÓŁKA AKCYJNA",
+          "country": "POL",
           "cpv": [
-            "35710000"
+            "35721000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/871550-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/871735-2026"
         },
         {
           "id": "870737-2026",
@@ -68,17 +79,6 @@
             "31682500"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/870737-2026"
-        },
-        {
-          "id": "871735-2026",
-          "date": "2026-12-16",
-          "title": "Poland – Electronic intelligence system – Zakup systemu detekcji i neutralizacji Bezzałogowych Statków Powietrznych dla PGE GiEK S.A. Oddział: KWB, ELB, KWT, ELT oraz ELO",
-          "buyer": "PGE GÓRNICTWO I ENERGETYKA KONWENCJONALNA SPÓŁKA AKCYJNA",
-          "country": "POL",
-          "cpv": [
-            "35721000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/871735-2026"
         },
         {
           "id": "872467-2026",
@@ -161,20 +161,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/874185-2026"
         },
         {
-          "id": "868649-2026",
-          "date": "2026-12-15",
-          "title": "Germany – Weapons, ammunition and associated parts – Kampfmesser inkl. Ersatzteile, Rahmenvereinbarungen",
-          "buyer": "Bw Bekleidungsmanagement GmbH",
-          "country": "DEU",
-          "cpv": [
-            "35300000",
-            "35311000",
-            "35311200",
-            "35311300"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/868649-2026"
-        },
-        {
           "id": "869346-2026",
           "date": "2026-12-15",
           "title": "France – Commissioning of heating installations – Maintenance, diagnostic, mise à niveau et exploitation des GTB des bâtiments et des collèges du Département des Pyrénées-Atlantiques",
@@ -196,6 +182,20 @@
             "35331200"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/869507-2026"
+        },
+        {
+          "id": "868649-2026",
+          "date": "2026-12-15",
+          "title": "Germany – Weapons, ammunition and associated parts – Kampfmesser inkl. Ersatzteile, Rahmenvereinbarungen",
+          "buyer": "Bw Bekleidungsmanagement GmbH",
+          "country": "DEU",
+          "cpv": [
+            "35300000",
+            "35311000",
+            "35311200",
+            "35311300"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/868649-2026"
         },
         {
           "id": "869158-2026",
@@ -221,7 +221,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/867961-2026"
         }
       ],
-      "source_collected_at": "2026-12-16T08:46:13.528172+00:00"
+      "source_collected_at": "2026-12-16T21:19:48.890768+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -408,7 +408,7 @@
           "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-16T08:46:13.528172+00:00"
+      "source_collected_at": "2026-12-16T21:19:48.890768+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -431,7 +431,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-15",
@@ -441,7 +441,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-15",
@@ -451,7 +451,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-11",
@@ -471,7 +471,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 5
+          "age": 6
         },
         {
           "date": "2026-12-10",
@@ -481,7 +481,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 5
+          "age": 6
         },
         {
           "date": "2026-12-10",
@@ -491,7 +491,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 5
+          "age": 6
         },
         {
           "date": "2026-12-10",
@@ -501,7 +501,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 5
+          "age": 6
         },
         {
           "date": "2026-12-10",
@@ -511,7 +511,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 5
+          "age": 6
         },
         {
           "date": "2026-12-10",
@@ -521,7 +521,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 5
+          "age": 6
         },
         {
           "date": "2026-12-09",
@@ -531,7 +531,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-12-09",
@@ -541,7 +541,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-12-09",
@@ -551,7 +551,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-12-08",
@@ -561,10 +561,10 @@
             "missile"
           ],
           "weight": 3,
-          "age": 7
+          "age": 8
         }
       ],
-      "source_collected_at": "2026-12-16T08:46:13.528172+00:00"
+      "source_collected_at": "2026-12-16T21:19:48.890768+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -615,7 +615,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-16T08:46:13.528172+00:00"
+      "source_collected_at": "2026-12-16T21:19:48.890768+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -648,15 +648,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-16T08:46:13.528172+00:00"
+      "source_collected_at": "2026-12-16T21:19:48.890768+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-12T07:35:20.504643+00:00",
-      "score": 22.6,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-12T20:18:50.427749+00:00",
       "score": 22.6,
@@ -949,6 +944,11 @@
     },
     {
       "generated": "2026-12-16T08:46:13.528172+00:00",
+      "score": 25.8,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-16T21:19:48.890768+00:00",
       "score": 25.8,
       "status": "WATCH"
     }
