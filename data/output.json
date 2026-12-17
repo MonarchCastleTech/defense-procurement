@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-17T13:39:58.920926+00:00",
+    "generated": "2026-12-17T22:23:26.539435+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 30.0,
-    "raw_score": 30.0,
-    "concurrence_bonus": 0.0,
+    "score": 37.8,
+    "raw_score": 32.8,
+    "concurrence_bonus": 5.0,
     "status": "WATCH",
-    "headline": "Defense procurement acceleration pressure is watch at 30.0/100.",
+    "headline": "Defense procurement acceleration pressure is watch at 37.8/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
@@ -90,6 +90,17 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/876998-2026"
         },
         {
+          "id": "878614-2026",
+          "date": "2026-12-17",
+          "title": "Poland – Ammunition for aerial warfare – Dostawa amunicji ćwiczebnej 20 mm do F-16",
+          "buyer": "Agencja Uzbrojenia",
+          "country": "POL",
+          "cpv": [
+            "35333000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/878614-2026"
+        },
+        {
           "id": "879302-2026",
           "date": "2026-12-17",
           "title": "Germany – Cartridges – Patronen 5,56mm x 45 Manöver, Messing (AL08)",
@@ -137,17 +148,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/878772-2026"
         },
         {
-          "id": "878614-2026",
-          "date": "2026-12-17",
-          "title": "Poland – Ammunition for aerial warfare – Dostawa amunicji ćwiczebnej 20 mm do F-16",
-          "buyer": "Agencja Uzbrojenia",
-          "country": "POL",
-          "cpv": [
-            "35333000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/878614-2026"
-        },
-        {
           "id": "879361-2026",
           "date": "2026-12-17",
           "title": "Bulgaria – Cartridges – Доставка на боеприпаси по 12 обособени позиции",
@@ -170,6 +170,43 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/879898-2026"
         },
         {
+          "id": "877020-2026",
+          "date": "2026-12-17",
+          "title": "Bulgaria – Cartridges – Доставка на боеприпаси по 12 обособени позиции",
+          "buyer": "Дирекция Управление на собствеността и социални дейности /ДУССД/ към Министерство на вътрешните работи - МВР",
+          "country": "BGR",
+          "cpv": [
+            "35331500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/877020-2026"
+        },
+        {
+          "id": "875371-2026",
+          "date": "2026-12-17",
+          "title": "Poland – Weapons, ammunition and associated parts – Zawarcie umowy ramowej na dostawę w latach 2027-2029 technicznych środków materiałowych do 84 mm granatnika RCL Carl-Gustaf M4",
+          "buyer": "1 REGIONALNA BAZA LOGISTYCZNA",
+          "country": "POL",
+          "cpv": [
+            "35300000",
+            "35341000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/875371-2026"
+        },
+        {
+          "id": "878383-2026",
+          "date": "2026-12-17",
+          "title": "Poland – Ammunition for firearms and warfare – Zawarcie umowy ramowej na dostawę środków bojowych z podziałem na 23 części w latach 2026-2030",
+          "buyer": "Skarb Państwa - Jednostka Wojskowa Nr 2305",
+          "country": "POL",
+          "cpv": [
+            "35331000",
+            "35331300",
+            "24600000",
+            "35330000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/878383-2026"
+        },
+        {
           "id": "878491-2026",
           "date": "2026-12-17",
           "title": "France – Ammunition for naval warfare – Fourniture de cibles perdables d’entrainement à la lutte sous la mer aérolargables, destinées à l’entraînement élémentaire des équipages de la Marine nationale et réalisation de prestations associées",
@@ -179,44 +216,9 @@
             "35332000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/878491-2026"
-        },
-        {
-          "id": "878493-2026",
-          "date": "2026-12-17",
-          "title": "Portugal – Training aircrafts – 3026008471 - FORNECIMENTO DE SISTEMAS UAV COSTEIROS – Projeto nº PT/2024/FSI/12",
-          "buyer": "Direção-Geral da Autoridade Marítima",
-          "country": "PRT",
-          "cpv": [
-            "35611500"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/878493-2026"
-        },
-        {
-          "id": "879366-2026",
-          "date": "2026-12-17",
-          "title": "Germany – Satellite-related communications equipment – Informationseinholung im Rahmen einer Markterkundung für die Beschaffung einer „Multi-Mission-Kontrollsoftware für militärische Satelliten“",
-          "buyer": "Deutsche Raumfahrtagentur im Deutschen Zentrum für Luft- und Raumfahrt e.V.",
-          "country": "DEU",
-          "cpv": [
-            "32530000",
-            "35712000",
-            "35720000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/879366-2026"
-        },
-        {
-          "id": "875732-2026",
-          "date": "2026-12-17",
-          "title": "Slovenia – Military electronic systems – Integracija artilerijskega informacijskega sistema ATLAS in nakup opreme za izvidnike artilerije ATLAS FCS Integration and FO Equipment Procurement",
-          "buyer": "MINISTRSTVO ZA OBRAMBO",
-          "country": "SVN",
-          "cpv": [
-            "35700000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/875732-2026"
         }
       ],
-      "source_collected_at": "2026-12-17T13:39:58.920926+00:00"
+      "source_collected_at": "2026-12-17T22:23:26.539435+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -296,15 +298,6 @@
         },
         {
           "date": "2026-09-17",
-          "award_id": "N0001918C1037",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 11931263.0,
-          "agency": "Department of the Navy",
-          "description": "ESTABLISH AND FUND CLIN 0516",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-17",
           "award_id": "FA862025FB129",
           "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
           "amount": 9956375.0,
@@ -359,6 +352,24 @@
         },
         {
           "date": "2026-09-17",
+          "award_id": "W58RGZ25F0392",
+          "recipient": "DEFENSE SYSTEMS AND SOLUTIONS",
+          "amount": 3601698.0,
+          "agency": "Department of the Army",
+          "description": "VDATS SUPPORT",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-17",
+          "award_id": "W58RGZ25F0392",
+          "recipient": "DEFENSE SYSTEMS AND SOLUTIONS",
+          "amount": 3601698.0,
+          "agency": "Department of the Army",
+          "description": "VDATS SUPPORT",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-17",
           "award_id": "W15QKN26FA371",
           "recipient": "DRS NETWORK & IMAGING SYSTEMS LLC",
           "amount": 3179392.0,
@@ -377,33 +388,24 @@
         },
         {
           "date": "2026-09-17",
-          "award_id": "FA862025FB120",
-          "recipient": "SIERRA NEVADA COMPANY, LLC",
-          "amount": 2467318.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "FA862025FB120",
-          "recipient": "SIERRA NEVADA COMPANY, LLC",
-          "amount": 2467318.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-17",
           "award_id": "HQ085426FE016",
           "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
           "amount": 2424972.28,
           "agency": "Missile Defense Agency",
           "description": "MISSILE DEFENSE AGENCY (MDA) MODELING AND SIMULATION VISTAS - THREAT AND ADVANCED SIMULATIONS DEVELOPMENT (MSV-TASD) EFFORTS.\\NSEE SECTION J ATTACHMENT 1A MSV-TASD-PWS",
           "naics": "332993"
+        },
+        {
+          "date": "2026-09-17",
+          "award_id": "N0001925F0062",
+          "recipient": "BELL BOEING JOINT PROJECT OFFICE",
+          "amount": 2377796.0,
+          "agency": "Department of the Navy",
+          "description": "EXERCISE AND FUND CLINS 0010, 0014, AND 0015. THIS MODIFICATION ALSO UPDATES THE DELIVERY DATE FOR THESE CLINS. THE STATEMENT OF WORK AND SUPPLIER TASK LIST IN SECTION J ARE ALSO UPDATED ACCORDINGLY.",
+          "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-17T13:39:58.920926+00:00"
+      "source_collected_at": "2026-12-17T22:23:26.539435+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -426,7 +428,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-15",
@@ -436,7 +438,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-15",
@@ -446,7 +448,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-11",
@@ -466,7 +468,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-12-10",
@@ -496,7 +498,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-12-10",
@@ -506,7 +508,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-12-10",
@@ -516,7 +518,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-12-09",
@@ -526,7 +528,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-09",
@@ -546,7 +548,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-08",
@@ -559,7 +561,7 @@
           "age": 9
         }
       ],
-      "source_collected_at": "2026-12-17T13:39:58.920926+00:00"
+      "source_collected_at": "2026-12-17T22:23:26.539435+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -610,12 +612,12 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-17T13:39:58.920926+00:00"
+      "source_collected_at": "2026-12-17T22:23:26.539435+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
-      "score": 16.8,
-      "status": "BASELINE",
+      "score": 45.1,
+      "status": "ELEVATED",
       "weight": 0.1,
       "available": true,
       "retained": false,
@@ -625,33 +627,28 @@
         {
           "id": "PCOPPUSDM",
           "label": "Global copper",
-          "latest_date": "2026-10-01",
-          "latest_value": 14507.97,
-          "change_pct": 0.24,
-          "robust_z": -0.42,
-          "score": 0,
+          "latest_date": "2026-11-01",
+          "latest_value": 13108.56,
+          "change_pct": -9.65,
+          "robust_z": -2.47,
+          "score": 78.9,
           "url": "https://fred.stlouisfed.org/series/PCOPPUSDM"
         },
         {
           "id": "PNICKUSDM",
           "label": "Global nickel",
-          "latest_date": "2026-10-01",
-          "latest_value": 15436.32,
-          "change_pct": -5.28,
-          "robust_z": -1.44,
-          "score": 37.4,
+          "latest_date": "2026-11-01",
+          "latest_value": 15645.92,
+          "change_pct": 1.36,
+          "robust_z": 0.6,
+          "score": 3.8,
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-17T13:39:58.920926+00:00"
+      "source_collected_at": "2026-12-17T22:23:26.539435+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-13T19:57:32.338447+00:00",
-      "score": 21.2,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-14T06:55:05.549416+00:00",
       "score": 21.1,
@@ -945,6 +942,11 @@
     {
       "generated": "2026-12-17T13:39:58.920926+00:00",
       "score": 30.0,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-17T22:23:26.539435+00:00",
+      "score": 37.8,
       "status": "WATCH"
     }
   ],
