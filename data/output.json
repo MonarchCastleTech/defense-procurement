@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-16T21:19:48.890768+00:00",
+    "generated": "2026-12-17T06:25:55.654896+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -11,217 +11,212 @@
     "source_notes": []
   },
   "warning": {
-    "score": 25.8,
-    "raw_score": 25.8,
+    "score": 30.0,
+    "raw_score": 30.0,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Defense procurement acceleration pressure is watch at 25.8/100.",
+    "headline": "Defense procurement acceleration pressure is watch at 30.0/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
     "eu_notices": {
       "key": "eu_notices",
-      "score": 31.8,
-      "status": "WATCH",
+      "score": 45.9,
+      "status": "ELEVATED",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 577,
-      "current_14d_weekly_equivalent": 42.0,
-      "baseline_weekly_median": 41.0,
-      "anomaly_z": 0.19,
+      "coverage": 594,
+      "current_14d_weekly_equivalent": 49.5,
+      "baseline_weekly_median": 39.5,
+      "anomaly_z": 1.93,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
         {
-          "id": "871550-2026",
-          "date": "2026-12-16",
-          "title": "Germany – Command, control, communication and computer systems – Lieferung, Installation und Inbetriebnahme von Leitstellentechniken u. d. Ausrüstung der Stabsstelle",
-          "buyer": "Landratsamt Ortenaukreis",
-          "country": "DEU",
-          "cpv": [
-            "35710000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/871550-2026"
-        },
-        {
-          "id": "872347-2026",
-          "date": "2026-12-16",
-          "title": "Germany – Vehicles for the emergency services – Rahmenvereinbarung zur Beschaffung von Einsatzfahrzeugen für Feuerwehr und Rettungsdienst der Stadt Leipzig",
-          "buyer": "Stadt Leipzig",
-          "country": "DEU",
-          "cpv": [
-            "34144200",
-            "35412500"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/872347-2026"
-        },
-        {
-          "id": "871735-2026",
-          "date": "2026-12-16",
-          "title": "Poland – Electronic intelligence system – Zakup systemu detekcji i neutralizacji Bezzałogowych Statków Powietrznych dla PGE GiEK S.A. Oddział: KWB, ELB, KWT, ELT oraz ELO",
-          "buyer": "PGE GÓRNICTWO I ENERGETYKA KONWENCJONALNA SPÓŁKA AKCYJNA",
-          "country": "POL",
-          "cpv": [
-            "35721000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/871735-2026"
-        },
-        {
-          "id": "870737-2026",
-          "date": "2026-12-16",
-          "title": "Finland – Surveillance and security systems and devices – Turvallisuustekniikka 2026–2030",
-          "buyer": "Liikenteenohjausyhtiö Fintraffic Oy",
-          "country": "FIN",
-          "cpv": [
-            "35120000",
-            "98395000",
-            "71354200",
-            "31682500"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/870737-2026"
-        },
-        {
-          "id": "872467-2026",
-          "date": "2026-12-16",
-          "title": "Germany – Battle simulators – Änderungsvertrag über die Herstellung, Lieferung und Integration des Gesamtsystems GÜZ AGDUS Handwaffen 2. Generation",
-          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
-          "country": "DEU",
-          "cpv": [
-            "35740000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/872467-2026"
-        },
-        {
-          "id": "874493-2026",
-          "date": "2026-12-16",
-          "title": "Poland – Ammunition for naval warfare – Dostawa amunicji do okrętowych zestawów zakłóceń radioelektronicznych.",
-          "buyer": "Agencja Uzbrojenia",
-          "country": "POL",
-          "cpv": [
-            "35332000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/874493-2026"
-        },
-        {
-          "id": "874374-2026",
-          "date": "2026-12-16",
-          "title": "France – Police equipment – ACHAT DE FOURNITURES POUR LES MISSIONS DE POLICE EFFECTUEES PAR L’ONF",
-          "buyer": "OFFICE NATIONAL DES FORETS",
-          "country": "FRA",
-          "cpv": [
-            "35200000",
-            "35300000",
-            "35815100"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/874374-2026"
-        },
-        {
-          "id": "871802-2026",
-          "date": "2026-12-16",
-          "title": "Germany – Military vehicles and associated parts – 6003111593-BAAINBw E2.3Y",
+          "id": "877412-2026",
+          "date": "2026-12-17",
+          "title": "Germany – Military vehicles and associated parts – 6002794543-BAAINBw E2.3Y - E23Y002936 - Achsen",
           "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
           "country": "DEU",
           "cpv": [
             "35400000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/871802-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/877412-2026"
         },
         {
-          "id": "871902-2026",
-          "date": "2026-12-16",
-          "title": "Spain – Shells – Adquisición de munición ACA de 105 MM",
-          "buyer": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
-          "country": "ESP",
-          "cpv": [
-            "35331200"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/871902-2026"
-        },
-        {
-          "id": "872031-2026",
-          "date": "2026-12-16",
-          "title": "Netherlands – Military aircrafts, missiles and spacecrafts – Warheads M151 APKWS",
-          "buyer": "Ministerie van Defensie",
-          "country": "NLD",
-          "cpv": [
-            "35600000",
-            "35620000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/872031-2026"
-        },
-        {
-          "id": "874185-2026",
-          "date": "2026-12-16",
-          "title": "Latvia – Weapons, ammunition and associated parts – Granātmetēju munīcijas un rokas granātu iegāde uz 3 gadiem",
-          "buyer": "Nodrošinājuma valsts aģentūra",
-          "country": "LVA",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/874185-2026"
-        },
-        {
-          "id": "869346-2026",
-          "date": "2026-12-15",
-          "title": "France – Commissioning of heating installations – Maintenance, diagnostic, mise à niveau et exploitation des GTB des bâtiments et des collèges du Département des Pyrénées-Atlantiques",
-          "buyer": "Département des Pyrénées-Atlantiques",
-          "country": "FRA",
-          "cpv": [
-            "50721000",
-            "35710000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/869346-2026"
-        },
-        {
-          "id": "869507-2026",
-          "date": "2026-12-15",
-          "title": "Spain – Shells – Adquisición de munición ACA de 105 MM",
-          "buyer": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
-          "country": "ESP",
-          "cpv": [
-            "35331200"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/869507-2026"
-        },
-        {
-          "id": "868649-2026",
-          "date": "2026-12-15",
-          "title": "Germany – Weapons, ammunition and associated parts – Kampfmesser inkl. Ersatzteile, Rahmenvereinbarungen",
-          "buyer": "Bw Bekleidungsmanagement GmbH",
-          "country": "DEU",
-          "cpv": [
-            "35300000",
-            "35311000",
-            "35311200",
-            "35311300"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/868649-2026"
-        },
-        {
-          "id": "869158-2026",
-          "date": "2026-12-15",
-          "title": "Germany – Firefighting vehicles – Ausschreibung von vier Mannschaftstransportfahrzeugen für die Feuerwehr Remscheid",
-          "buyer": "Stadt Remscheid, Fachdienst Recht und Vergabe, Abteilung Zentrale Vergabestelle",
-          "country": "DEU",
-          "cpv": [
-            "34144210",
-            "35412200"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/869158-2026"
-        },
-        {
-          "id": "867961-2026",
-          "date": "2026-12-14",
-          "title": "Germany – Electronic warfare systems and counter measures – HAM-Anbindung - MEDUSA",
+          "id": "876867-2026",
+          "date": "2026-12-17",
+          "title": "Germany – Military vehicles and associated parts – 6003089906-BAAINBw E2.3Y_E23Y003292",
           "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
           "country": "DEU",
           "cpv": [
-            "35730000"
+            "35400000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/867961-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/876867-2026"
+        },
+        {
+          "id": "879364-2026",
+          "date": "2026-12-17",
+          "title": "Spain – Electronic and electrical spare parts for warships – Contrato para el Sostenimiento Integral de las CONSOLAS Navales Multifunción CONAM, de los Sistemas de Navegación WECDIS y de sus equipos asociados instalados en Buques de la Armada.",
+          "buyer": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+          "country": "ESP",
+          "cpv": [
+            "35522000",
+            "35712000",
+            "50660000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/879364-2026"
+        },
+        {
+          "id": "879510-2026",
+          "date": "2026-12-17",
+          "title": "Spain – Firearms – Suministro de Fusiles de Asalto",
+          "buyer": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+          "country": "ESP",
+          "cpv": [
+            "35320000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/879510-2026"
+        },
+        {
+          "id": "876998-2026",
+          "date": "2026-12-17",
+          "title": "Bulgaria – Cartridges – Доставка на боеприпаси по 12 обособени позиции",
+          "buyer": "Дирекция Управление на собствеността и социални дейности /ДУССД/ към Министерство на вътрешните работи - МВР",
+          "country": "BGR",
+          "cpv": [
+            "35331500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/876998-2026"
+        },
+        {
+          "id": "879302-2026",
+          "date": "2026-12-17",
+          "title": "Germany – Cartridges – Patronen 5,56mm x 45 Manöver, Messing (AL08)",
+          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+          "country": "DEU",
+          "cpv": [
+            "35331500",
+            "35300000",
+            "35330000",
+            "35331000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/879302-2026"
+        },
+        {
+          "id": "879500-2026",
+          "date": "2026-12-17",
+          "title": "France – Weapons, ammunition and associated parts – Fourniture d'armement pour la Police Municipale de la Ville de Grenoble",
+          "buyer": "VILLE DE GRENOBLE",
+          "country": "FRA",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/879500-2026"
+        },
+        {
+          "id": "879538-2026",
+          "date": "2026-12-17",
+          "title": "Italy – Weapons, ammunition and associated parts – FORNITURA DI 120000 COLPI CAL 20x102mm DELLA TIPOLOGIA TARGET PRACTICE (M55A2) NASTRATI CON MAGLIE DEL TIPO M14A2 CORREDATI DALLA RELATIVA DOCUMENTAZIONE TECNICA E DALLO STUDIO DI DISTRIBUZIONE DEGLI INQUINANTI",
+          "buyer": "DIREZIONE GENERALE DEGLI ARMAMENTI AERONAUTICI (ARMAEREO)",
+          "country": "ITA",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/879538-2026"
+        },
+        {
+          "id": "878772-2026",
+          "date": "2026-12-17",
+          "title": "Spain – Shells – Adquisición de munición ACA de 105 MM",
+          "buyer": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
+          "country": "ESP",
+          "cpv": [
+            "35331200"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/878772-2026"
+        },
+        {
+          "id": "878614-2026",
+          "date": "2026-12-17",
+          "title": "Poland – Ammunition for aerial warfare – Dostawa amunicji ćwiczebnej 20 mm do F-16",
+          "buyer": "Agencja Uzbrojenia",
+          "country": "POL",
+          "cpv": [
+            "35333000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/878614-2026"
+        },
+        {
+          "id": "879361-2026",
+          "date": "2026-12-17",
+          "title": "Bulgaria – Cartridges – Доставка на боеприпаси по 12 обособени позиции",
+          "buyer": "Дирекция Управление на собствеността и социални дейности /ДУССД/ към Министерство на вътрешните работи - МВР",
+          "country": "BGR",
+          "cpv": [
+            "35331500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/879361-2026"
+        },
+        {
+          "id": "879898-2026",
+          "date": "2026-12-17",
+          "title": "Sweden – Battle simulators – VMH Underhållsavtal StrisimPC/VBS",
+          "buyer": "FMV",
+          "country": "SWE",
+          "cpv": [
+            "35740000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/879898-2026"
+        },
+        {
+          "id": "878491-2026",
+          "date": "2026-12-17",
+          "title": "France – Ammunition for naval warfare – Fourniture de cibles perdables d’entrainement à la lutte sous la mer aérolargables, destinées à l’entraînement élémentaire des équipages de la Marine nationale et réalisation de prestations associées",
+          "buyer": "Direction Générale de l’Armement / DOMN / Service des achats d'armement",
+          "country": "FRA",
+          "cpv": [
+            "35332000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/878491-2026"
+        },
+        {
+          "id": "878493-2026",
+          "date": "2026-12-17",
+          "title": "Portugal – Training aircrafts – 3026008471 - FORNECIMENTO DE SISTEMAS UAV COSTEIROS – Projeto nº PT/2024/FSI/12",
+          "buyer": "Direção-Geral da Autoridade Marítima",
+          "country": "PRT",
+          "cpv": [
+            "35611500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/878493-2026"
+        },
+        {
+          "id": "879366-2026",
+          "date": "2026-12-17",
+          "title": "Germany – Satellite-related communications equipment – Informationseinholung im Rahmen einer Markterkundung für die Beschaffung einer „Multi-Mission-Kontrollsoftware für militärische Satelliten“",
+          "buyer": "Deutsche Raumfahrtagentur im Deutschen Zentrum für Luft- und Raumfahrt e.V.",
+          "country": "DEU",
+          "cpv": [
+            "32530000",
+            "35712000",
+            "35720000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/879366-2026"
+        },
+        {
+          "id": "875732-2026",
+          "date": "2026-12-17",
+          "title": "Slovenia – Military electronic systems – Integracija artilerijskega informacijskega sistema ATLAS in nakup opreme za izvidnike artilerije ATLAS FCS Integration and FO Equipment Procurement",
+          "buyer": "MINISTRSTVO ZA OBRAMBO",
+          "country": "SVN",
+          "cpv": [
+            "35700000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/875732-2026"
         }
       ],
-      "source_collected_at": "2026-12-16T21:19:48.890768+00:00"
+      "source_collected_at": "2026-12-17T06:25:55.654896+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -232,8 +227,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 34,
-      "freshness_factor": 0.72,
+      "reporting_lag_days": 35,
+      "freshness_factor": 0.71,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -408,7 +403,7 @@
           "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-16T21:19:48.890768+00:00"
+      "source_collected_at": "2026-12-17T06:25:55.654896+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -419,8 +414,8 @@
       "retained": false,
       "coverage": 86,
       "current_14d_weekly_equivalent": 27.25,
-      "baseline_weekly_median": 8.0,
-      "anomaly_z": 2.6,
+      "baseline_weekly_median": 6.5,
+      "anomaly_z": 3.29,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
         {
@@ -564,7 +559,7 @@
           "age": 8
         }
       ],
-      "source_collected_at": "2026-12-16T21:19:48.890768+00:00"
+      "source_collected_at": "2026-12-17T06:25:55.654896+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -615,7 +610,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-16T21:19:48.890768+00:00"
+      "source_collected_at": "2026-12-17T06:25:55.654896+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -648,15 +643,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-16T21:19:48.890768+00:00"
+      "source_collected_at": "2026-12-17T06:25:55.654896+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-12T20:18:50.427749+00:00",
-      "score": 22.6,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-13T07:06:10.091943+00:00",
       "score": 21.2,
@@ -950,6 +940,11 @@
     {
       "generated": "2026-12-16T21:19:48.890768+00:00",
       "score": 25.8,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-17T06:25:55.654896+00:00",
+      "score": 30.0,
       "status": "WATCH"
     }
   ],
