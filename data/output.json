@@ -1,14 +1,16 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-18T13:13:45.826061+00:00",
-    "mode": "live",
+    "generated": "2026-12-18T22:20:05.927403+00:00",
+    "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–90 days",
     "classification": "procurement-acceleration-screening-not-conflict-probability-or-contract-forecast",
     "coverage": "5/5",
-    "confidence": "HIGH",
-    "source_notes": []
+    "confidence": "MEDIUM",
+    "source_notes": [
+      "critical_materials: retained (HTTPError)"
+    ]
   },
   "warning": {
     "score": 39.2,
@@ -45,6 +47,28 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/882992-2026"
         },
         {
+          "id": "881464-2026",
+          "date": "2026-12-18",
+          "title": "Romania – Command, control, communication and computer systems – CS nr. 1 la Acordul cadru privind furnizarea de produse avand ca obiect ,,Centrul de comanda mobil (autoutilitara)\" in cadrul Instrumentului SAFE",
+          "buyer": "Direcția Generală de Protecție Internă",
+          "country": "ROU",
+          "cpv": [
+            "35710000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/881464-2026"
+        },
+        {
+          "id": "881282-2026",
+          "date": "2026-12-18",
+          "title": "Poland – Cartridges – Dostawa 30 mm naboi z pociskiem ćwiczebnym bez smugacza TP lub równoważnych.",
+          "buyer": "Agencja Uzbrojenia",
+          "country": "POL",
+          "cpv": [
+            "35331500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/881282-2026"
+        },
+        {
           "id": "883046-2026",
           "date": "2026-12-18",
           "title": "Denmark – Security, fire-fighting, police and defence equipment – Request for Information - Anskaffelse af ISR og FPV droner i regi af FMI Droneplan",
@@ -67,28 +91,6 @@
             "38650000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/883350-2026"
-        },
-        {
-          "id": "881464-2026",
-          "date": "2026-12-18",
-          "title": "Romania – Command, control, communication and computer systems – CS nr. 1 la Acordul cadru privind furnizarea de produse avand ca obiect ,,Centrul de comanda mobil (autoutilitara)\" in cadrul Instrumentului SAFE",
-          "buyer": "Direcția Generală de Protecție Internă",
-          "country": "ROU",
-          "cpv": [
-            "35710000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/881464-2026"
-        },
-        {
-          "id": "881282-2026",
-          "date": "2026-12-18",
-          "title": "Poland – Cartridges – Dostawa 30 mm naboi z pociskiem ćwiczebnym bez smugacza TP lub równoważnych.",
-          "buyer": "Agencja Uzbrojenia",
-          "country": "POL",
-          "cpv": [
-            "35331500"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/881282-2026"
         },
         {
           "id": "880980-2026",
@@ -222,7 +224,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/877412-2026"
         }
       ],
-      "source_collected_at": "2026-12-18T13:13:45.826061+00:00"
+      "source_collected_at": "2026-12-18T22:20:05.927403+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -320,6 +322,15 @@
         },
         {
           "date": "2026-09-18",
+          "award_id": "FA862026FB052",
+          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+          "amount": 18867870.0,
+          "agency": "Department of the Air Force",
+          "description": "AFLCMC/WI",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-18",
           "award_id": "M6785426F1012",
           "recipient": "ANDURIL INDUSTRIES, INC.",
           "amount": 15722035.0,
@@ -398,18 +409,9 @@
           "agency": "U.S. Special Operations Command",
           "description": "MODERNIZE THE EXISTING/PREVIOUSLY QUALIFIED DAMPER",
           "naics": "332994"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA868922FB001",
-          "recipient": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.",
-          "amount": 3552164.51,
-          "agency": "Department of the Air Force",
-          "description": "AWARD FOR LEAD OFF HITTER 5",
-          "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-18T13:13:45.826061+00:00"
+      "source_collected_at": "2026-12-18T22:20:05.927403+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -432,7 +434,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-15",
@@ -442,7 +444,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-15",
@@ -452,7 +454,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-11",
@@ -472,7 +474,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-10",
@@ -502,7 +504,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-10",
@@ -512,7 +514,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-10",
@@ -522,7 +524,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-09",
@@ -532,7 +534,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 8
+          "age": 9
         },
         {
           "date": "2026-12-09",
@@ -552,7 +554,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 8
+          "age": 9
         },
         {
           "date": "2026-12-08",
@@ -565,7 +567,7 @@
           "age": 10
         }
       ],
-      "source_collected_at": "2026-12-18T13:13:45.826061+00:00"
+      "source_collected_at": "2026-12-18T22:20:05.927403+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -616,7 +618,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-18T13:13:45.826061+00:00"
+      "source_collected_at": "2026-12-18T22:20:05.927403+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -624,7 +626,7 @@
       "status": "ELEVATED",
       "weight": 0.1,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 2,
       "method": "Absolute robust-z of one-month copper and nickel returns.",
       "evidence": [
@@ -649,15 +651,11 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-18T13:13:45.826061+00:00"
+      "source_collected_at": "2026-12-18T13:13:45.826061+00:00",
+      "retained_reason": "HTTPError"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-14T22:40:46.696950+00:00",
-      "score": 21.1,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-15T07:01:28.794182+00:00",
       "score": 21.1,
@@ -950,6 +948,11 @@
     },
     {
       "generated": "2026-12-18T13:13:45.826061+00:00",
+      "score": 39.2,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-18T22:20:05.927403+00:00",
       "score": 39.2,
       "status": "WATCH"
     }
