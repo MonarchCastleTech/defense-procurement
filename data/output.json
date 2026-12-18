@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-18T05:47:33.656666+00:00",
+    "generated": "2026-12-18T13:13:45.826061+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -222,7 +222,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/877412-2026"
         }
       ],
-      "source_collected_at": "2026-12-18T05:47:33.656666+00:00"
+      "source_collected_at": "2026-12-18T13:13:45.826061+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -256,160 +256,160 @@
           "naics": "336411"
         },
         {
-          "date": "2026-09-17",
-          "award_id": "HQ014717C0032",
+          "date": "2026-09-18",
+          "award_id": "N0001926F2191",
           "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 152185163.13,
-          "agency": "Missile Defense Agency",
-          "description": "TERMINAL HIGH ALTITUDE AREA DEFENSE (THAAD) PRODUCTION CONTRACT.",
-          "naics": "336414"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "FA862117C6398",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 112407046.0,
-          "agency": "Department of the Air Force",
-          "description": "ROYAL SAUDI AIR FORCE F-LSSA AIRCRAFT TRAINING DEVICE PROGRAM",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "N0001926F0141",
-          "recipient": "BELL BOEING JOINT PROJECT OFFICE",
-          "amount": 42171113.81,
+          "amount": 872543143.0,
           "agency": "Department of the Navy",
-          "description": "CMV/MV-22 NACELLE IMPROVEMENTS KITS & PSAS",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "N0038325FX90S",
-          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
-          "amount": 35583978.54,
-          "agency": "Department of the Navy",
-          "description": "HUB,ROTOR,HELICOPTE",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "N0001918C1037",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 11931263.0,
-          "agency": "Department of the Navy",
-          "description": "ESTABLISH AND FUND CLIN 0516",
+          "description": "THE PURPOSE OF THIS MODIFICATION IS TO ADD SE SCOPE, ADDITIONAL FUNDING ON CLIN 2118, AND ADMINISTRATIVE CHANGES.",
           "naics": "336411"
         },
         {
-          "date": "2026-09-17",
-          "award_id": "FA862025FB129",
+          "date": "2026-09-18",
+          "award_id": "W58RGZ26C0008",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 234460581.9,
+          "agency": "Department of the Army",
+          "description": "UNDEFINITIZED CONTRACT ACTION (UCA) TO AWARD AP FUNDING FOR UP TO 10 US ARMY BLACKHAWK UH-60M AIRCRAFT",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "FA852626FB016",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 34286429.0,
+          "agency": "Department of the Air Force",
+          "description": "THE CONTRACTOR SHALL PROCURE AND DELIVER RHUD KIT MATERIAL AND SPARES TO RETROFIT AND SUSTAIN C-17 UNITED STATES AIR FORCE (USAF). THIS IS PHASE C OF THE RHUD RETROFIT PROGRAM. EXCEPTION TO COMPETITION: ONLY ONE RESPONSIBLE SOURCE.",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "FA863425FB002",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 33485770.0,
+          "agency": "Department of the Air Force",
+          "description": "F-15EX RETROFIT OF EX AIRCRAFT 1-20 TO LOT 3 BASELINE CAPABILITY",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "FA862516C6599",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 30838081.0,
+          "agency": "Department of the Air Force",
+          "description": "ACAT 1D, VC-25B PROGRAM, CLIN 0006, CLIN 0015 AND CLIN 0043 INCREMENTAL FUNDING",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "N0001926F0331",
+          "recipient": "BELL BOEING JOINT PROJECT OFFICE",
+          "amount": 19785639.0,
+          "agency": "Department of the Navy",
+          "description": "V-22 SOFTWARE RELEASE CANDIDATE (RC) 02",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "FA862026FB052",
           "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
-          "amount": 9956375.0,
+          "amount": 18867870.0,
           "agency": "Department of the Air Force",
           "description": "AFLCMC/WI",
           "naics": "336413"
         },
         {
-          "date": "2026-09-17",
-          "award_id": "FA865923FB006",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 7245459.85,
-          "agency": "Department of the Air Force",
-          "description": "THE SIAW IS AN AIR FORCE (AF) AIR-TO-GROUND WEAPON THAT WILL PROVIDE STRIKE CAPABILITY AGAINST TARGETS THAT CREATE THE ADVANCED ANTI-ACCESS/AREA DENIAL (A2/AD) ENVIRONMENT. SIAW PROVIDES AN OFFENSIVE AIR LAUNCHED LAND WARFARE CAPABILITY TO DESTROY HI",
-          "naics": "332993"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "W31P4Q25C0026",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 6000000.0,
-          "agency": "Department of the Army",
-          "description": "RIG-360 PHASE 3 INCREMENTAL FUNDING AND CLIN 2000 POP EXTENSION",
-          "naics": "336414"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "N6833526F1241",
-          "recipient": "CURTISS-WRIGHT FLOW CONTROL SERVICE, LLC",
-          "amount": 4389159.35,
+          "date": "2026-09-18",
+          "award_id": "M6785426F1012",
+          "recipient": "ANDURIL INDUSTRIES, INC.",
+          "amount": 15722035.0,
           "agency": "Department of the Navy",
-          "description": "SEE SUMMARY",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "W31P4Q26CA002",
-          "recipient": "THE ENTWISTLE COMPANY LLC",
-          "amount": 4148839.66,
-          "agency": "Department of the Army",
-          "description": "INERT WARHEADS FOR REDUCED RANGE PRACTICE ROCKETS, FISCAL YEARS 2026 THROUGH 2028",
+          "description": "DO3 MOD TO REOBLIGATE FUNDING FROM CLINS 0003 AND 0004 TO SLINS 0019AA-AC AND 0020AA-AC",
           "naics": "336419"
         },
         {
-          "date": "2026-09-17",
-          "award_id": "N0038325FX90V",
-          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
-          "amount": 3947948.13,
+          "date": "2026-09-18",
+          "award_id": "FA855625CB001",
+          "recipient": "RAYTHEON COMPANY",
+          "amount": 12642356.0,
+          "agency": "Department of the Air Force",
+          "description": "LIFE OF TYPE OBSOLESCENCE BUY - WAVE 12A",
+          "naics": "336414"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "W58RGZ26FA026",
+          "recipient": "SKYETON INC.",
+          "amount": 10640000.0,
+          "agency": "Department of the Army",
+          "description": "SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR SUPPORT",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "W31P4Q25F0082",
+          "recipient": "LOCKHEED MARTIN CORPORATION",
+          "amount": 10393349.0,
+          "agency": "Department of the Army",
+          "description": "PRECISION STRIKE MISSILE (PRSM) FOR FISCAL YEAR 2025-2029 INDEFINITE DELIVERY, INDEFINITE QUANTITY (IDIQ) DELIVERY ORDERS E0C5.",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "W31P4Q26F0023",
+          "recipient": "LOCKHEED MARTIN CORPORATION",
+          "amount": 10169783.06,
+          "agency": "Department of the Army",
+          "description": "PRECISION STRIKE MISSILE (PRSM) FOR FISCAL YEARS (FY) 2025-2029 INDEFINITE DELIVERY / INDEFINITE QUANTITY (IDIQ) DELIVERY ORDER FRP 1 FY26.",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "N0001925F2096",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 7601199.0,
           "agency": "Department of the Navy",
-          "description": "BLADE, MAIN",
-          "naics": "336413"
+          "description": "OUTSIDE THE CONTINENTAL UNITED STATES (OCONUS) CONTRACTOR LOGISTICS SUPPORT (CLS) FOR THE P-8A POSEIDON AIRCRAFT FOR THE GOVERNMENT OF GERMANY (DEU)",
+          "naics": "336412"
         },
         {
-          "date": "2026-09-17",
-          "award_id": "W58RGZ25F0392",
-          "recipient": "DEFENSE SYSTEMS AND SOLUTIONS",
-          "amount": 3601698.0,
-          "agency": "Department of the Army",
-          "description": "VDATS SUPPORT",
-          "naics": "336413"
+          "date": "2026-09-18",
+          "award_id": "FA862025FB118",
+          "recipient": "VERTEX MODERNIZATION AND SUSTAINMENT LLC",
+          "amount": 4680861.0,
+          "agency": "Department of the Air Force",
+          "description": "AFLCMC/WI",
+          "naics": "336419"
         },
         {
-          "date": "2026-09-17",
-          "award_id": "W15QKN26FA371",
-          "recipient": "DRS NETWORK & IMAGING SYSTEMS LLC",
-          "amount": 3179392.0,
-          "agency": "Department of the Army",
-          "description": "TASK ORDER 08 TO TO SUPPORT THE PRODUCT IMPROVEMENT OF THE POWER DISTRIBUTION ASSEMBLY (PDA) TO THE POWER BATTERY SYSTEM (PBS)",
+          "date": "2026-09-18",
+          "award_id": "FA857823F0001",
+          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+          "amount": 4135041.94,
+          "agency": "Department of the Air Force",
+          "description": "CONTRACTOR LOGISTICS SUPPORT AND SUSTAINMENT (CLS VII) OF THE RQ-4 GLOBAL HAWK PLATFORM.",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "H9224126FE051",
+          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+          "amount": 3566621.3,
+          "agency": "U.S. Special Operations Command",
+          "description": "MODERNIZE THE EXISTING/PREVIOUSLY QUALIFIED DAMPER",
           "naics": "332994"
         },
         {
-          "date": "2026-09-17",
-          "award_id": "N0001926F1204",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 3131266.44,
-          "agency": "Department of the Navy",
-          "description": "ACQUIRE TECHNICAL MANUALS CONSISTING OF (IPB) FOR USMC CH-53K(R) AIRFRAME AND STRUCTURAL ASSEMBLIES, COMPONENTS, AND PARTS. EFFECTIVITIES INCLUDE (SDTA) THROUGH LAST FULL RATE PRODUCTION (FRP) LOT 9 AIRCRAFT (BUNO 169019 TO 170709)",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "FA862025FB120",
-          "recipient": "SIERRA NEVADA COMPANY, LLC",
-          "amount": 2467318.0,
+          "date": "2026-09-18",
+          "award_id": "FA868922FB001",
+          "recipient": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.",
+          "amount": 3552164.51,
           "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "HQ085426FE016",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 2424972.28,
-          "agency": "Missile Defense Agency",
-          "description": "MISSILE DEFENSE AGENCY (MDA) MODELING AND SIMULATION VISTAS - THREAT AND ADVANCED SIMULATIONS DEVELOPMENT (MSV-TASD) EFFORTS.\\NSEE SECTION J ATTACHMENT 1A MSV-TASD-PWS",
-          "naics": "332993"
-        },
-        {
-          "date": "2026-09-17",
-          "award_id": "N0001924F0571",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 2314373.0,
-          "agency": "Department of the Navy",
-          "description": "GOVERNMENT PROPERTY DISPOSITION OF PRODUCTION LINE TOOLING",
-          "naics": "336413"
+          "description": "AWARD FOR LEAD OFF HITTER 5",
+          "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-18T05:47:33.656666+00:00"
+      "source_collected_at": "2026-12-18T13:13:45.826061+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -462,7 +462,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-12-10",
@@ -482,7 +482,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-10",
@@ -492,7 +492,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-10",
@@ -542,7 +542,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 8
+          "age": 9
         },
         {
           "date": "2026-12-09",
@@ -562,10 +562,10 @@
             "missile"
           ],
           "weight": 3,
-          "age": 9
+          "age": 10
         }
       ],
-      "source_collected_at": "2026-12-18T05:47:33.656666+00:00"
+      "source_collected_at": "2026-12-18T13:13:45.826061+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -616,7 +616,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-18T05:47:33.656666+00:00"
+      "source_collected_at": "2026-12-18T13:13:45.826061+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -649,15 +649,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-18T05:47:33.656666+00:00"
+      "source_collected_at": "2026-12-18T13:13:45.826061+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-14T18:25:33.196977+00:00",
-      "score": 21.1,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-14T22:40:46.696950+00:00",
       "score": 21.1,
@@ -950,6 +945,11 @@
     },
     {
       "generated": "2026-12-18T05:47:33.656666+00:00",
+      "score": 39.2,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-18T13:13:45.826061+00:00",
       "score": 39.2,
       "status": "WATCH"
     }
