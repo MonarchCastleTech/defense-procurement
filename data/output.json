@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-19T05:38:39.081246+00:00",
+    "generated": "2026-12-19T12:40:26.343706+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -224,7 +224,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/877412-2026"
         }
       ],
-      "source_collected_at": "2026-12-19T05:38:39.081246+00:00"
+      "source_collected_at": "2026-12-19T12:40:26.343706+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -258,12 +258,66 @@
           "naics": "336411"
         },
         {
+          "date": "2026-09-19",
+          "award_id": "SPE4AX26F496F",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 720.28,
+          "agency": "Defense Logistics Agency",
+          "description": "8512387521!HANGER,SLIDING DOOR",
+          "naics": "336412"
+        },
+        {
+          "date": "2026-09-19",
+          "award_id": "SPE7L126FATN9",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 235.81,
+          "agency": "Defense Logistics Agency",
+          "description": "4573113909!FILTER ELEMENT,FLUID",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-19",
+          "award_id": "SPE7L126FATP0",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 40.43,
+          "agency": "Defense Logistics Agency",
+          "description": "4573113910!FILTER ELEMENT,FLUID",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-19",
+          "award_id": "SPE7L126FATN7",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 8.16,
+          "agency": "Defense Logistics Agency",
+          "description": "4573113872!GASKET",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-19",
+          "award_id": "SPE7L126FATN8",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 5.4,
+          "agency": "Defense Logistics Agency",
+          "description": "4573113873!SEAL,NONMETALLIC ROUND SECTION",
+          "naics": "332994"
+        },
+        {
           "date": "2026-09-18",
           "award_id": "N0001926F2191",
           "recipient": "LOCKHEED MARTIN CORPORATION",
           "amount": 872543143.0,
           "agency": "Department of the Navy",
           "description": "THE PURPOSE OF THIS MODIFICATION IS TO ADD SE SCOPE, ADDITIONAL FUNDING ON CLIN 2118, AND ADMINISTRATIVE CHANGES.",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "W58RGZ26C0008",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 234460581.9,
+          "agency": "Department of the Army",
+          "description": "UNDEFINITIZED CONTRACT ACTION (UCA) TO AWARD AP FUNDING FOR UP TO 10 US ARMY BLACKHAWK UH-60M AIRCRAFT",
           "naics": "336411"
         },
         {
@@ -322,6 +376,15 @@
         },
         {
           "date": "2026-09-18",
+          "award_id": "FA862026FB052",
+          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+          "amount": 18867870.0,
+          "agency": "Department of the Air Force",
+          "description": "AFLCMC/WI",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-18",
           "award_id": "M6785426F1012",
           "recipient": "ANDURIL INDUSTRIES, INC.",
           "amount": 15722035.0,
@@ -346,72 +409,9 @@
           "agency": "Department of the Army",
           "description": "SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR SUPPORT",
           "naics": "336411"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "W31P4Q25F0082",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 10393349.0,
-          "agency": "Department of the Army",
-          "description": "PRECISION STRIKE MISSILE (PRSM) FOR FISCAL YEAR 2025-2029 INDEFINITE DELIVERY, INDEFINITE QUANTITY (IDIQ) DELIVERY ORDERS E0C5.",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "W31P4Q26F0023",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 10169783.06,
-          "agency": "Department of the Army",
-          "description": "PRECISION STRIKE MISSILE (PRSM) FOR FISCAL YEARS (FY) 2025-2029 INDEFINITE DELIVERY / INDEFINITE QUANTITY (IDIQ) DELIVERY ORDER FRP 1 FY26.",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "N0001925F2096",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 7601199.0,
-          "agency": "Department of the Navy",
-          "description": "OUTSIDE THE CONTINENTAL UNITED STATES (OCONUS) CONTRACTOR LOGISTICS SUPPORT (CLS) FOR THE P-8A POSEIDON AIRCRAFT FOR THE GOVERNMENT OF GERMANY (DEU)",
-          "naics": "336412"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA862025FB118",
-          "recipient": "VERTEX MODERNIZATION AND SUSTAINMENT LLC",
-          "amount": 4680861.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336419"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA857823F0001",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 4135041.94,
-          "agency": "Department of the Air Force",
-          "description": "CONTRACTOR LOGISTICS SUPPORT AND SUSTAINMENT (CLS VII) OF THE RQ-4 GLOBAL HAWK PLATFORM.",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "H9224126FE051",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 3566621.3,
-          "agency": "U.S. Special Operations Command",
-          "description": "MODERNIZE THE EXISTING/PREVIOUSLY QUALIFIED DAMPER",
-          "naics": "332994"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA868922FB001",
-          "recipient": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.",
-          "amount": 3552164.51,
-          "agency": "Department of the Air Force",
-          "description": "AWARD FOR LEAD OFF HITTER 5",
-          "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-19T05:38:39.081246+00:00"
+      "source_collected_at": "2026-12-19T12:40:26.343706+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -464,7 +464,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-10",
@@ -484,7 +484,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 8
+          "age": 9
         },
         {
           "date": "2026-12-10",
@@ -494,7 +494,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 8
+          "age": 9
         },
         {
           "date": "2026-12-10",
@@ -544,7 +544,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 9
+          "age": 10
         },
         {
           "date": "2026-12-09",
@@ -564,10 +564,10 @@
             "missile"
           ],
           "weight": 3,
-          "age": 10
+          "age": 11
         }
       ],
-      "source_collected_at": "2026-12-19T05:38:39.081246+00:00"
+      "source_collected_at": "2026-12-19T12:40:26.343706+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -618,7 +618,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-19T05:38:39.081246+00:00"
+      "source_collected_at": "2026-12-19T12:40:26.343706+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -656,11 +656,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-11-15T19:02:35.940389+00:00",
-      "score": 21.1,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-16T07:08:35.093853+00:00",
       "score": 22.9,
@@ -953,6 +948,11 @@
     },
     {
       "generated": "2026-12-19T05:38:39.081246+00:00",
+      "score": 39.2,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-19T12:40:26.343706+00:00",
       "score": 39.2,
       "status": "WATCH"
     }
