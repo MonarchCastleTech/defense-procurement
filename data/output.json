@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-18T22:20:05.927403+00:00",
+    "generated": "2026-12-19T05:38:39.081246+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -28,7 +28,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 601,
+      "coverage": 593,
       "current_14d_weekly_equivalent": 51.5,
       "baseline_weekly_median": 42.0,
       "anomaly_z": 3.2,
@@ -224,7 +224,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/877412-2026"
         }
       ],
-      "source_collected_at": "2026-12-18T22:20:05.927403+00:00"
+      "source_collected_at": "2026-12-19T05:38:39.081246+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -235,8 +235,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 36,
-      "freshness_factor": 0.7,
+      "reporting_lag_days": 37,
+      "freshness_factor": 0.69,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -309,15 +309,6 @@
           "amount": 19785639.0,
           "agency": "Department of the Navy",
           "description": "V-22 SOFTWARE RELEASE CANDIDATE (RC) 02",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA862026FB052",
-          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
-          "amount": 18867870.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
           "naics": "336413"
         },
         {
@@ -409,9 +400,18 @@
           "agency": "U.S. Special Operations Command",
           "description": "MODERNIZE THE EXISTING/PREVIOUSLY QUALIFIED DAMPER",
           "naics": "332994"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "FA868922FB001",
+          "recipient": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.",
+          "amount": 3552164.51,
+          "agency": "Department of the Air Force",
+          "description": "AWARD FOR LEAD OFF HITTER 5",
+          "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-18T22:20:05.927403+00:00"
+      "source_collected_at": "2026-12-19T05:38:39.081246+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -567,7 +567,7 @@
           "age": 10
         }
       ],
-      "source_collected_at": "2026-12-18T22:20:05.927403+00:00"
+      "source_collected_at": "2026-12-19T05:38:39.081246+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -618,7 +618,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-18T22:20:05.927403+00:00"
+      "source_collected_at": "2026-12-19T05:38:39.081246+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -656,11 +656,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-11-15T07:01:28.794182+00:00",
-      "score": 21.1,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-15T19:02:35.940389+00:00",
       "score": 21.1,
@@ -953,6 +948,11 @@
     },
     {
       "generated": "2026-12-18T22:20:05.927403+00:00",
+      "score": 39.2,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-19T05:38:39.081246+00:00",
       "score": 39.2,
       "status": "WATCH"
     }
