@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-20T05:31:10.840343+00:00",
+    "generated": "2026-12-20T12:45:58.879035+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -224,7 +224,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/876867-2026"
         }
       ],
-      "source_collected_at": "2026-12-20T05:31:10.840343+00:00"
+      "source_collected_at": "2026-12-20T12:45:58.879035+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -258,160 +258,160 @@
           "naics": "336411"
         },
         {
-          "date": "2026-09-19",
-          "award_id": "SPE4AX26F496F",
-          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
-          "amount": 720.28,
-          "agency": "Defense Logistics Agency",
-          "description": "8512387521!HANGER,SLIDING DOOR",
-          "naics": "336412"
+          "date": "2026-09-20",
+          "award_id": "N0042123F0012",
+          "recipient": "SCIENCE AND ENGINEERING SERVICES, LLC",
+          "amount": 949820.88,
+          "agency": "Defense Contract Management Agency",
+          "description": "T-34 ACI O&A LABOR BASE YEAR",
+          "naics": "336411"
         },
         {
-          "date": "2026-09-19",
-          "award_id": "SPE7L126FATN9",
+          "date": "2026-09-20",
+          "award_id": "W911S226FA242",
+          "recipient": "VANTAGE ROBOTICS, INC.",
+          "amount": 72948.0,
+          "agency": "Department of the Army",
+          "description": "S2P2 : UAS SOLICITATION # W911S226U4461",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "W911S226PB424",
+          "recipient": "ROBOLINK, INC.",
+          "amount": 44181.12,
+          "agency": "Department of the Army",
+          "description": "S2P2: CODRONE EDU: SOLICITATION: W911S226U4470",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE7L126FATP4",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 1740.0,
+          "agency": "Defense Logistics Agency",
+          "description": "4573115682!WHEEL ASSEMBLY,PNEUMATIC TIRE",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE4A726F074B",
+          "recipient": "COTTONWOOD INC",
+          "amount": 980.7,
+          "agency": "Defense Logistics Agency",
+          "description": "8512387771!TIE DOWN,CARGO,AIRCRAFT",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE4A626FDFQ5",
+          "recipient": "HUDSON TECHNOLOGIES COMPANY",
+          "amount": 672.23,
+          "agency": "Defense Logistics Agency",
+          "description": "4573115684!CALIBRATING GAS MIXTURE",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE4A626FDFQ4",
+          "recipient": "HUDSON TECHNOLOGIES COMPANY",
+          "amount": 672.23,
+          "agency": "Defense Logistics Agency",
+          "description": "4573115683!CALIBRATING GAS MIXTURE",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE4A626FDFQ6",
+          "recipient": "HUDSON TECHNOLOGIES COMPANY",
+          "amount": 551.82,
+          "agency": "Defense Logistics Agency",
+          "description": "4573115685!CYLINDER,COMPRESSED GAS,OXYGEN",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE7L126FATP6",
           "recipient": "RDO AGRICULTURE EQUIPMENT CO",
           "amount": 235.81,
           "agency": "Defense Logistics Agency",
-          "description": "4573113909!FILTER ELEMENT,FLUID",
+          "description": "4573115957!FILTER ELEMENT,FLUID",
           "naics": "332994"
         },
         {
-          "date": "2026-09-19",
-          "award_id": "SPE7L126FATP0",
+          "date": "2026-09-20",
+          "award_id": "SPE7L126FATP7",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 235.81,
+          "agency": "Defense Logistics Agency",
+          "description": "4573115958!FILTER ELEMENT,FLUID",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE7L126FATP2",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 144.7,
+          "agency": "Defense Logistics Agency",
+          "description": "4573115680!STOP LIGHT-TAILLIGHT,VEHICULAR",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE4AX26F496H",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 134.11,
+          "agency": "Defense Logistics Agency",
+          "description": "8512387718!BOLT,EXTERNALLY RELIEVED BODY",
+          "naics": "336412"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE7L126FATP8",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 78.31,
+          "agency": "Defense Logistics Agency",
+          "description": "4573115959!AIR CLEANER,INTAKE",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE7L126FATP9",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 49.09,
+          "agency": "Defense Logistics Agency",
+          "description": "4573115960!AIR CLEANER,INTAKE",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE7L126FATQ1",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 41.82,
+          "agency": "Defense Logistics Agency",
+          "description": "4573116056!PARTS KIT,FLUID PRESSURE FILTER",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE7L126FATP3",
           "recipient": "RDO AGRICULTURE EQUIPMENT CO",
           "amount": 40.43,
           "agency": "Defense Logistics Agency",
-          "description": "4573113910!FILTER ELEMENT,FLUID",
+          "description": "4573115681!FILTER ELEMENT,FLUID",
           "naics": "332994"
         },
         {
-          "date": "2026-09-19",
-          "award_id": "SPE7L126FATN7",
+          "date": "2026-09-20",
+          "award_id": "SPE7L126FATP5",
           "recipient": "RDO AGRICULTURE EQUIPMENT CO",
-          "amount": 8.16,
+          "amount": 40.43,
           "agency": "Defense Logistics Agency",
-          "description": "4573113872!GASKET",
+          "description": "4573115956!FILTER ELEMENT,FLUID",
           "naics": "332994"
-        },
-        {
-          "date": "2026-09-19",
-          "award_id": "SPE7L126FATN8",
-          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
-          "amount": 5.4,
-          "agency": "Defense Logistics Agency",
-          "description": "4573113873!SEAL,NONMETALLIC ROUND SECTION",
-          "naics": "332994"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "N0001926F2191",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 872543143.0,
-          "agency": "Department of the Navy",
-          "description": "THE PURPOSE OF THIS MODIFICATION IS TO ADD SE SCOPE, ADDITIONAL FUNDING ON CLIN 2118, AND ADMINISTRATIVE CHANGES.",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "W58RGZ26C0008",
-          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
-          "amount": 234460581.9,
-          "agency": "Department of the Army",
-          "description": "UNDEFINITIZED CONTRACT ACTION (UCA) TO AWARD AP FUNDING FOR UP TO 10 US ARMY BLACKHAWK UH-60M AIRCRAFT",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "W58RGZ26C0008",
-          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
-          "amount": 234460581.9,
-          "agency": "Department of the Army",
-          "description": "UNDEFINITIZED CONTRACT ACTION (UCA) TO AWARD AP FUNDING FOR UP TO 10 US ARMY BLACKHAWK UH-60M AIRCRAFT",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA852626FB016",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 34286429.0,
-          "agency": "Department of the Air Force",
-          "description": "THE CONTRACTOR SHALL PROCURE AND DELIVER RHUD KIT MATERIAL AND SPARES TO RETROFIT AND SUSTAIN C-17 UNITED STATES AIR FORCE (USAF). THIS IS PHASE C OF THE RHUD RETROFIT PROGRAM. EXCEPTION TO COMPETITION: ONLY ONE RESPONSIBLE SOURCE.",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA863425FB002",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 33485770.0,
-          "agency": "Department of the Air Force",
-          "description": "F-15EX RETROFIT OF EX AIRCRAFT 1-20 TO LOT 3 BASELINE CAPABILITY",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA862516C6599",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 30838081.0,
-          "agency": "Department of the Air Force",
-          "description": "ACAT 1D, VC-25B PROGRAM, CLIN 0006, CLIN 0015 AND CLIN 0043 INCREMENTAL FUNDING",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "N0001926F0331",
-          "recipient": "BELL BOEING JOINT PROJECT OFFICE",
-          "amount": 19785639.0,
-          "agency": "Department of the Navy",
-          "description": "V-22 SOFTWARE RELEASE CANDIDATE (RC) 02",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA862026FB052",
-          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
-          "amount": 18867870.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA862026FB052",
-          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
-          "amount": 18867870.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "M6785426F1012",
-          "recipient": "ANDURIL INDUSTRIES, INC.",
-          "amount": 15722035.0,
-          "agency": "Department of the Navy",
-          "description": "DO3 MOD TO REOBLIGATE FUNDING FROM CLINS 0003 AND 0004 TO SLINS 0019AA-AC AND 0020AA-AC",
-          "naics": "336419"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA855625CB001",
-          "recipient": "RAYTHEON COMPANY",
-          "amount": 12642356.0,
-          "agency": "Department of the Air Force",
-          "description": "LIFE OF TYPE OBSOLESCENCE BUY - WAVE 12A",
-          "naics": "336414"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "W58RGZ26FA026",
-          "recipient": "SKYETON INC.",
-          "amount": 10640000.0,
-          "agency": "Department of the Army",
-          "description": "SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR SUPPORT",
-          "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-20T05:31:10.840343+00:00"
+      "source_collected_at": "2026-12-20T12:45:58.879035+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -464,7 +464,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 8
+          "age": 9
         },
         {
           "date": "2026-12-10",
@@ -484,7 +484,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 9
+          "age": 10
         },
         {
           "date": "2026-12-10",
@@ -494,7 +494,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 9
+          "age": 10
         },
         {
           "date": "2026-12-10",
@@ -544,7 +544,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 10
+          "age": 11
         },
         {
           "date": "2026-12-09",
@@ -564,10 +564,10 @@
             "missile"
           ],
           "weight": 3,
-          "age": 11
+          "age": 12
         }
       ],
-      "source_collected_at": "2026-12-20T05:31:10.840343+00:00"
+      "source_collected_at": "2026-12-20T12:45:58.879035+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -618,7 +618,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-20T05:31:10.840343+00:00"
+      "source_collected_at": "2026-12-20T12:45:58.879035+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -656,11 +656,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-11-17T08:21:53.529257+00:00",
-      "score": 23.3,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-17T21:16:19.477606+00:00",
       "score": 23.3,
@@ -953,6 +948,11 @@
     },
     {
       "generated": "2026-12-20T05:31:10.840343+00:00",
+      "score": 39.2,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-20T12:45:58.879035+00:00",
       "score": 39.2,
       "status": "WATCH"
     }
