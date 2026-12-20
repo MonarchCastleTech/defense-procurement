@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-20T12:45:58.879035+00:00",
+    "generated": "2026-12-20T21:52:09.998111+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -224,7 +224,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/876867-2026"
         }
       ],
-      "source_collected_at": "2026-12-20T12:45:58.879035+00:00"
+      "source_collected_at": "2026-12-20T21:52:09.998111+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -331,20 +331,20 @@
         },
         {
           "date": "2026-09-20",
-          "award_id": "SPE7L126FATP6",
-          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
-          "amount": 235.81,
-          "agency": "Defense Logistics Agency",
-          "description": "4573115957!FILTER ELEMENT,FLUID",
-          "naics": "332994"
-        },
-        {
-          "date": "2026-09-20",
           "award_id": "SPE7L126FATP7",
           "recipient": "RDO AGRICULTURE EQUIPMENT CO",
           "amount": 235.81,
           "agency": "Defense Logistics Agency",
           "description": "4573115958!FILTER ELEMENT,FLUID",
+          "naics": "332994"
+        },
+        {
+          "date": "2026-09-20",
+          "award_id": "SPE7L126FATP6",
+          "recipient": "RDO AGRICULTURE EQUIPMENT CO",
+          "amount": 235.81,
+          "agency": "Defense Logistics Agency",
+          "description": "4573115957!FILTER ELEMENT,FLUID",
           "naics": "332994"
         },
         {
@@ -411,7 +411,7 @@
           "naics": "332994"
         }
       ],
-      "source_collected_at": "2026-12-20T12:45:58.879035+00:00"
+      "source_collected_at": "2026-12-20T21:52:09.998111+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -434,7 +434,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 4
+          "age": 5
         },
         {
           "date": "2026-12-15",
@@ -444,7 +444,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 4
+          "age": 5
         },
         {
           "date": "2026-12-15",
@@ -454,7 +454,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 4
+          "age": 5
         },
         {
           "date": "2026-12-11",
@@ -474,7 +474,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 9
+          "age": 10
         },
         {
           "date": "2026-12-10",
@@ -504,7 +504,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 9
+          "age": 10
         },
         {
           "date": "2026-12-10",
@@ -514,7 +514,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 9
+          "age": 10
         },
         {
           "date": "2026-12-10",
@@ -524,7 +524,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 9
+          "age": 10
         },
         {
           "date": "2026-12-09",
@@ -534,7 +534,7 @@
             "missile"
           ],
           "weight": 3,
-          "age": 10
+          "age": 11
         },
         {
           "date": "2026-12-09",
@@ -554,7 +554,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 10
+          "age": 11
         },
         {
           "date": "2026-12-08",
@@ -567,7 +567,7 @@
           "age": 12
         }
       ],
-      "source_collected_at": "2026-12-20T12:45:58.879035+00:00"
+      "source_collected_at": "2026-12-20T21:52:09.998111+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -618,7 +618,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-20T12:45:58.879035+00:00"
+      "source_collected_at": "2026-12-20T21:52:09.998111+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -656,11 +656,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-11-17T21:16:19.477606+00:00",
-      "score": 23.3,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-18T07:51:36.133305+00:00",
       "score": 19.5,
@@ -953,6 +948,11 @@
     },
     {
       "generated": "2026-12-20T12:45:58.879035+00:00",
+      "score": 39.2,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-20T21:52:09.998111+00:00",
       "score": 39.2,
       "status": "WATCH"
     }
