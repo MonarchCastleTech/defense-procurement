@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-19T21:36:42.927538+00:00",
+    "generated": "2026-12-20T05:31:10.840343+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -35,6 +35,30 @@
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
         {
+          "id": "883046-2026",
+          "date": "2026-12-18",
+          "title": "Denmark – Security, fire-fighting, police and defence equipment – Request for Information - Anskaffelse af ISR og FPV droner i regi af FMI Droneplan",
+          "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
+          "country": "DNK",
+          "cpv": [
+            "35000000",
+            "35613000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/883046-2026"
+        },
+        {
+          "id": "883350-2026",
+          "date": "2026-12-18",
+          "title": "Latvia – Parts of firearms and ammunition – Trijkāja balsta komplektu piegāde",
+          "buyer": "Valsts aizsardzības loģistikas un iepirkumu centrs",
+          "country": "LVA",
+          "cpv": [
+            "35340000",
+            "38650000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/883350-2026"
+        },
+        {
           "id": "882992-2026",
           "date": "2026-12-18",
           "title": "Netherlands – Infantry fighting vehicles – CV90MKIV NE",
@@ -67,30 +91,6 @@
             "35331500"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/881282-2026"
-        },
-        {
-          "id": "883046-2026",
-          "date": "2026-12-18",
-          "title": "Denmark – Security, fire-fighting, police and defence equipment – Request for Information - Anskaffelse af ISR og FPV droner i regi af FMI Droneplan",
-          "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
-          "country": "DNK",
-          "cpv": [
-            "35000000",
-            "35613000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883046-2026"
-        },
-        {
-          "id": "883350-2026",
-          "date": "2026-12-18",
-          "title": "Latvia – Parts of firearms and ammunition – Trijkāja balsta komplektu piegāde",
-          "buyer": "Valsts aizsardzības loģistikas un iepirkumu centrs",
-          "country": "LVA",
-          "cpv": [
-            "35340000",
-            "38650000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883350-2026"
         },
         {
           "id": "880980-2026",
@@ -155,17 +155,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/883341-2026"
         },
         {
-          "id": "884747-2026",
-          "date": "2026-12-18",
-          "title": "France – Ammunition – Fourniture de munitions calibre 9x19 mm",
-          "buyer": "Office Français de la Biodiversité",
-          "country": "FRA",
-          "cpv": [
-            "35330000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/884747-2026"
-        },
-        {
           "id": "880600-2026",
           "date": "2026-12-18",
           "title": "Sweden – IT services: consulting, software development, Internet and support – Ledningssystem för informationssäkerhet",
@@ -180,26 +169,15 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/880600-2026"
         },
         {
-          "id": "883501-2026",
+          "id": "884747-2026",
           "date": "2026-12-18",
-          "title": "Spain – Shells – Adquisición de munición ACA de 105 MM",
-          "buyer": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
-          "country": "ESP",
-          "cpv": [
-            "35331200"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883501-2026"
-        },
-        {
-          "id": "883195-2026",
-          "date": "2026-12-18",
-          "title": "Spain – Ammunition – Adquisicion de granadas 40 x 53 mm",
-          "buyer": "Junta de Contratación del Ejército de Tierra",
-          "country": "ESP",
+          "title": "France – Ammunition – Fourniture de munitions calibre 9x19 mm",
+          "buyer": "Office Français de la Biodiversité",
+          "country": "FRA",
           "cpv": [
             "35330000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883195-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/884747-2026"
         },
         {
           "id": "881318-2026",
@@ -213,18 +191,40 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/881318-2026"
         },
         {
-          "id": "877412-2026",
+          "id": "883195-2026",
+          "date": "2026-12-18",
+          "title": "Spain – Ammunition – Adquisicion de granadas 40 x 53 mm",
+          "buyer": "Junta de Contratación del Ejército de Tierra",
+          "country": "ESP",
+          "cpv": [
+            "35330000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/883195-2026"
+        },
+        {
+          "id": "883501-2026",
+          "date": "2026-12-18",
+          "title": "Spain – Shells – Adquisición de munición ACA de 105 MM",
+          "buyer": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
+          "country": "ESP",
+          "cpv": [
+            "35331200"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/883501-2026"
+        },
+        {
+          "id": "876867-2026",
           "date": "2026-12-17",
-          "title": "Germany – Military vehicles and associated parts – 6002794543-BAAINBw E2.3Y - E23Y002936 - Achsen",
+          "title": "Germany – Military vehicles and associated parts – 6003089906-BAAINBw E2.3Y_E23Y003292",
           "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
           "country": "DEU",
           "cpv": [
             "35400000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/877412-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/876867-2026"
         }
       ],
-      "source_collected_at": "2026-12-19T21:36:42.927538+00:00"
+      "source_collected_at": "2026-12-20T05:31:10.840343+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -235,8 +235,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 37,
-      "freshness_factor": 0.69,
+      "reporting_lag_days": 38,
+      "freshness_factor": 0.68,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -313,6 +313,24 @@
         },
         {
           "date": "2026-09-18",
+          "award_id": "W58RGZ26C0008",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 234460581.9,
+          "agency": "Department of the Army",
+          "description": "UNDEFINITIZED CONTRACT ACTION (UCA) TO AWARD AP FUNDING FOR UP TO 10 US ARMY BLACKHAWK UH-60M AIRCRAFT",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "W58RGZ26C0008",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 234460581.9,
+          "agency": "Department of the Army",
+          "description": "UNDEFINITIZED CONTRACT ACTION (UCA) TO AWARD AP FUNDING FOR UP TO 10 US ARMY BLACKHAWK UH-60M AIRCRAFT",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-18",
           "award_id": "FA852626FB016",
           "recipient": "THE BOEING COMPANY",
           "amount": 34286429.0,
@@ -349,6 +367,24 @@
         },
         {
           "date": "2026-09-18",
+          "award_id": "FA862026FB052",
+          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+          "amount": 18867870.0,
+          "agency": "Department of the Air Force",
+          "description": "AFLCMC/WI",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-18",
+          "award_id": "FA862026FB052",
+          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+          "amount": 18867870.0,
+          "agency": "Department of the Air Force",
+          "description": "AFLCMC/WI",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-18",
           "award_id": "M6785426F1012",
           "recipient": "ANDURIL INDUSTRIES, INC.",
           "amount": 15722035.0,
@@ -373,45 +409,9 @@
           "agency": "Department of the Army",
           "description": "SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR SUPPORT",
           "naics": "336411"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "W31P4Q25F0082",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 10393349.0,
-          "agency": "Department of the Army",
-          "description": "PRECISION STRIKE MISSILE (PRSM) FOR FISCAL YEAR 2025-2029 INDEFINITE DELIVERY, INDEFINITE QUANTITY (IDIQ) DELIVERY ORDERS E0C5.",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "W31P4Q26F0023",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 10169783.06,
-          "agency": "Department of the Army",
-          "description": "PRECISION STRIKE MISSILE (PRSM) FOR FISCAL YEARS (FY) 2025-2029 INDEFINITE DELIVERY / INDEFINITE QUANTITY (IDIQ) DELIVERY ORDER FRP 1 FY26.",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "N0001925F2096",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 7601199.0,
-          "agency": "Department of the Navy",
-          "description": "OUTSIDE THE CONTINENTAL UNITED STATES (OCONUS) CONTRACTOR LOGISTICS SUPPORT (CLS) FOR THE P-8A POSEIDON AIRCRAFT FOR THE GOVERNMENT OF GERMANY (DEU)",
-          "naics": "336412"
-        },
-        {
-          "date": "2026-09-18",
-          "award_id": "FA862025FB118",
-          "recipient": "VERTEX MODERNIZATION AND SUSTAINMENT LLC",
-          "amount": 4680861.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336419"
         }
       ],
-      "source_collected_at": "2026-12-19T21:36:42.927538+00:00"
+      "source_collected_at": "2026-12-20T05:31:10.840343+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -567,7 +567,7 @@
           "age": 11
         }
       ],
-      "source_collected_at": "2026-12-19T21:36:42.927538+00:00"
+      "source_collected_at": "2026-12-20T05:31:10.840343+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -618,7 +618,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-19T21:36:42.927538+00:00"
+      "source_collected_at": "2026-12-20T05:31:10.840343+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -656,11 +656,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-11-16T22:26:39.589142+00:00",
-      "score": 22.9,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-17T08:21:53.529257+00:00",
       "score": 23.3,
@@ -953,6 +948,11 @@
     },
     {
       "generated": "2026-12-19T21:36:42.927538+00:00",
+      "score": 39.2,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-20T05:31:10.840343+00:00",
       "score": 39.2,
       "status": "WATCH"
     }
