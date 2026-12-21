@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-20T21:52:09.998111+00:00",
+    "generated": "2026-12-21T06:06:08.263652+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -9,15 +9,16 @@
     "coverage": "5/5",
     "confidence": "MEDIUM",
     "source_notes": [
+      "us_awards: retained (ReadTimeout)",
       "critical_materials: retained (HTTPError)"
     ]
   },
   "warning": {
-    "score": 39.2,
-    "raw_score": 34.2,
+    "score": 37.5,
+    "raw_score": 32.5,
     "concurrence_bonus": 5.0,
     "status": "WATCH",
-    "headline": "Defense procurement acceleration pressure is watch at 39.2/100.",
+    "headline": "Defense procurement acceleration pressure is watch at 37.5/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
@@ -28,27 +29,108 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 593,
-      "current_14d_weekly_equivalent": 51.5,
-      "baseline_weekly_median": 42.0,
+      "coverage": 615,
+      "current_14d_weekly_equivalent": 58.0,
+      "baseline_weekly_median": 39.0,
       "anomaly_z": 3.2,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
         {
-          "id": "883046-2026",
-          "date": "2026-12-18",
-          "title": "Denmark – Security, fire-fighting, police and defence equipment – Request for Information - Anskaffelse af ISR og FPV droner i regi af FMI Droneplan",
-          "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
-          "country": "DNK",
+          "id": "884978-2026",
+          "date": "2026-12-21",
+          "title": "Germany – Military vehicles and associated parts – 125_6003117958-BAAINBw E2.5F (Rohrwaffenbaugruppe)",
+          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung",
+          "country": "DEU",
           "cpv": [
-            "35000000",
-            "35613000"
+            "35400000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883046-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/884978-2026"
         },
         {
-          "id": "883350-2026",
-          "date": "2026-12-18",
+          "id": "885106-2026",
+          "date": "2026-12-21",
+          "title": "Romania – Command, control, communication systems – CS nr. 1 la AC nr. NS2074522 din 29.05.2026 privind furnizarea de produse avand ca obiect ,,Platformă integrată pentru comunicații avansate, acces securizat, prioritizarea traficului critic\" in cadrul Instrumentului SAFE",
+          "buyer": "Direcția Generală de Protecție Internă",
+          "country": "ROU",
+          "cpv": [
+            "35711000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/885106-2026"
+        },
+        {
+          "id": "886702-2026",
+          "date": "2026-12-21",
+          "title": "Germany – Firefighting vehicles – Erwerb von 4 Mannschaftstransportfahrzeugen (MTF)",
+          "buyer": "Stadtverwaltung Kaiserslautern - Stabstelle IV.1 Zentrale Vergabestelle",
+          "country": "DEU",
+          "cpv": [
+            "34144210",
+            "34139100",
+            "34139200",
+            "35412200"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/886702-2026"
+        },
+        {
+          "id": "889372-2026",
+          "date": "2026-12-21",
+          "title": "Finland – Engines and engine parts for military aerospace equipment – Adour moottorin korkeapaineahtimen siipisarjat",
+          "buyer": "Puolustusvoimat",
+          "country": "FIN",
+          "cpv": [
+            "35641100"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/889372-2026"
+        },
+        {
+          "id": "887916-2026",
+          "date": "2026-12-21",
+          "title": "Czechia – Parts of military vehicles – Náhradní díly pro LOV IVECO 2027-2030",
+          "buyer": "Česká republika - Ministerstvo obrany",
+          "country": "CZE",
+          "cpv": [
+            "35420000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/887916-2026"
+        },
+        {
+          "id": "886588-2026",
+          "date": "2026-12-21",
+          "title": "Spain – Aerial and related services – Servicios de vigilancia marítima sobre el Golfo de Guinea por medio de una aeronave tripulada y equipada para vigilancia marítima en beneficio de la Marina de Camerún con el objetivo de contribuir a la generación de una Recognized Maritime Picture (RMP), dentro del marco del proyecto financiado íntegramente con fondos de la UE por medio de la Medida de Asistencia (MA)",
+          "buyer": "Dirección de la Fundación para la Internacionalización de las Administraciones Públicas",
+          "country": "ESP",
+          "cpv": [
+            "60440000",
+            "34711300",
+            "35720000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/886588-2026"
+        },
+        {
+          "id": "886901-2026",
+          "date": "2026-12-21",
+          "title": "Romania – Electronic warfare systems and counter measures – SISTEM DE CONTRACARARE A AERONAVELOR FĂRĂ PILOT",
+          "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
+          "country": "ROU",
+          "cpv": [
+            "35730000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/886901-2026"
+        },
+        {
+          "id": "886461-2026",
+          "date": "2026-12-21",
+          "title": "Romania – Intelligence, surveillance, target acquisition and reconnaissance – Sistem electrono optic și acustic de evaluare și observare a tragerilor și bombardamentelor aeriene în ținte terestre",
+          "buyer": "Ministerul Apararii Nationale- UM 01836 Otopeni prin Compania Nationala Romtehnica S.A.",
+          "country": "ROU",
+          "cpv": [
+            "35720000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/886461-2026"
+        },
+        {
+          "id": "885458-2026",
+          "date": "2026-12-21",
           "title": "Latvia – Parts of firearms and ammunition – Trijkāja balsta komplektu piegāde",
           "buyer": "Valsts aizsardzības loģistikas un iepirkumu centrs",
           "country": "LVA",
@@ -56,175 +138,93 @@
             "35340000",
             "38650000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883350-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/885458-2026"
         },
         {
-          "id": "882992-2026",
-          "date": "2026-12-18",
-          "title": "Netherlands – Infantry fighting vehicles – CV90MKIV NE",
-          "buyer": "Ministerie van Defensie",
+          "id": "889797-2026",
+          "date": "2026-12-21",
+          "title": "Netherlands – Unmanned aerial vehicles – Unmanned Aircraft Systems (UAS)",
+          "buyer": "Belastingdienst, IUC Belastingdienst",
           "country": "NLD",
           "cpv": [
-            "35412100",
-            "35412000"
+            "35613000",
+            "34711200",
+            "50211000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/882992-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/889797-2026"
         },
         {
-          "id": "881464-2026",
-          "date": "2026-12-18",
-          "title": "Romania – Command, control, communication and computer systems – CS nr. 1 la Acordul cadru privind furnizarea de produse avand ca obiect ,,Centrul de comanda mobil (autoutilitara)\" in cadrul Instrumentului SAFE",
+          "id": "888394-2026",
+          "date": "2026-12-21",
+          "title": "Romania – Command, control, communication systems – CS nr. 1 la AC privind furnizarea de produse avand ca obiect ,,Laborator zonare tempest (autoutilitară și echipamente)\" in cadrul Instrumentului SAFE",
           "buyer": "Direcția Generală de Protecție Internă",
           "country": "ROU",
           "cpv": [
-            "35710000"
+            "35711000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/881464-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/888394-2026"
         },
         {
-          "id": "881282-2026",
-          "date": "2026-12-18",
-          "title": "Poland – Cartridges – Dostawa 30 mm naboi z pociskiem ćwiczebnym bez smugacza TP lub równoważnych.",
-          "buyer": "Agencja Uzbrojenia",
-          "country": "POL",
+          "id": "886159-2026",
+          "date": "2026-12-21",
+          "title": "Germany – Armoured personnel carriers – Feuerwache Neunkirchen - Lieferung 5 Mannschaftstransportwagen",
+          "buyer": "Kreisstadt Neunkirchen",
+          "country": "DEU",
           "cpv": [
-            "35331500"
+            "35412200",
+            "34144210",
+            "35110000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/881282-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/886159-2026"
         },
         {
-          "id": "880980-2026",
-          "date": "2026-12-18",
-          "title": "Poland – Construction work – Projekt i budowa drogi ekspresowej S7 na odcinku Płońsk–Czosnów, odcinek I od węzła „Siedlin” (bez węzła) do węzła „Załuski” (bez węzła)",
-          "buyer": "Skarb Państwa-Generalny, Dyrektor Dróg Krajowych i Autostrad, prowadzący postępowanie: Generalna Dyrekcja Dróg Krajowych i Autostrad, Oddział w Warszawie",
-          "country": "POL",
-          "cpv": [
-            "45000000",
-            "45233125",
-            "45233124",
-            "45221120"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/880980-2026"
-        },
-        {
-          "id": "884353-2026",
-          "date": "2026-12-18",
-          "title": "Poland – Weapons, ammunition and associated parts – Dostawa technicznych środków materiałowych, sprawdzianów i narzędzi specjalnych do broni strzeleckiej i lekkich moździerzy.",
-          "buyer": "1 REGIONALNA BAZA LOGISTYCZNA",
-          "country": "POL",
-          "cpv": [
-            "35300000",
-            "35341000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/884353-2026"
-        },
-        {
-          "id": "883205-2026",
-          "date": "2026-12-18",
-          "title": "Denmark – Boxes – Rammeaftale vedrørende levering af farligt gods plastkasser",
+          "id": "886286-2026",
+          "date": "2026-12-21",
+          "title": "Denmark – Battle simulators – Aftale om levering og servicering af ILDS-systemer til Forsvaret",
           "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
           "country": "DNK",
           "cpv": [
-            "44617000",
-            "44619000",
-            "44617300",
-            "44000000"
+            "35740000",
+            "50660000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883205-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/886286-2026"
         },
         {
-          "id": "883870-2026",
-          "date": "2026-12-18",
-          "title": "Greece – Intelligence, surveillance, target acquisition and reconnaissance – Προμήθεια και Εγκατάσταση Ηλεκτροπτικών Συστημάτων Επιτήρησης Απομακρυσμένου Ελέγχου",
-          "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
-          "country": "GRC",
+          "id": "886942-2026",
+          "date": "2026-12-21",
+          "title": "Romania – Military electronic systems – Modernizarea Sistemului integrat de Supraveghere a Frontierei Maritime – SCOMAR",
+          "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
+          "country": "ROU",
           "cpv": [
-            "35720000"
+            "35700000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883870-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/886942-2026"
         },
         {
-          "id": "883341-2026",
-          "date": "2026-12-18",
-          "title": "Czechia – Weapons, ammunition and associated parts – ŘS krátkého dosahu - pozemní vybavení - pořízení",
-          "buyer": "Ministerstvo obrany",
-          "country": "CZE",
+          "id": "889929-2026",
+          "date": "2026-12-21",
+          "title": "Denmark – Security, fire-fighting, police and defence equipment – Request for Information - Anskaffelse af ISR og FPV droner i regi af FMI Droneplan",
+          "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
+          "country": "DNK",
           "cpv": [
-            "35300000"
+            "35000000",
+            "35613000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883341-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/889929-2026"
         },
         {
-          "id": "880600-2026",
-          "date": "2026-12-18",
-          "title": "Sweden – IT services: consulting, software development, Internet and support – Ledningssystem för informationssäkerhet",
-          "buyer": "ettUpphandling",
-          "country": "SWE",
-          "cpv": [
-            "72000000",
-            "48000000",
-            "48517000",
-            "35710000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/880600-2026"
-        },
-        {
-          "id": "884747-2026",
-          "date": "2026-12-18",
-          "title": "France – Ammunition – Fourniture de munitions calibre 9x19 mm",
-          "buyer": "Office Français de la Biodiversité",
-          "country": "FRA",
-          "cpv": [
-            "35330000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/884747-2026"
-        },
-        {
-          "id": "881318-2026",
-          "date": "2026-12-18",
-          "title": "Austria – Radar – Supply of Sperry Marine Vision Master NET Marine Radars",
-          "buyer": "International Centre for Migration Policy Development (ICMPD)",
-          "country": "AUT",
-          "cpv": [
-            "35722000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/881318-2026"
-        },
-        {
-          "id": "883195-2026",
-          "date": "2026-12-18",
-          "title": "Spain – Ammunition – Adquisicion de granadas 40 x 53 mm",
-          "buyer": "Junta de Contratación del Ejército de Tierra",
-          "country": "ESP",
-          "cpv": [
-            "35330000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883195-2026"
-        },
-        {
-          "id": "883501-2026",
-          "date": "2026-12-18",
+          "id": "888860-2026",
+          "date": "2026-12-21",
           "title": "Spain – Shells – Adquisición de munición ACA de 105 MM",
           "buyer": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
           "country": "ESP",
           "cpv": [
             "35331200"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/883501-2026"
-        },
-        {
-          "id": "876867-2026",
-          "date": "2026-12-17",
-          "title": "Germany – Military vehicles and associated parts – 6003089906-BAAINBw E2.3Y_E23Y003292",
-          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
-          "country": "DEU",
-          "cpv": [
-            "35400000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/876867-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/888860-2026"
         }
       ],
-      "source_collected_at": "2026-12-20T21:52:09.998111+00:00"
+      "source_collected_at": "2026-12-21T06:06:08.263652+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -232,7 +232,7 @@
       "status": "BASELINE",
       "weight": 0.25,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 600,
       "latest_observation": "2026-11-12",
       "reporting_lag_days": 38,
@@ -411,19 +411,20 @@
           "naics": "332994"
         }
       ],
-      "source_collected_at": "2026-12-20T21:52:09.998111+00:00"
+      "source_collected_at": "2026-12-20T21:52:09.998111+00:00",
+      "retained_reason": "ReadTimeout"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 50.5,
-      "status": "ELEVATED",
+      "score": 41.9,
+      "status": "WATCH",
       "weight": 0.2,
       "available": true,
       "retained": false,
       "coverage": 86,
-      "current_14d_weekly_equivalent": 27.25,
-      "baseline_weekly_median": 6.0,
-      "anomaly_z": 4.1,
+      "current_14d_weekly_equivalent": 20.75,
+      "baseline_weekly_median": 9.0,
+      "anomaly_z": 1.44,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
         {
@@ -567,7 +568,7 @@
           "age": 12
         }
       ],
-      "source_collected_at": "2026-12-20T21:52:09.998111+00:00"
+      "source_collected_at": "2026-12-21T06:06:08.263652+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -618,7 +619,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-20T21:52:09.998111+00:00"
+      "source_collected_at": "2026-12-21T06:06:08.263652+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -656,11 +657,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-11-18T07:51:36.133305+00:00",
-      "score": 19.5,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-18T20:50:01.457380+00:00",
       "score": 20.4,
@@ -954,6 +950,11 @@
     {
       "generated": "2026-12-20T21:52:09.998111+00:00",
       "score": 39.2,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-21T06:06:08.263652+00:00",
+      "score": 37.5,
       "status": "WATCH"
     }
   ],
