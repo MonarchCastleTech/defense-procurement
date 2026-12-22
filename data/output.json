@@ -1,61 +1,37 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-21T15:59:28.655577+00:00",
-    "mode": "partial",
+    "generated": "2026-12-22T00:57:23.694137+00:00",
+    "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
     "classification": "procurement-acceleration-screening-not-conflict-probability-or-contract-forecast",
-    "coverage": "4/5",
-    "confidence": "MEDIUM",
-    "source_notes": [
-      "critical_materials: unavailable (HTTPError)"
-    ]
+    "coverage": "5/5",
+    "confidence": "HIGH",
+    "source_notes": []
   },
   "warning": {
-    "score": 31.1,
-    "raw_score": 31.1,
-    "concurrence_bonus": 0.0,
+    "score": 36.0,
+    "raw_score": 31.0,
+    "concurrence_bonus": 5.0,
     "status": "WATCH",
-    "headline": "Defense procurement acceleration pressure is watch at 31.1/100.",
+    "headline": "Defense procurement acceleration pressure is watch at 36.0/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
     "eu_notices": {
       "key": "eu_notices",
-      "score": 50.5,
+      "score": 45.4,
       "status": "ELEVATED",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 615,
-      "current_14d_weekly_equivalent": 58.0,
-      "baseline_weekly_median": 39.0,
-      "anomaly_z": 3.2,
+      "coverage": 603,
+      "current_14d_weekly_equivalent": 53.0,
+      "baseline_weekly_median": 40.5,
+      "anomaly_z": 1.87,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
-        {
-          "id": "884978-2026",
-          "date": "2026-12-21",
-          "title": "Germany – Military vehicles and associated parts – 125_6003117958-BAAINBw E2.5F (Rohrwaffenbaugruppe)",
-          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung",
-          "country": "DEU",
-          "cpv": [
-            "35400000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/884978-2026"
-        },
-        {
-          "id": "885106-2026",
-          "date": "2026-12-21",
-          "title": "Romania – Command, control, communication systems – CS nr. 1 la AC nr. NS2074522 din 29.05.2026 privind furnizarea de produse avand ca obiect ,,Platformă integrată pentru comunicații avansate, acces securizat, prioritizarea traficului critic\" in cadrul Instrumentului SAFE",
-          "buyer": "Direcția Generală de Protecție Internă",
-          "country": "ROU",
-          "cpv": [
-            "35711000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/885106-2026"
-        },
         {
           "id": "886702-2026",
           "date": "2026-12-21",
@@ -71,15 +47,48 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/886702-2026"
         },
         {
-          "id": "889372-2026",
+          "id": "886461-2026",
           "date": "2026-12-21",
-          "title": "Finland – Engines and engine parts for military aerospace equipment – Adour moottorin korkeapaineahtimen siipisarjat",
-          "buyer": "Puolustusvoimat",
-          "country": "FIN",
+          "title": "Romania – Intelligence, surveillance, target acquisition and reconnaissance – Sistem electrono optic și acustic de evaluare și observare a tragerilor și bombardamentelor aeriene în ținte terestre",
+          "buyer": "Ministerul Apararii Nationale- UM 01836 Otopeni prin Compania Nationala Romtehnica S.A.",
+          "country": "ROU",
           "cpv": [
-            "35641100"
+            "35720000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/889372-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/886461-2026"
+        },
+        {
+          "id": "886901-2026",
+          "date": "2026-12-21",
+          "title": "Romania – Electronic warfare systems and counter measures – SISTEM DE CONTRACARARE A AERONAVELOR FĂRĂ PILOT",
+          "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
+          "country": "ROU",
+          "cpv": [
+            "35730000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/886901-2026"
+        },
+        {
+          "id": "885106-2026",
+          "date": "2026-12-21",
+          "title": "Romania – Command, control, communication systems – CS nr. 1 la AC nr. NS2074522 din 29.05.2026 privind furnizarea de produse avand ca obiect ,,Platformă integrată pentru comunicații avansate, acces securizat, prioritizarea traficului critic\" in cadrul Instrumentului SAFE",
+          "buyer": "Direcția Generală de Protecție Internă",
+          "country": "ROU",
+          "cpv": [
+            "35711000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/885106-2026"
+        },
+        {
+          "id": "884978-2026",
+          "date": "2026-12-21",
+          "title": "Germany – Military vehicles and associated parts – 125_6003117958-BAAINBw E2.5F (Rohrwaffenbaugruppe)",
+          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung",
+          "country": "DEU",
+          "cpv": [
+            "35400000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/884978-2026"
         },
         {
           "id": "887916-2026",
@@ -106,28 +115,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/886588-2026"
         },
         {
-          "id": "886901-2026",
-          "date": "2026-12-21",
-          "title": "Romania – Electronic warfare systems and counter measures – SISTEM DE CONTRACARARE A AERONAVELOR FĂRĂ PILOT",
-          "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
-          "country": "ROU",
-          "cpv": [
-            "35730000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/886901-2026"
-        },
-        {
-          "id": "886461-2026",
-          "date": "2026-12-21",
-          "title": "Romania – Intelligence, surveillance, target acquisition and reconnaissance – Sistem electrono optic și acustic de evaluare și observare a tragerilor și bombardamentelor aeriene în ținte terestre",
-          "buyer": "Ministerul Apararii Nationale- UM 01836 Otopeni prin Compania Nationala Romtehnica S.A.",
-          "country": "ROU",
-          "cpv": [
-            "35720000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/886461-2026"
-        },
-        {
           "id": "885458-2026",
           "date": "2026-12-21",
           "title": "Latvia – Parts of firearms and ammunition – Trijkāja balsta komplektu piegāde",
@@ -138,6 +125,17 @@
             "38650000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/885458-2026"
+        },
+        {
+          "id": "889372-2026",
+          "date": "2026-12-21",
+          "title": "Finland – Engines and engine parts for military aerospace equipment – Adour moottorin korkeapaineahtimen siipisarjat",
+          "buyer": "Puolustusvoimat",
+          "country": "FIN",
+          "cpv": [
+            "35641100"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/889372-2026"
         },
         {
           "id": "889797-2026",
@@ -223,7 +221,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/888394-2026"
         }
       ],
-      "source_collected_at": "2026-12-21T15:59:28.655577+00:00"
+      "source_collected_at": "2026-12-22T00:57:23.694137+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -234,8 +232,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 39,
-      "freshness_factor": 0.68,
+      "reporting_lag_days": 40,
+      "freshness_factor": 0.67,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -384,47 +382,87 @@
         },
         {
           "date": "2026-09-21",
-          "award_id": "SPE4A726F062X",
-          "recipient": "G. S. E. DYNAMICS, INC.",
-          "amount": 6280650.0,
-          "agency": "Defense Logistics Agency",
-          "description": "8512382993!SHELL,TAIL ASSEMBLY",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-21",
-          "award_id": "SPE4A726F062X",
-          "recipient": "G. S. E. DYNAMICS, INC.",
-          "amount": 6280650.0,
-          "agency": "Defense Logistics Agency",
-          "description": "8512382993!SHELL,TAIL ASSEMBLY",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-21",
           "award_id": "N0001926F1169",
           "recipient": "GENERAL ELECTRIC COMPANY",
           "amount": 5228431.0,
           "agency": "Department of the Navy",
           "description": "THIS MODIFICATION IS TO INCREASE FUNDING FOR CLIN 0003 AND ESTABLISH AND FUND CLINS 0004 AND 0005.",
           "naics": "336412"
+        },
+        {
+          "date": "2026-09-21",
+          "award_id": "FA863422F0044",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 5000000.0,
+          "agency": "Department of the Air Force",
+          "description": "F-15 -- RAPID RESPONSE DELIVERY ORDER",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-21",
+          "award_id": "FA862914C2403",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 4955342.0,
+          "agency": "Department of the Air Force",
+          "description": "COMBAT RESCUE HELICOPTER",
+          "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-21T15:59:28.655577+00:00"
+      "source_collected_at": "2026-12-22T00:57:23.694137+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 41.9,
+      "score": 42.3,
       "status": "WATCH",
       "weight": 0.2,
       "available": true,
       "retained": false,
-      "coverage": 84,
-      "current_14d_weekly_equivalent": 20.75,
-      "baseline_weekly_median": 9.0,
-      "anomaly_z": 1.44,
+      "coverage": 87,
+      "current_14d_weekly_equivalent": 24.0,
+      "baseline_weekly_median": 7.5,
+      "anomaly_z": 1.48,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
+        {
+          "date": "2026-12-21",
+          "title": "7 Allies Plan To Acquire Maritime Munitions Together",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2018/07/11/7-allies-plan-to-acquire-maritime-munitions-together",
+          "terms": [
+            "munition"
+          ],
+          "weight": 3,
+          "age": 0
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Signing Ceremony Multinational Cooperation For The Provision Of Maritime Battle Decisive Munitions",
+          "url": "https://www.nato.int/en/multimedia/multimedia/photos/2018/07/11/signing-ceremony-multinational-cooperation-for-the-provision-of-maritime-battle-decisive-munitions",
+          "terms": [
+            "munition"
+          ],
+          "weight": 3,
+          "age": 0
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Signing Ceremony Multinational Cooperation For The Provision Of Maritime Battle Decisive Munitions",
+          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2018/07/11/signing-ceremony-multinational-cooperation-for-the-provision-of-maritime-battle-decisive-munitions",
+          "terms": [
+            "munition"
+          ],
+          "weight": 3,
+          "age": 0
+        },
+        {
+          "date": "2026-12-21",
+          "title": "7 Allies Plan To Acquire Maritime Munitions Together",
+          "url": "https://www.nato.int/fr/news-and-events/articles/news/2018/07/11/7-allies-plan-to-acquire-maritime-munitions-together",
+          "terms": [
+            "munition"
+          ],
+          "weight": 3,
+          "age": 0
+        },
         {
           "date": "2026-12-15",
           "title": "Four Allies To Purchase Patriot Interceptors Through Natos Procurement Agency",
@@ -453,7 +491,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 5
+          "age": 6
         },
         {
           "date": "2026-12-11",
@@ -524,49 +562,9 @@
           ],
           "weight": 2,
           "age": 11
-        },
-        {
-          "date": "2026-12-09",
-          "title": "How Does The Nato Integrated Air And Missile Defence System Work",
-          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2023/06/13/how-does-the-nato-integrated-air-and-missile-defence-system-work",
-          "terms": [
-            "missile"
-          ],
-          "weight": 3,
-          "age": 11
-        },
-        {
-          "date": "2026-12-09",
-          "title": "New Drones Tested At Nato Exercise In Portugal",
-          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2022/09/28/new-drones-tested-at-nato-exercise-in-portugal",
-          "terms": [
-            "drone"
-          ],
-          "weight": 3,
-          "age": 12
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Dutch German And Norwegian Soldiers Test Ground Based Air Defence Systems In Greece",
-          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2022/10/21/dutch-german-and-norwegian-soldiers-test-ground-based-air-defence-systems-in-greece",
-          "terms": [
-            "air-defence"
-          ],
-          "weight": 3,
-          "age": 11
-        },
-        {
-          "date": "2026-12-08",
-          "title": "Meet Linda A Dutch Aerospace Engineer Working On Missile Defence",
-          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2024/02/12/meet-linda-a-dutch-aerospace-engineer-working-on-missile-defence",
-          "terms": [
-            "missile"
-          ],
-          "weight": 3,
-          "age": 13
         }
       ],
-      "source_collected_at": "2026-12-21T15:59:28.655577+00:00"
+      "source_collected_at": "2026-12-22T00:57:23.694137+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -617,27 +615,43 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-21T15:59:28.655577+00:00"
+      "source_collected_at": "2026-12-22T00:57:23.694137+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
-      "score": null,
-      "status": "UNAVAILABLE",
+      "score": 45.1,
+      "status": "ELEVATED",
       "weight": 0.1,
-      "available": false,
+      "available": true,
       "retained": false,
-      "coverage": 0,
-      "method": "Unavailable; excluded and weights renormalized.",
-      "evidence": [],
-      "error": "HTTPError"
+      "coverage": 2,
+      "method": "Absolute robust-z of one-month copper and nickel returns.",
+      "evidence": [
+        {
+          "id": "PCOPPUSDM",
+          "label": "Global copper",
+          "latest_date": "2026-11-01",
+          "latest_value": 13108.56,
+          "change_pct": -9.65,
+          "robust_z": -2.47,
+          "score": 78.9,
+          "url": "https://fred.stlouisfed.org/series/PCOPPUSDM"
+        },
+        {
+          "id": "PNICKUSDM",
+          "label": "Global nickel",
+          "latest_date": "2026-11-01",
+          "latest_value": 15645.92,
+          "change_pct": 1.36,
+          "robust_z": 0.6,
+          "score": 3.8,
+          "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
+        }
+      ],
+      "source_collected_at": "2026-12-22T00:57:23.694137+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-19T07:47:50.932869+00:00",
-      "score": 20.0,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-19T20:54:33.152640+00:00",
       "score": 22.0,
@@ -931,6 +945,11 @@
     {
       "generated": "2026-12-21T15:59:28.655577+00:00",
       "score": 31.1,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-22T00:57:23.694137+00:00",
+      "score": 36.0,
       "status": "WATCH"
     }
   ],
