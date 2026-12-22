@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-22T14:29:43.487302+00:00",
+    "generated": "2026-12-22T23:28:14.319151+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -26,12 +26,174 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 612,
+      "coverage": 626,
       "current_14d_weekly_equivalent": 57.5,
       "baseline_weekly_median": 40.5,
       "anomaly_z": 2.55,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "id": "894972-2026",
+          "date": "2026-12-23",
+          "title": "Estonia – Ammunition for firearms and warfare – 40mm, 23mm relvade ning 76mm, 40mm ja 23mm laskemoona ostmine koos elutsükli tagamisega",
+          "buyer": "Riigi Kaitseinvesteeringute Keskus",
+          "country": "EST",
+          "cpv": [
+            "35331000",
+            "35320000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/894972-2026"
+        },
+        {
+          "id": "896489-2026",
+          "date": "2026-12-23",
+          "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
+          "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
+          "country": "GRC",
+          "cpv": [
+            "38651000",
+            "42997300",
+            "09331200",
+            "16000000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/896489-2026"
+        },
+        {
+          "id": "897167-2026",
+          "date": "2026-12-23",
+          "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
+          "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
+          "country": "GRC",
+          "cpv": [
+            "38651000",
+            "42997300",
+            "09331200",
+            "16000000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/897167-2026"
+        },
+        {
+          "id": "894715-2026",
+          "date": "2026-12-23",
+          "title": "Germany – Military vehicles and associated parts – 6003120152-BAAINBw E2.3V TV153",
+          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+          "country": "DEU",
+          "cpv": [
+            "35400000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/894715-2026"
+        },
+        {
+          "id": "894953-2026",
+          "date": "2026-12-23",
+          "title": "Estonia – Various chemical products – Akulaadijate soetamine",
+          "buyer": "Riigi Kaitseinvesteeringute Keskus",
+          "country": "EST",
+          "cpv": [
+            "24960000",
+            "34352000",
+            "22450000",
+            "35420000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/894953-2026"
+        },
+        {
+          "id": "898492-2026",
+          "date": "2026-12-23",
+          "title": "Spain – Weapons, ammunition and associated parts – Suministro de tres bocas de fuego 155/52 y dos afustes polivalentes de 155 sobre pls",
+          "buyer": "Dirección General del INTA",
+          "country": "ESP",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/898492-2026"
+        },
+        {
+          "id": "897688-2026",
+          "date": "2026-12-23",
+          "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
+          "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
+          "country": "GRC",
+          "cpv": [
+            "38651000",
+            "42997300",
+            "09331200",
+            "16000000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/897688-2026"
+        },
+        {
+          "id": "895811-2026",
+          "date": "2026-12-23",
+          "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
+          "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
+          "country": "GRC",
+          "cpv": [
+            "38651000",
+            "42997300",
+            "09331200",
+            "16000000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/895811-2026"
+        },
+        {
+          "id": "895914-2026",
+          "date": "2026-12-23",
+          "title": "Romania – Command, control, communication and computer systems – Furnizare cu instalare sistem integrat de comunicatii pentru nava maritima",
+          "buyer": "UM 02150 Bucuresti",
+          "country": "ROU",
+          "cpv": [
+            "35710000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/895914-2026"
+        },
+        {
+          "id": "896091-2026",
+          "date": "2026-12-23",
+          "title": "Italy – Military aircrafts – Procedura ristretta per la fornitura di un sistema aereo da trasporto regionale nell ambito del progetto di ampliamento della flotta aerea della Polizia di Stato",
+          "buyer": "MINISTERO DELL'INTERNO - DIPARTIMENTO P.S. - DIREZIONE CENTRALE DEI SERVIZI TECNICO-LOGISTICI E DELLA GESTIONE PATRIMONIALE",
+          "country": "ITA",
+          "cpv": [
+            "35610000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/896091-2026"
+        },
+        {
+          "id": "897195-2026",
+          "date": "2026-12-23",
+          "title": "Finland – Weapons, ammunition and associated parts – 57 MM LAIVATYKIN HANKINTA",
+          "buyer": "Puolustusvoimien logistiikkalaitos",
+          "country": "FIN",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/897195-2026"
+        },
+        {
+          "id": "895153-2026",
+          "date": "2026-12-23",
+          "title": "Poland – Parts of light firearms – Dostawa podzespołów do broni.",
+          "buyer": "Jednostka Wojskowa Nr 4026",
+          "country": "POL",
+          "cpv": [
+            "35341000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/895153-2026"
+        },
+        {
+          "id": "896529-2026",
+          "date": "2026-12-23",
+          "title": "Slovenia – Weapons, ammunition and associated parts – Nakup streliva TP 30 x 113 mm XM950 in HEDP-SD 30 x 113 mm XM1198",
+          "buyer": "MINISTRSTVO ZA OBRAMBO",
+          "country": "SVN",
+          "cpv": [
+            "35300000",
+            "35331500",
+            "35331000",
+            "35330000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/896529-2026"
+        },
         {
           "id": "890268-2026",
           "date": "2026-12-22",
@@ -67,161 +229,9 @@
             "35331500"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/891223-2026"
-        },
-        {
-          "id": "894119-2026",
-          "date": "2026-12-22",
-          "title": "Belgium – Telecommunications services – IRIS2 QKD microsatellite pilot mission",
-          "buyer": "European Commission, DG CNECT - Communications Networks, Content and Technology",
-          "country": "BEL",
-          "cpv": [
-            "64200000",
-            "38970000",
-            "35631100"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/894119-2026"
-        },
-        {
-          "id": "892656-2026",
-          "date": "2026-12-22",
-          "title": "Bulgaria – Ammunition for firearms and warfare – „Доставка на тренировъчни маркиращи боеприпаси\"",
-          "buyer": "ГЛАВНА ДИРЕКЦИЯ ЖАНДАРМЕРИЯ, СПЕЦИАЛНИ ОПЕРАЦИИ И БОРБА С ТЕРОРИЗМА",
-          "country": "BGR",
-          "cpv": [
-            "35331000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/892656-2026"
-        },
-        {
-          "id": "893881-2026",
-          "date": "2026-12-22",
-          "title": "Romania – Military electronic systems – Sistem de analiza spectrala",
-          "buyer": "Compania Nationala Romtehnica S.A.",
-          "country": "ROU",
-          "cpv": [
-            "35700000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/893881-2026"
-        },
-        {
-          "id": "890498-2026",
-          "date": "2026-12-22",
-          "title": "Czechia – Machine guns – „Automatický granátomet 40 mm",
-          "buyer": "Ministerstvo obrany",
-          "country": "CZE",
-          "cpv": [
-            "35321300",
-            "35340000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/890498-2026"
-        },
-        {
-          "id": "894364-2026",
-          "date": "2026-12-22",
-          "title": "Romania – Cartridges – Acord-cadru de furnizare muniție",
-          "buyer": "INSPECTORATUL GENERAL AL POLITIEI ROMANE",
-          "country": "ROU",
-          "cpv": [
-            "35331500"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/894364-2026"
-        },
-        {
-          "id": "892030-2026",
-          "date": "2026-12-22",
-          "title": "Denmark – Security, fire-fighting, police and defence equipment – Forlængelse af rammeaftale for drift og vedligehold af Colt Canada C7/C8 geværer",
-          "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
-          "country": "DNK",
-          "cpv": [
-            "35000000",
-            "35321200"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/892030-2026"
-        },
-        {
-          "id": "889797-2026",
-          "date": "2026-12-21",
-          "title": "Netherlands – Unmanned aerial vehicles – Unmanned Aircraft Systems (UAS)",
-          "buyer": "Belastingdienst, IUC Belastingdienst",
-          "country": "NLD",
-          "cpv": [
-            "35613000",
-            "34711200",
-            "50211000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/889797-2026"
-        },
-        {
-          "id": "886588-2026",
-          "date": "2026-12-21",
-          "title": "Spain – Aerial and related services – Servicios de vigilancia marítima sobre el Golfo de Guinea por medio de una aeronave tripulada y equipada para vigilancia marítima en beneficio de la Marina de Camerún con el objetivo de contribuir a la generación de una Recognized Maritime Picture (RMP), dentro del marco del proyecto financiado íntegramente con fondos de la UE por medio de la Medida de Asistencia (MA)",
-          "buyer": "Dirección de la Fundación para la Internacionalización de las Administraciones Públicas",
-          "country": "ESP",
-          "cpv": [
-            "60440000",
-            "34711300",
-            "35720000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/886588-2026"
-        },
-        {
-          "id": "886901-2026",
-          "date": "2026-12-21",
-          "title": "Romania – Electronic warfare systems and counter measures – SISTEM DE CONTRACARARE A AERONAVELOR FĂRĂ PILOT",
-          "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
-          "country": "ROU",
-          "cpv": [
-            "35730000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/886901-2026"
-        },
-        {
-          "id": "886461-2026",
-          "date": "2026-12-21",
-          "title": "Romania – Intelligence, surveillance, target acquisition and reconnaissance – Sistem electrono optic și acustic de evaluare și observare a tragerilor și bombardamentelor aeriene în ținte terestre",
-          "buyer": "Ministerul Apararii Nationale- UM 01836 Otopeni prin Compania Nationala Romtehnica S.A.",
-          "country": "ROU",
-          "cpv": [
-            "35720000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/886461-2026"
-        },
-        {
-          "id": "885458-2026",
-          "date": "2026-12-21",
-          "title": "Latvia – Parts of firearms and ammunition – Trijkāja balsta komplektu piegāde",
-          "buyer": "Valsts aizsardzības loģistikas un iepirkumu centrs",
-          "country": "LVA",
-          "cpv": [
-            "35340000",
-            "38650000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/885458-2026"
-        },
-        {
-          "id": "884978-2026",
-          "date": "2026-12-21",
-          "title": "Germany – Military vehicles and associated parts – 125_6003117958-BAAINBw E2.5F (Rohrwaffenbaugruppe)",
-          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung",
-          "country": "DEU",
-          "cpv": [
-            "35400000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/884978-2026"
-        },
-        {
-          "id": "885106-2026",
-          "date": "2026-12-21",
-          "title": "Romania – Command, control, communication systems – CS nr. 1 la AC nr. NS2074522 din 29.05.2026 privind furnizarea de produse avand ca obiect ,,Platformă integrată pentru comunicații avansate, acces securizat, prioritizarea traficului critic\" in cadrul Instrumentului SAFE",
-          "buyer": "Direcția Generală de Protecție Internă",
-          "country": "ROU",
-          "cpv": [
-            "35711000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/885106-2026"
         }
       ],
-      "source_collected_at": "2026-12-22T14:29:43.487302+00:00"
+      "source_collected_at": "2026-12-22T23:28:14.319151+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -408,7 +418,7 @@
           "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-22T14:29:43.487302+00:00"
+      "source_collected_at": "2026-12-22T23:28:14.319151+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -441,7 +451,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-21",
@@ -451,7 +461,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-21",
@@ -461,7 +471,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-15",
@@ -471,7 +481,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-12-15",
@@ -491,7 +501,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 6
+          "age": 7
         },
         {
           "date": "2026-12-11",
@@ -551,7 +561,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-12-10",
@@ -561,10 +571,10 @@
             "capability"
           ],
           "weight": 2,
-          "age": 11
+          "age": 12
         }
       ],
-      "source_collected_at": "2026-12-22T14:29:43.487302+00:00"
+      "source_collected_at": "2026-12-22T23:28:14.319151+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -615,7 +625,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-22T14:29:43.487302+00:00"
+      "source_collected_at": "2026-12-22T23:28:14.319151+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -648,15 +658,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-22T14:29:43.487302+00:00"
+      "source_collected_at": "2026-12-22T23:28:14.319151+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-20T07:39:51.921337+00:00",
-      "score": 19.3,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-20T20:39:11.439942+00:00",
       "score": 19.3,
@@ -949,6 +954,11 @@
     },
     {
       "generated": "2026-12-22T14:29:43.487302+00:00",
+      "score": 37.6,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-22T23:28:14.319151+00:00",
       "score": 37.6,
       "status": "WATCH"
     }
