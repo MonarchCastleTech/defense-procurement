@@ -1,14 +1,16 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-23T06:25:57.975983+00:00",
-    "mode": "live",
+    "generated": "2026-12-23T14:13:10.474206+00:00",
+    "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–90 days",
     "classification": "procurement-acceleration-screening-not-conflict-probability-or-contract-forecast",
     "coverage": "5/5",
-    "confidence": "HIGH",
-    "source_notes": []
+    "confidence": "MEDIUM",
+    "source_notes": [
+      "us_awards: retained (ReadTimeout)"
+    ]
   },
   "warning": {
     "score": 36.8,
@@ -73,40 +75,15 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/897167-2026"
         },
         {
-          "id": "894715-2026",
+          "id": "897195-2026",
           "date": "2026-12-23",
-          "title": "Germany – Military vehicles and associated parts – 6003120152-BAAINBw E2.3V TV153",
-          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
-          "country": "DEU",
-          "cpv": [
-            "35400000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/894715-2026"
-        },
-        {
-          "id": "894953-2026",
-          "date": "2026-12-23",
-          "title": "Estonia – Various chemical products – Akulaadijate soetamine",
-          "buyer": "Riigi Kaitseinvesteeringute Keskus",
-          "country": "EST",
-          "cpv": [
-            "24960000",
-            "34352000",
-            "22450000",
-            "35420000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/894953-2026"
-        },
-        {
-          "id": "898492-2026",
-          "date": "2026-12-23",
-          "title": "Spain – Weapons, ammunition and associated parts – Suministro de tres bocas de fuego 155/52 y dos afustes polivalentes de 155 sobre pls",
-          "buyer": "Dirección General del INTA",
-          "country": "ESP",
+          "title": "Finland – Weapons, ammunition and associated parts – 57 MM LAIVATYKIN HANKINTA",
+          "buyer": "Puolustusvoimien logistiikkalaitos",
+          "country": "FIN",
           "cpv": [
             "35300000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/898492-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/897195-2026"
         },
         {
           "id": "897688-2026",
@@ -123,6 +100,53 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/897688-2026"
         },
         {
+          "id": "894715-2026",
+          "date": "2026-12-23",
+          "title": "Germany – Military vehicles and associated parts – 6003120152-BAAINBw E2.3V TV153",
+          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+          "country": "DEU",
+          "cpv": [
+            "35400000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/894715-2026"
+        },
+        {
+          "id": "898492-2026",
+          "date": "2026-12-23",
+          "title": "Spain – Weapons, ammunition and associated parts – Suministro de tres bocas de fuego 155/52 y dos afustes polivalentes de 155 sobre pls",
+          "buyer": "Dirección General del INTA",
+          "country": "ESP",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/898492-2026"
+        },
+        {
+          "id": "895914-2026",
+          "date": "2026-12-23",
+          "title": "Romania – Command, control, communication and computer systems – Furnizare cu instalare sistem integrat de comunicatii pentru nava maritima",
+          "buyer": "UM 02150 Bucuresti",
+          "country": "ROU",
+          "cpv": [
+            "35710000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/895914-2026"
+        },
+        {
+          "id": "894953-2026",
+          "date": "2026-12-23",
+          "title": "Estonia – Various chemical products – Akulaadijate soetamine",
+          "buyer": "Riigi Kaitseinvesteeringute Keskus",
+          "country": "EST",
+          "cpv": [
+            "24960000",
+            "34352000",
+            "22450000",
+            "35420000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/894953-2026"
+        },
+        {
           "id": "895811-2026",
           "date": "2026-12-23",
           "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
@@ -137,17 +161,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/895811-2026"
         },
         {
-          "id": "895914-2026",
-          "date": "2026-12-23",
-          "title": "Romania – Command, control, communication and computer systems – Furnizare cu instalare sistem integrat de comunicatii pentru nava maritima",
-          "buyer": "UM 02150 Bucuresti",
-          "country": "ROU",
-          "cpv": [
-            "35710000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/895914-2026"
-        },
-        {
           "id": "896091-2026",
           "date": "2026-12-23",
           "title": "Italy – Military aircrafts – Procedura ristretta per la fornitura di un sistema aereo da trasporto regionale nell ambito del progetto di ampliamento della flotta aerea della Polizia di Stato",
@@ -157,17 +170,6 @@
             "35610000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/896091-2026"
-        },
-        {
-          "id": "897195-2026",
-          "date": "2026-12-23",
-          "title": "Finland – Weapons, ammunition and associated parts – 57 MM LAIVATYKIN HANKINTA",
-          "buyer": "Puolustusvoimien logistiikkalaitos",
-          "country": "FIN",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/897195-2026"
         },
         {
           "id": "895153-2026",
@@ -231,7 +233,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/891223-2026"
         }
       ],
-      "source_collected_at": "2026-12-23T06:25:57.975983+00:00"
+      "source_collected_at": "2026-12-23T14:13:10.474206+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -239,7 +241,7 @@
       "status": "BASELINE",
       "weight": 0.25,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 600,
       "latest_observation": "2026-11-12",
       "reporting_lag_days": 41,
@@ -418,7 +420,8 @@
           "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-23T06:25:57.975983+00:00"
+      "source_collected_at": "2026-12-23T06:25:57.975983+00:00",
+      "retained_reason": "ReadTimeout"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -441,7 +444,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 0
+          "age": 1
         },
         {
           "date": "2026-12-21",
@@ -491,7 +494,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-15",
@@ -511,7 +514,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 11
+          "age": 12
         },
         {
           "date": "2026-12-10",
@@ -521,7 +524,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 12
+          "age": 13
         },
         {
           "date": "2026-12-10",
@@ -531,7 +534,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 12
+          "age": 13
         },
         {
           "date": "2026-12-10",
@@ -541,7 +544,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 12
+          "age": 13
         },
         {
           "date": "2026-12-10",
@@ -551,7 +554,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 12
+          "age": 13
         },
         {
           "date": "2026-12-10",
@@ -574,7 +577,7 @@
           "age": 12
         }
       ],
-      "source_collected_at": "2026-12-23T06:25:57.975983+00:00"
+      "source_collected_at": "2026-12-23T14:13:10.474206+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -625,7 +628,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-23T06:25:57.975983+00:00"
+      "source_collected_at": "2026-12-23T14:13:10.474206+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -658,15 +661,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-23T06:25:57.975983+00:00"
+      "source_collected_at": "2026-12-23T14:13:10.474206+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-21T07:37:14.101857+00:00",
-      "score": 19.2,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-21T19:40:52.824692+00:00",
       "score": 19.2,
@@ -959,6 +957,11 @@
     },
     {
       "generated": "2026-12-23T06:25:57.975983+00:00",
+      "score": 36.8,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-23T14:13:10.474206+00:00",
       "score": 36.8,
       "status": "WATCH"
     }
