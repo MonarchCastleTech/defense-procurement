@@ -1,23 +1,21 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-23T14:13:10.474206+00:00",
-    "mode": "partial",
+    "generated": "2026-12-23T23:24:57.029328+00:00",
+    "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
     "classification": "procurement-acceleration-screening-not-conflict-probability-or-contract-forecast",
     "coverage": "5/5",
-    "confidence": "MEDIUM",
-    "source_notes": [
-      "us_awards: retained (ReadTimeout)"
-    ]
+    "confidence": "HIGH",
+    "source_notes": []
   },
   "warning": {
-    "score": 36.8,
-    "raw_score": 31.8,
+    "score": 39.8,
+    "raw_score": 34.8,
     "concurrence_bonus": 5.0,
     "status": "WATCH",
-    "headline": "Defense procurement acceleration pressure is watch at 36.8/100.",
+    "headline": "Defense procurement acceleration pressure is watch at 39.8/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
@@ -28,7 +26,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 616,
+      "coverage": 617,
       "current_14d_weekly_equivalent": 59.5,
       "baseline_weekly_median": 41.0,
       "anomaly_z": 2.27,
@@ -233,7 +231,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/891223-2026"
         }
       ],
-      "source_collected_at": "2026-12-23T14:13:10.474206+00:00"
+      "source_collected_at": "2026-12-23T23:24:57.029328+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -241,7 +239,7 @@
       "status": "BASELINE",
       "weight": 0.25,
       "available": true,
-      "retained": true,
+      "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
       "reporting_lag_days": 41,
@@ -267,161 +265,160 @@
           "naics": "336411"
         },
         {
-          "date": "2026-09-22",
-          "award_id": "FA880718C0009",
+          "date": "2026-09-23",
+          "award_id": "FA862524F3035",
           "recipient": "LOCKHEED MARTIN CORP",
-          "amount": 96750000.0,
+          "amount": 1079666311.92,
           "agency": "Department of the Air Force",
-          "description": "GLOBAL POSITIONING SYSTEM 3 FOLLOW ON",
-          "naics": "336414"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "N0038326FS50R",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 51479998.43,
-          "agency": "Department of the Navy",
-          "description": "PAM,AIRCRAFT,MATERI",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "FA862026FB044",
-          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
-          "amount": 22739258.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "W58RGZ24F0347",
-          "recipient": "DEFENSE SYSTEMS AND SOLUTIONS",
-          "amount": 19763786.0,
-          "agency": "Department of the Army",
-          "description": "STATEMENT OF WORK REVISION",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "FA852826FB010",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 12690518.0,
-          "agency": "Department of the Air Force",
-          "description": "PLANNING, PREPARATION AND STANDUP OF A SATELLITE PROGRAM DEPOT MAINTENANCE (SPDM) AND RETURN TO FLIGHT WORKSITE EFFORT THAT WOULD SUPPORT THE FUTURE INDUCTION AND COMPLETION OF UP TO THREE (3) AIRCRAFT AT BEALE AFB, CALIFORNIA.",
+          "description": "C-130J/COMBINED AIRCRAT DELIVERY DEVELOPMENT INTEGRATION AND ENGINEERING (CADDIE) FMS AUSTRALIA",
           "naics": "336411"
         },
         {
-          "date": "2026-09-22",
-          "award_id": "FA880718C0009",
-          "recipient": "LOCKHEED MARTIN CORP",
-          "amount": 12598898.04,
+          "date": "2026-09-23",
+          "award_id": "FA862926FB074",
+          "recipient": "AEROVIRONMENT, INC",
+          "amount": 310242000.0,
           "agency": "Department of the Air Force",
-          "description": "GLOBAL POSITIONING SYSTEM 3 FOLLOW ON",
+          "description": "SEMINOLE SUAS",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "N0001926F1211",
+          "recipient": "BAE SYSTEMS INFORMATION & ELECTRONIC SYSTEMS INTEGRATION INC",
+          "amount": 216547030.0,
+          "agency": "Department of the Navy",
+          "description": "REFERENCE SECTION A, FRP-15 SUMMARY",
           "naics": "336414"
         },
         {
-          "date": "2026-09-22",
-          "award_id": "SPRPA126FD601",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 10762017.0,
-          "agency": "Defense Logistics Agency",
-          "description": "DISPLAY,OPTOELECTRO",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "FA865824CB001",
-          "recipient": "INTEGRATED SOLUTIONS FOR SYSTEMS, INC.",
-          "amount": 10619690.0,
-          "agency": "Department of the Air Force",
-          "description": "COMMON MUNITIONS SOFTWARE DEFINED RADIO PROTOTYPE (CMSDR)",
-          "naics": "332994"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "FA873918C5030",
+          "date": "2026-09-23",
+          "award_id": "FA821326FB050",
           "recipient": "THE BOEING COMPANY",
-          "amount": 9319207.0,
+          "amount": 151288054.0,
           "agency": "Department of the Air Force",
-          "description": "UH-1N REPLACEMENT HELICOPTER",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "FA862026FB111",
-          "recipient": "SIERRA NEVADA COMPANY, LLC",
-          "amount": 8646250.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "W58RGZ26FA041",
-          "recipient": "DEFENSE SYSTEMS AND SOLUTIONS",
-          "amount": 8554757.0,
-          "agency": "Department of the Army",
-          "description": "APACHE APR-39E(V)2 KITS",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "SPRWA126C0009",
-          "recipient": "MISSION SYSTEMS DAVENPORT INC.",
-          "amount": 8365155.0,
-          "agency": "Defense Logistics Agency",
-          "description": "PURCHASE OF HOSE REEL",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "N0038326CSA10",
-          "recipient": "TRIUMPH ENGINE CONTROL SYSTEMS LLC",
-          "amount": 7232050.0,
-          "agency": "Department of the Navy",
-          "description": "CONTROLLER,AIR TEMP",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "FA812426FB007",
-          "recipient": "ROLLS-ROYCE CORPORATION",
-          "amount": 6861515.04,
-          "agency": "Department of the Air Force",
-          "description": "T108 PROPULSION SUSTAINMENT SYSTEM (ENGINE NACELLE, AND PROPELLER) PRICE PER FLYING HOUR TASK ORDER.",
-          "naics": "336412"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "W15QKN26FA326",
-          "recipient": "MERRILL TECHNOLOGIES GROUP, LLC",
-          "amount": 6558642.51,
-          "agency": "Department of the Army",
-          "description": "PROOF GUN STAND (PGS) AND PGS SPARE PARTS IN SUPPORT OF CANADA.",
-          "naics": "332994"
-        },
-        {
-          "date": "2026-09-22",
-          "award_id": "W519TC24F0108",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 5911712.64,
-          "agency": "Department of the Army",
-          "description": "MEDIUM CALIBER LW30MM XM1198 HEDP-SD CARTRIDGES",
+          "description": "USAF AND USN JDAM LOT 31",
           "naics": "332993"
         },
         {
-          "date": "2026-09-22",
-          "award_id": "N0001926F1120",
-          "recipient": "RAYTHEON COMPANY",
-          "amount": 5194112.0,
+          "date": "2026-09-23",
+          "award_id": "N0001926F1211",
+          "recipient": "BAE SYSTEMS INFORMATION & ELECTRONIC SYSTEMS INTEGRATION INC",
+          "amount": 120371970.0,
           "agency": "Department of the Navy",
-          "description": "DIGITAL SCENE MATCHING AREA CORRELATOR (DSMAC) ILLUMINATOR UNIT (DIU) UPDATE AND QUALIFICATION.",
+          "description": "REFERENCE SECTION A, FRP-15 SUMMARY",
+          "naics": "336414"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "FA821326FB050",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 83104756.0,
+          "agency": "Department of the Air Force",
+          "description": "USAF AND USN JDAM LOT 31",
+          "naics": "332993"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "SPRTA126F0288",
+          "recipient": "GENERAL ELECTRIC COMPANY",
+          "amount": 39926265.12,
+          "agency": "Defense Logistics Agency",
+          "description": "J85 ENGINE",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "FA821326FB034",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 39136297.64,
+          "agency": "Department of the Air Force",
+          "description": "QUICKSTRIKE LONG RANGE FOR ENGINEERING",
+          "naics": "332993"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "SPE4AX26F414Z",
+          "recipient": "GENERAL ELECTRIC COMPANY",
+          "amount": 37652603.64,
+          "agency": "Defense Logistics Agency",
+          "description": "8512332256!PBL MATERIAL GE",
+          "naics": "336412"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "FA860926FB067",
+          "recipient": "VELO AVIATION LLC",
+          "amount": 20714840.32,
+          "agency": "Department of the Air Force",
+          "description": "KIS FOPR 13 MCCONNELLS 3RD - VELO AVIATION",
           "naics": "336413"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "FA862026FB019",
+          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+          "amount": 20000000.0,
+          "agency": "Department of the Air Force",
+          "description": "AFLCMC/WI",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "FA810921C0001",
+          "recipient": "PTC INC.",
+          "amount": 19893542.2,
+          "agency": "Department of the Air Force",
+          "description": "ENTERPRISE SUPPLY CHAIN ANALYSIS PLANNING AND EXECUTION (ESCAPE) SOFTWARE AND CLOUD SUSTAINMENT",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "FA860926FB069",
+          "recipient": "SOI AVIATION, INC.",
+          "amount": 15507940.0,
+          "agency": "Department of the Air Force",
+          "description": "KC-46 INITIAL SPARES FOPR 13 MCCONNELLS 3RD - SOI AVIATION",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "N0001923F2616",
+          "recipient": "RAYTHEON COMPANY",
+          "amount": 11487863.33,
+          "agency": "Department of the Navy",
+          "description": "THE PURPOSE OF THIS MODIFICATION IS TO FUND OVERRUN AND TORPEDO TUBE LAUNCHED PARTS MANAGEMENT.",
+          "naics": "336414"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "FA862026FB098",
+          "recipient": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+          "amount": 8000000.0,
+          "agency": "Department of the Air Force",
+          "description": "AFLCMC/WI",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "N0002423C5408",
+          "recipient": "RAYTHEON COMPANY",
+          "amount": 7873537.0,
+          "agency": "Department of the Navy",
+          "description": "UPDATE IIIAZ LANGUAGE AND FUNDING",
+          "naics": "336414"
+        },
+        {
+          "date": "2026-09-23",
+          "award_id": "FA852626FB002",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 7801875.6,
+          "agency": "Department of the Air Force",
+          "description": "ANNUAL MATERIAL ORDERS PLACED DURING G3 PHASE II, ORDERING PERIODS VI (1 NOV 2025 - 31 OCTOBER 2026)",
+          "naics": "336411"
         }
       ],
-      "source_collected_at": "2026-12-23T06:25:57.975983+00:00",
-      "retained_reason": "ReadTimeout"
+      "source_collected_at": "2026-12-23T23:24:57.029328+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -454,7 +451,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-21",
@@ -464,7 +461,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-21",
@@ -474,7 +471,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 1
+          "age": 2
         },
         {
           "date": "2026-12-15",
@@ -484,7 +481,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-15",
@@ -504,7 +501,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 7
+          "age": 8
         },
         {
           "date": "2026-12-11",
@@ -564,7 +561,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 12
+          "age": 13
         },
         {
           "date": "2026-12-10",
@@ -574,24 +571,52 @@
             "capability"
           ],
           "weight": 2,
-          "age": 12
+          "age": 13
         }
       ],
-      "source_collected_at": "2026-12-23T14:13:10.474206+00:00"
+      "source_collected_at": "2026-12-23T23:24:57.029328+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
-      "score": 29.7,
-      "status": "WATCH",
+      "score": 50.0,
+      "status": "ELEVATED",
       "weight": 0.15,
       "available": true,
       "retained": false,
-      "coverage": 14,
-      "current_14d_weekly_equivalent": 2.5,
+      "coverage": 18,
+      "current_14d_weekly_equivalent": 4.5,
       "baseline_weekly_median": 0.0,
-      "anomaly_z": 1.63,
+      "anomaly_z": 2.93,
       "method": "Defense Acquisition Regulations System publication velocity; rules weighted 1.5.",
       "evidence": [
+        {
+          "date": "2026-12-23",
+          "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 215 Negotiation",
+          "type": "Notice",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26173/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-215",
+          "abstract": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS), Occupational Safety and Drug-Free Work Force",
+          "type": "Notice",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26172/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars",
+          "abstract": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Inspection and Receiving Report",
+          "type": "Notice",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26171/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars",
+          "abstract": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 245, Government Property, Related Clauses and Forms",
+          "type": "Notice",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26170/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-245",
+          "abstract": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act."
+        },
         {
           "date": "2026-12-14",
           "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 219, Small Business Programs",
@@ -628,7 +653,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-23T14:13:10.474206+00:00"
+      "source_collected_at": "2026-12-23T23:24:57.029328+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -661,15 +686,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-23T14:13:10.474206+00:00"
+      "source_collected_at": "2026-12-23T23:24:57.029328+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-21T19:40:52.824692+00:00",
-      "score": 19.2,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-22T07:18:49.600847+00:00",
       "score": 19.2,
@@ -963,6 +983,11 @@
     {
       "generated": "2026-12-23T14:13:10.474206+00:00",
       "score": 36.8,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-23T23:24:57.029328+00:00",
+      "score": 39.8,
       "status": "WATCH"
     }
   ],
