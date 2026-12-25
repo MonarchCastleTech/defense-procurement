@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-24T19:08:18.641309+00:00",
+    "generated": "2026-12-25T06:49:32.967754+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 38.0,
-    "raw_score": 33.0,
+    "score": 38.1,
+    "raw_score": 33.1,
     "concurrence_bonus": 5.0,
     "status": "WATCH",
-    "headline": "Defense procurement acceleration pressure is watch at 38.0/100.",
+    "headline": "Defense procurement acceleration pressure is watch at 38.1/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
@@ -26,10 +26,10 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 619,
-      "current_14d_weekly_equivalent": 59.5,
-      "baseline_weekly_median": 39.5,
-      "anomaly_z": 3.85,
+      "coverage": 613,
+      "current_14d_weekly_equivalent": 56.0,
+      "baseline_weekly_median": 42.0,
+      "anomaly_z": 4.72,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
         {
@@ -119,18 +119,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/902245-2026"
         },
         {
-          "id": "894972-2026",
-          "date": "2026-12-23",
-          "title": "Estonia – Ammunition for firearms and warfare – 40mm, 23mm relvade ning 76mm, 40mm ja 23mm laskemoona ostmine koos elutsükli tagamisega",
-          "buyer": "Riigi Kaitseinvesteeringute Keskus",
-          "country": "EST",
-          "cpv": [
-            "35331000",
-            "35320000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/894972-2026"
-        },
-        {
           "id": "896489-2026",
           "date": "2026-12-23",
           "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
@@ -159,15 +147,41 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/897167-2026"
         },
         {
-          "id": "897195-2026",
+          "id": "894972-2026",
           "date": "2026-12-23",
-          "title": "Finland – Weapons, ammunition and associated parts – 57 MM LAIVATYKIN HANKINTA",
-          "buyer": "Puolustusvoimien logistiikkalaitos",
-          "country": "FIN",
+          "title": "Estonia – Ammunition for firearms and warfare – 40mm, 23mm relvade ning 76mm, 40mm ja 23mm laskemoona ostmine koos elutsükli tagamisega",
+          "buyer": "Riigi Kaitseinvesteeringute Keskus",
+          "country": "EST",
           "cpv": [
-            "35300000"
+            "35331000",
+            "35320000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/897195-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/894972-2026"
+        },
+        {
+          "id": "894715-2026",
+          "date": "2026-12-23",
+          "title": "Germany – Military vehicles and associated parts – 6003120152-BAAINBw E2.3V TV153",
+          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+          "country": "DEU",
+          "cpv": [
+            "35400000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/894715-2026"
+        },
+        {
+          "id": "894953-2026",
+          "date": "2026-12-23",
+          "title": "Estonia – Various chemical products – Akulaadijate soetamine",
+          "buyer": "Riigi Kaitseinvesteeringute Keskus",
+          "country": "EST",
+          "cpv": [
+            "24960000",
+            "34352000",
+            "22450000",
+            "35420000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/894953-2026"
         },
         {
           "id": "897688-2026",
@@ -184,17 +198,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/897688-2026"
         },
         {
-          "id": "894715-2026",
-          "date": "2026-12-23",
-          "title": "Germany – Military vehicles and associated parts – 6003120152-BAAINBw E2.3V TV153",
-          "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
-          "country": "DEU",
-          "cpv": [
-            "35400000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/894715-2026"
-        },
-        {
           "id": "895811-2026",
           "date": "2026-12-23",
           "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
@@ -209,17 +212,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/895811-2026"
         },
         {
-          "id": "898492-2026",
-          "date": "2026-12-23",
-          "title": "Spain – Weapons, ammunition and associated parts – Suministro de tres bocas de fuego 155/52 y dos afustes polivalentes de 155 sobre pls",
-          "buyer": "Dirección General del INTA",
-          "country": "ESP",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/898492-2026"
-        },
-        {
           "id": "895914-2026",
           "date": "2026-12-23",
           "title": "Romania – Command, control, communication and computer systems – Furnizare cu instalare sistem integrat de comunicatii pentru nava maritima",
@@ -229,9 +221,20 @@
             "35710000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/895914-2026"
+        },
+        {
+          "id": "896091-2026",
+          "date": "2026-12-23",
+          "title": "Italy – Military aircrafts – Procedura ristretta per la fornitura di un sistema aereo da trasporto regionale nell ambito del progetto di ampliamento della flotta aerea della Polizia di Stato",
+          "buyer": "MINISTERO DELL'INTERNO - DIPARTIMENTO P.S. - DIREZIONE CENTRALE DEI SERVIZI TECNICO-LOGISTICI E DELLA GESTIONE PATRIMONIALE",
+          "country": "ITA",
+          "cpv": [
+            "35610000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/896091-2026"
         }
       ],
-      "source_collected_at": "2026-12-24T19:08:18.641309+00:00"
+      "source_collected_at": "2026-12-25T06:49:32.967754+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -242,8 +245,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 42,
-      "freshness_factor": 0.65,
+      "reporting_lag_days": 43,
+      "freshness_factor": 0.64,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -266,33 +269,6 @@
         },
         {
           "date": "2026-09-24",
-          "award_id": "FA862914C2403",
-          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
-          "amount": 289339021.21,
-          "agency": "Department of the Air Force",
-          "description": "COMBAT RESCUE HELICOPTER",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-24",
-          "award_id": "FA862914C2403",
-          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
-          "amount": 289339021.21,
-          "agency": "Department of the Air Force",
-          "description": "COMBAT RESCUE HELICOPTER",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-24",
-          "award_id": "FA873918C5030",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 53678264.0,
-          "agency": "Department of the Air Force",
-          "description": "UH-1N REPLACEMENT HELICOPTER",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-24",
           "award_id": "FA852822F0029",
           "recipient": "LOCKHEED MARTIN CORPORATION",
           "amount": 13298772.0,
@@ -311,30 +287,21 @@
         },
         {
           "date": "2026-09-24",
-          "award_id": "FA860926FB071",
-          "recipient": "SOURCE ONE SPARES LLC",
-          "amount": 11082393.4,
-          "agency": "Department of the Air Force",
-          "description": "KIS FOPR 13 MCCONNELLS 3RD - SOURCE ONE",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-24",
-          "award_id": "FA811026FB020",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORP",
-          "amount": 8755247.0,
-          "agency": "Department of the Air Force",
-          "description": "THE QUICK STRIKE-LONG RANGE (QS-LR) FULL INTEGRATION REQUIREMENT IS TO PERFORM THE FULL INTEGRATION OF THE QUICK STRIKE-LONG RANGE WEAPON SYSTEM ONTO THE B-2 PLATFORM IN ACCORDANCE WITH THE QS-LR PWS AND THE FAST III IDIQ CONTRACT FA861624DB001.",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-24",
           "award_id": "W58RGZ26CA003",
           "recipient": "TEXTRON SYSTEMS CORPORATION",
           "amount": 6337164.0,
           "agency": "Department of the Army",
           "description": "7 AEROSONDE WORKSTATIONS, 3 GROUND DATA TERMINALS (DIRECTIONAL), 3 GROUND DATA TERMINALS (OMNI DIRECTIONAL), 2 NETWORK CONNECTIVITY SETS, LOGISTIC SERVICES, NEW EQUIPMENT TRAINING, AND TRAIN-THE-TRAINER TRAINING. IN SUPPORT OF FMS CASE # BU-B-UDA",
           "naics": "336413"
+        },
+        {
+          "date": "2026-09-24",
+          "award_id": "N0001925F0254",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 6078541.0,
+          "agency": "Department of the Navy",
+          "description": "P00003 - ADDITION OF CLINS 1012, 2001, 2002, 2003, 2020, AND 2040 THROUGH 2049 FOR THE PROCUREMENT OF P-8A ILS PROVISIONING SUPPORT, ENGINEERING INVESTIGATION, SUPPORT EQUIPMENT MAINTENANCE AND TRAVEL.",
+          "naics": "336412"
         },
         {
           "date": "2026-09-24",
@@ -374,6 +341,24 @@
         },
         {
           "date": "2026-09-24",
+          "award_id": "W58RGZ21C0015",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 2975108.78,
+          "agency": "Department of the Army",
+          "description": "APACHE AIRCRAFT FULL RATE PRODUCTION FOR LOTS 12 THROUGH 15.",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-24",
+          "award_id": "W58RGZ21C0015",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 2975108.78,
+          "agency": "Department of the Army",
+          "description": "APACHE AIRCRAFT FULL RATE PRODUCTION FOR LOTS 12 THROUGH 15.",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-24",
           "award_id": "N0042126F1391",
           "recipient": "RAYTHEON COMPANY",
           "amount": 2765647.11,
@@ -388,6 +373,24 @@
           "amount": 2615228.0,
           "agency": "Department of the Army",
           "description": "MISSION SUPPORT EQUIPMENT",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-24",
+          "award_id": "N0038326FP41U",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 2369252.06,
+          "agency": "Department of the Navy",
+          "description": "DAMPER ASSEMBLY",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-24",
+          "award_id": "N0038326FP41U",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 2369252.06,
+          "agency": "Department of the Navy",
+          "description": "DAMPER ASSEMBLY",
           "naics": "336413"
         },
         {
@@ -410,27 +413,27 @@
         },
         {
           "date": "2026-09-24",
-          "award_id": "N0001922F2308",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 1643618.92,
-          "agency": "Department of the Navy",
-          "description": "P00016 - THE PURPOSE OF THIS MODIFICATION IS TO PROVIDE ADDITIONAL FUNDING TO CLIN 0001 AS A RESULT OF A COST OVERRUN.",
+          "award_id": "W58RGZ26FA030",
+          "recipient": "DEFENSE SYSTEMS AND SOLUTIONS",
+          "amount": 1553933.0,
+          "agency": "Department of the Army",
+          "description": "UH-60L OBSOLESCENCE FEASIBILITY STUDY",
           "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-24T19:08:18.641309+00:00"
+      "source_collected_at": "2026-12-25T06:49:32.967754+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 35.5,
+      "score": 36.4,
       "status": "WATCH",
       "weight": 0.2,
       "available": true,
       "retained": false,
       "coverage": 86,
-      "current_14d_weekly_equivalent": 12.0,
-      "baseline_weekly_median": 6.5,
-      "anomaly_z": 0.65,
+      "current_14d_weekly_equivalent": 10.5,
+      "baseline_weekly_median": 5.75,
+      "anomaly_z": 0.75,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
         {
@@ -451,7 +454,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-21",
@@ -461,7 +464,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-21",
@@ -471,7 +474,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 2
+          "age": 3
         },
         {
           "date": "2026-12-15",
@@ -574,7 +577,7 @@
           "age": 14
         }
       ],
-      "source_collected_at": "2026-12-24T19:08:18.641309+00:00"
+      "source_collected_at": "2026-12-25T06:49:32.967754+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -653,7 +656,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-24T19:08:18.641309+00:00"
+      "source_collected_at": "2026-12-25T06:49:32.967754+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -686,15 +689,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-24T19:08:18.641309+00:00"
+      "source_collected_at": "2026-12-25T06:49:32.967754+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-23T08:03:00.120125+00:00",
-      "score": 19.5,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-24T00:15:13.889785+00:00",
       "score": 18.5,
@@ -988,6 +986,11 @@
     {
       "generated": "2026-12-24T19:08:18.641309+00:00",
       "score": 38.0,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-25T06:49:32.967754+00:00",
+      "score": 38.1,
       "status": "WATCH"
     }
   ],
