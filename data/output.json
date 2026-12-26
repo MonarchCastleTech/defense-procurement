@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-25T18:56:02.527950+00:00",
+    "generated": "2026-12-26T06:30:39.425586+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -26,7 +26,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 613,
+      "coverage": 603,
       "current_14d_weekly_equivalent": 56.0,
       "baseline_weekly_median": 42.0,
       "anomaly_z": 4.72,
@@ -234,7 +234,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/896091-2026"
         }
       ],
-      "source_collected_at": "2026-12-25T18:56:02.527950+00:00"
+      "source_collected_at": "2026-12-26T06:30:39.425586+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -245,8 +245,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 43,
-      "freshness_factor": 0.64,
+      "reporting_lag_days": 44,
+      "freshness_factor": 0.63,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -275,6 +275,15 @@
           "agency": "Department of the Air Force",
           "description": "F-16, POLAND AF BLOCK 52+ C/D AIRCRAFT CONFIGURATION RETROFIT TO THE VIPER PLUS (V4) CONFIGURATION WITH CHANGES THAT INCLUDE COUNTRY SPECIFIC UPGRADES.",
           "naics": "336411"
+        },
+        {
+          "date": "2026-09-25",
+          "award_id": "FA821326FB041",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 230019634.6,
+          "agency": "Department of the Air Force",
+          "description": "STOKER 4.0 WING KITS (BSU-104 AND BSU-106)",
+          "naics": "332993"
         },
         {
           "date": "2026-09-25",
@@ -404,24 +413,15 @@
         },
         {
           "date": "2026-09-25",
-          "award_id": "N0038326FFZ00",
-          "recipient": "RAYTHEON COMPANY",
-          "amount": 24535057.54,
-          "agency": "Department of the Navy",
-          "description": "CONTROLLER,ELECTRIC",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-25",
-          "award_id": "FA862126FB009",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 22166817.0,
+          "award_id": "FA821326FB041",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 27345530.2,
           "agency": "Department of the Air Force",
-          "description": "C-130J MAINTENANCE AND AIRCREW TRAINING SYSTEMS (MATS) IV",
-          "naics": "336413"
+          "description": "STOKER 4.0 WING KITS (BSU-104 AND BSU-106)",
+          "naics": "332993"
         }
       ],
-      "source_collected_at": "2026-12-25T18:56:02.527950+00:00"
+      "source_collected_at": "2026-12-26T06:30:39.425586+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -454,7 +454,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-12-21",
@@ -464,7 +464,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-12-21",
@@ -474,7 +474,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 3
+          "age": 4
         },
         {
           "date": "2026-12-15",
@@ -577,7 +577,7 @@
           "age": 15
         }
       ],
-      "source_collected_at": "2026-12-25T18:56:02.527950+00:00"
+      "source_collected_at": "2026-12-26T06:30:39.425586+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -656,7 +656,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-25T18:56:02.527950+00:00"
+      "source_collected_at": "2026-12-26T06:30:39.425586+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -689,15 +689,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-25T18:56:02.527950+00:00"
+      "source_collected_at": "2026-12-26T06:30:39.425586+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-24T10:19:16.194794+00:00",
-      "score": 18.5,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-24T22:41:44.982721+00:00",
       "score": 18.5,
@@ -990,6 +985,11 @@
     },
     {
       "generated": "2026-12-25T18:56:02.527950+00:00",
+      "score": 38.1,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-26T06:30:39.425586+00:00",
       "score": 38.1,
       "status": "WATCH"
     }
