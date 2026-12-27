@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-26T22:17:46.596714+00:00",
+    "generated": "2026-12-27T06:21:31.294012+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -119,18 +119,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/902245-2026"
         },
         {
-          "id": "894972-2026",
-          "date": "2026-12-23",
-          "title": "Estonia – Ammunition for firearms and warfare – 40mm, 23mm relvade ning 76mm, 40mm ja 23mm laskemoona ostmine koos elutsükli tagamisega",
-          "buyer": "Riigi Kaitseinvesteeringute Keskus",
-          "country": "EST",
-          "cpv": [
-            "35331000",
-            "35320000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/894972-2026"
-        },
-        {
           "id": "896489-2026",
           "date": "2026-12-23",
           "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
@@ -159,6 +147,18 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/897167-2026"
         },
         {
+          "id": "894972-2026",
+          "date": "2026-12-23",
+          "title": "Estonia – Ammunition for firearms and warfare – 40mm, 23mm relvade ning 76mm, 40mm ja 23mm laskemoona ostmine koos elutsükli tagamisega",
+          "buyer": "Riigi Kaitseinvesteeringute Keskus",
+          "country": "EST",
+          "cpv": [
+            "35331000",
+            "35320000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/894972-2026"
+        },
+        {
           "id": "894715-2026",
           "date": "2026-12-23",
           "title": "Germany – Military vehicles and associated parts – 6003120152-BAAINBw E2.3V TV153",
@@ -182,6 +182,28 @@
             "35420000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/894953-2026"
+        },
+        {
+          "id": "898492-2026",
+          "date": "2026-12-23",
+          "title": "Spain – Weapons, ammunition and associated parts – Suministro de tres bocas de fuego 155/52 y dos afustes polivalentes de 155 sobre pls",
+          "buyer": "Dirección General del INTA",
+          "country": "ESP",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/898492-2026"
+        },
+        {
+          "id": "897195-2026",
+          "date": "2026-12-23",
+          "title": "Finland – Weapons, ammunition and associated parts – 57 MM LAIVATYKIN HANKINTA",
+          "buyer": "Puolustusvoimien logistiikkalaitos",
+          "country": "FIN",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/897195-2026"
         },
         {
           "id": "897688-2026",
@@ -210,31 +232,9 @@
             "16000000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/895811-2026"
-        },
-        {
-          "id": "895914-2026",
-          "date": "2026-12-23",
-          "title": "Romania – Command, control, communication and computer systems – Furnizare cu instalare sistem integrat de comunicatii pentru nava maritima",
-          "buyer": "UM 02150 Bucuresti",
-          "country": "ROU",
-          "cpv": [
-            "35710000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/895914-2026"
-        },
-        {
-          "id": "896091-2026",
-          "date": "2026-12-23",
-          "title": "Italy – Military aircrafts – Procedura ristretta per la fornitura di un sistema aereo da trasporto regionale nell ambito del progetto di ampliamento della flotta aerea della Polizia di Stato",
-          "buyer": "MINISTERO DELL'INTERNO - DIPARTIMENTO P.S. - DIREZIONE CENTRALE DEI SERVIZI TECNICO-LOGISTICI E DELLA GESTIONE PATRIMONIALE",
-          "country": "ITA",
-          "cpv": [
-            "35610000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/896091-2026"
         }
       ],
-      "source_collected_at": "2026-12-26T22:17:46.596714+00:00"
+      "source_collected_at": "2026-12-27T06:21:31.294012+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -245,8 +245,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 44,
-      "freshness_factor": 0.63,
+      "reporting_lag_days": 45,
+      "freshness_factor": 0.62,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -421,7 +421,7 @@
           "naics": "332994"
         }
       ],
-      "source_collected_at": "2026-12-26T22:17:46.596714+00:00"
+      "source_collected_at": "2026-12-27T06:21:31.294012+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -577,7 +577,7 @@
           "age": 16
         }
       ],
-      "source_collected_at": "2026-12-26T22:17:46.596714+00:00"
+      "source_collected_at": "2026-12-27T06:21:31.294012+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -656,7 +656,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-26T22:17:46.596714+00:00"
+      "source_collected_at": "2026-12-27T06:21:31.294012+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -689,15 +689,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-26T22:17:46.596714+00:00"
+      "source_collected_at": "2026-12-27T06:21:31.294012+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-25T21:56:11.979883+00:00",
-      "score": 18.2,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-26T08:47:02.400458+00:00",
       "score": 17.9,
@@ -990,6 +985,11 @@
     },
     {
       "generated": "2026-12-26T22:17:46.596714+00:00",
+      "score": 38.1,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-27T06:21:31.294012+00:00",
       "score": 38.1,
       "status": "WATCH"
     }
