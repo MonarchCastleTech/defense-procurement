@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-27T22:35:22.030144+00:00",
+    "generated": "2026-12-28T07:15:47.776078+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 38.1,
-    "raw_score": 33.1,
+    "score": 34.2,
+    "raw_score": 29.2,
     "concurrence_bonus": 5.0,
     "status": "WATCH",
-    "headline": "Defense procurement acceleration pressure is watch at 38.1/100.",
+    "headline": "Defense procurement acceleration pressure is watch at 34.2/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
@@ -26,12 +26,57 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 603,
-      "current_14d_weekly_equivalent": 56.0,
-      "baseline_weekly_median": 42.0,
-      "anomaly_z": 4.72,
+      "coverage": 606,
+      "current_14d_weekly_equivalent": 54.0,
+      "baseline_weekly_median": 40.0,
+      "anomaly_z": 3.15,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "id": "903819-2026",
+          "date": "2026-12-28",
+          "title": "Portugal – Military vehicles and associated parts – GT-CT- 5026015073 - Aquisição de 02 (duas) Viaturas de Combate a Incêndios Florestais (VCIF)",
+          "buyer": "Estado Maior da Força Aérea",
+          "country": "PRT",
+          "cpv": [
+            "35400000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/903819-2026"
+        },
+        {
+          "id": "904295-2026",
+          "date": "2026-12-28",
+          "title": "Poland – Weapons, ammunition and associated parts – Zawarcie umowy ramowej na dostawę w latach 2027-2029 technicznych środków materiałowych, zestawów obsługowo – naprawczych, sprawdzianów i narzędzi specjalnych oraz zestawów konwersyjnych do nabojów UTM do broni strzeleckiej",
+          "buyer": "1 REGIONALNA BAZA LOGISTYCZNA",
+          "country": "POL",
+          "cpv": [
+            "35300000",
+            "35341000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/904295-2026"
+        },
+        {
+          "id": "904438-2026",
+          "date": "2026-12-28",
+          "title": "Spain – Radar – Suministro de repuestos e instalación de radar Modo-S en Málaga-2",
+          "buyer": "Dirección Económico-Financiera de ENAIRE",
+          "country": "ESP",
+          "cpv": [
+            "35722000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/904438-2026"
+        },
+        {
+          "id": "899975-2026",
+          "date": "2026-12-24",
+          "title": "Poland – Weapons, ammunition and associated parts – Provision of ammunition, accessories for service weapons and training equipment and provision of services for service weapons (compact 9x19 mm semi-automatic pistol)",
+          "buyer": "European Border and Coast Guard Agency (FRONTEX)",
+          "country": "POL",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/899975-2026"
+        },
         {
           "id": "903081-2026",
           "date": "2026-12-24",
@@ -56,17 +101,6 @@
             "16000000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/900047-2026"
-        },
-        {
-          "id": "899975-2026",
-          "date": "2026-12-24",
-          "title": "Poland – Weapons, ammunition and associated parts – Provision of ammunition, accessories for service weapons and training equipment and provision of services for service weapons (compact 9x19 mm semi-automatic pistol)",
-          "buyer": "European Border and Coast Guard Agency (FRONTEX)",
-          "country": "POL",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/899975-2026"
         },
         {
           "id": "901284-2026",
@@ -119,6 +153,18 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/902245-2026"
         },
         {
+          "id": "894972-2026",
+          "date": "2026-12-23",
+          "title": "Estonia – Ammunition for firearms and warfare – 40mm, 23mm relvade ning 76mm, 40mm ja 23mm laskemoona ostmine koos elutsükli tagamisega",
+          "buyer": "Riigi Kaitseinvesteeringute Keskus",
+          "country": "EST",
+          "cpv": [
+            "35331000",
+            "35320000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/894972-2026"
+        },
+        {
           "id": "896489-2026",
           "date": "2026-12-23",
           "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
@@ -145,18 +191,6 @@
             "16000000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/897167-2026"
-        },
-        {
-          "id": "894972-2026",
-          "date": "2026-12-23",
-          "title": "Estonia – Ammunition for firearms and warfare – 40mm, 23mm relvade ning 76mm, 40mm ja 23mm laskemoona ostmine koos elutsükli tagamisega",
-          "buyer": "Riigi Kaitseinvesteeringute Keskus",
-          "country": "EST",
-          "cpv": [
-            "35331000",
-            "35320000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/894972-2026"
         },
         {
           "id": "894715-2026",
@@ -193,48 +227,9 @@
             "35300000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/898492-2026"
-        },
-        {
-          "id": "897195-2026",
-          "date": "2026-12-23",
-          "title": "Finland – Weapons, ammunition and associated parts – 57 MM LAIVATYKIN HANKINTA",
-          "buyer": "Puolustusvoimien logistiikkalaitos",
-          "country": "FIN",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/897195-2026"
-        },
-        {
-          "id": "897688-2026",
-          "date": "2026-12-23",
-          "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
-          "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
-          "country": "GRC",
-          "cpv": [
-            "38651000",
-            "42997300",
-            "09331200",
-            "16000000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/897688-2026"
-        },
-        {
-          "id": "895811-2026",
-          "date": "2026-12-23",
-          "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
-          "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
-          "country": "GRC",
-          "cpv": [
-            "38651000",
-            "42997300",
-            "09331200",
-            "16000000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/895811-2026"
         }
       ],
-      "source_collected_at": "2026-12-27T22:35:22.030144+00:00"
+      "source_collected_at": "2026-12-28T07:15:47.776078+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -245,7 +240,7 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 45,
+      "reporting_lag_days": 46,
       "freshness_factor": 0.62,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
@@ -421,19 +416,19 @@
           "naics": "332994"
         }
       ],
-      "source_collected_at": "2026-12-27T22:35:22.030144+00:00"
+      "source_collected_at": "2026-12-28T07:15:47.776078+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 36.4,
+      "score": 31.6,
       "status": "WATCH",
       "weight": 0.2,
       "available": true,
       "retained": false,
       "coverage": 85,
       "current_14d_weekly_equivalent": 10.5,
-      "baseline_weekly_median": 5.75,
-      "anomaly_z": 0.75,
+      "baseline_weekly_median": 9.0,
+      "anomaly_z": 0.16,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
         {
@@ -577,19 +572,19 @@
           "age": 17
         }
       ],
-      "source_collected_at": "2026-12-27T22:35:22.030144+00:00"
+      "source_collected_at": "2026-12-28T07:15:47.776078+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
-      "score": 41.4,
-      "status": "WATCH",
+      "score": 21.7,
+      "status": "BASELINE",
       "weight": 0.15,
       "available": true,
       "retained": false,
       "coverage": 18,
-      "current_14d_weekly_equivalent": 3.5,
+      "current_14d_weekly_equivalent": 2.0,
       "baseline_weekly_median": 0.0,
-      "anomaly_z": 2.25,
+      "anomaly_z": 1.05,
       "method": "Defense Acquisition Regulations System publication velocity; rules weighted 1.5.",
       "evidence": [
         {
@@ -656,7 +651,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-27T22:35:22.030144+00:00"
+      "source_collected_at": "2026-12-28T07:15:47.776078+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -689,15 +684,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-27T22:35:22.030144+00:00"
+      "source_collected_at": "2026-12-28T07:15:47.776078+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-27T08:58:04.160403+00:00",
-      "score": 17.4,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-27T21:33:33.460214+00:00",
       "score": 17.4,
@@ -991,6 +981,11 @@
     {
       "generated": "2026-12-27T22:35:22.030144+00:00",
       "score": 38.1,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-28T07:15:47.776078+00:00",
+      "score": 34.2,
       "status": "WATCH"
     }
   ],
