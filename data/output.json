@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-28T22:53:17.748439+00:00",
+    "generated": "2026-12-29T07:35:01.516783+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -11,27 +11,51 @@
     "source_notes": []
   },
   "warning": {
-    "score": 34.2,
-    "raw_score": 29.2,
+    "score": 31.0,
+    "raw_score": 26.0,
     "concurrence_bonus": 5.0,
     "status": "WATCH",
-    "headline": "Defense procurement acceleration pressure is watch at 34.2/100.",
+    "headline": "Defense procurement acceleration pressure is watch at 31.0/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
     "eu_notices": {
       "key": "eu_notices",
-      "score": 50.5,
+      "score": 45.4,
       "status": "ELEVATED",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 606,
-      "current_14d_weekly_equivalent": 54.0,
-      "baseline_weekly_median": 40.0,
-      "anomaly_z": 3.15,
+      "coverage": 604,
+      "current_14d_weekly_equivalent": 53.0,
+      "baseline_weekly_median": 40.5,
+      "anomaly_z": 1.87,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "id": "907058-2026",
+          "date": "2026-12-29",
+          "title": "Latvia – Police equipment – Šaujamieroču piegāde Jelgavas pašvaldības policijas vajadzībām",
+          "buyer": "Jelgavas valstspilsētas pašvaldība",
+          "country": "LVA",
+          "cpv": [
+            "35200000",
+            "35320000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/907058-2026"
+        },
+        {
+          "id": "906833-2026",
+          "date": "2026-12-29",
+          "title": "Czechia – Flow-measuring equipment – Hydrometrická přístrojová technika",
+          "buyer": "Český hydrometeorologický ústav",
+          "country": "CZE",
+          "cpv": [
+            "38421000",
+            "35613000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/906833-2026"
+        },
         {
           "id": "903819-2026",
           "date": "2026-12-28",
@@ -202,34 +226,9 @@
             "35300000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/898492-2026"
-        },
-        {
-          "id": "895914-2026",
-          "date": "2026-12-23",
-          "title": "Romania – Command, control, communication and computer systems – Furnizare cu instalare sistem integrat de comunicatii pentru nava maritima",
-          "buyer": "UM 02150 Bucuresti",
-          "country": "ROU",
-          "cpv": [
-            "35710000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/895914-2026"
-        },
-        {
-          "id": "894953-2026",
-          "date": "2026-12-23",
-          "title": "Estonia – Various chemical products – Akulaadijate soetamine",
-          "buyer": "Riigi Kaitseinvesteeringute Keskus",
-          "country": "EST",
-          "cpv": [
-            "24960000",
-            "34352000",
-            "22450000",
-            "35420000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/894953-2026"
         }
       ],
-      "source_collected_at": "2026-12-28T22:53:17.748439+00:00"
+      "source_collected_at": "2026-12-29T07:35:01.516783+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -240,8 +239,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 46,
-      "freshness_factor": 0.62,
+      "reporting_lag_days": 47,
+      "freshness_factor": 0.61,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -260,24 +259,6 @@
           "amount": 0.0,
           "agency": "Department of the Air Force",
           "description": "USCG AVIATION TRAINING CENTER (ATC) GROUND SUPPORT EQUIPMENT (GSE) MAINTENANCE, MOBILE, AL",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-28",
-          "award_id": "FA863426F0060",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 2025386840.0,
-          "agency": "Department of the Air Force",
-          "description": "LOT 7/8 AIRCRAFT AND NON-RECURRING ENGINEERING",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-28",
-          "award_id": "FA863426F0060",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 2025386840.0,
-          "agency": "Department of the Air Force",
-          "description": "LOT 7/8 AIRCRAFT AND NON-RECURRING ENGINEERING",
           "naics": "336411"
         },
         {
@@ -345,15 +326,6 @@
         },
         {
           "date": "2026-09-28",
-          "award_id": "N0001926C1020",
-          "recipient": "TEXTRON AVIATION INC",
-          "amount": 18557556.24,
-          "agency": "Department of the Navy",
-          "description": "PROCUREMENT OF ONE (1) UC-12W+ AIRCRAFT AND INITIAL SPARES.",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-28",
           "award_id": "N0001926F1205",
           "recipient": "LOCKHEED MARTIN CORPORATION",
           "amount": 15490826.0,
@@ -369,15 +341,6 @@
           "agency": "Department of the Air Force",
           "description": "B-52H CARRIAGE EQUIP PRE-PROD AND PROD REPRESENTATIVE ASSETS",
           "naics": "332993"
-        },
-        {
-          "date": "2026-09-28",
-          "award_id": "W911SR25FA008",
-          "recipient": "GENTEX CORP",
-          "amount": 13657457.14,
-          "agency": "Department of the Army",
-          "description": "THE OBJECTIVE OF THIS CONTRACT IS TO PRODUCE JOINT SERVICE AIRCREW MASK JOINT STRIKE FIGHTER (JSAM JSF) SYSTEMS FOR LRIP AND FRP.",
-          "naics": "336413"
         },
         {
           "date": "2026-09-28",
@@ -414,21 +377,57 @@
           "agency": "Department of the Navy",
           "description": "SEE ATTACHMENT (1) PERFORMANCE WORK STATEMENT (PWS) FOR FULL DESCRIPTION.",
           "naics": "336413"
+        },
+        {
+          "date": "2026-09-28",
+          "award_id": "N6893624C0006",
+          "recipient": "SYSTEMS APPLICATION & TECHNOLOGIES INC",
+          "amount": 8144300.0,
+          "agency": "Department of the Navy",
+          "description": "TARGET OPERATIONS AND MAINTENANCE",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-09-28",
+          "award_id": "FA862119F6251",
+          "recipient": "CAE USA INC.",
+          "amount": 7945524.47,
+          "agency": "Department of the Air Force",
+          "description": "F16 STP",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-28",
+          "award_id": "W58RGZ25F0351",
+          "recipient": "DEFENSE SYSTEMS AND SOLUTIONS",
+          "amount": 6952504.0,
+          "agency": "Department of the Army",
+          "description": "USAF F-16 TCTO SUITE INTEGRATION",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-09-28",
+          "award_id": "SPRPA126CYA17",
+          "recipient": "THE ENTWISTLE COMPANY LLC",
+          "amount": 5533892.0,
+          "agency": "Defense Logistics Agency",
+          "description": "BUFFER CYL ASSY",
+          "naics": "336413"
         }
       ],
-      "source_collected_at": "2026-12-28T22:53:17.748439+00:00"
+      "source_collected_at": "2026-12-29T07:35:01.516783+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
-      "score": 31.6,
-      "status": "WATCH",
+      "score": 23.1,
+      "status": "BASELINE",
       "weight": 0.2,
       "available": true,
       "retained": false,
       "coverage": 85,
-      "current_14d_weekly_equivalent": 10.5,
-      "baseline_weekly_median": 9.0,
-      "anomaly_z": 0.16,
+      "current_14d_weekly_equivalent": 6.0,
+      "baseline_weekly_median": 15.0,
+      "anomaly_z": -0.49,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
         {
@@ -572,7 +571,7 @@
           "age": 18
         }
       ],
-      "source_collected_at": "2026-12-28T22:53:17.748439+00:00"
+      "source_collected_at": "2026-12-29T07:35:01.516783+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -651,7 +650,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-28T22:53:17.748439+00:00"
+      "source_collected_at": "2026-12-29T07:35:01.516783+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -684,15 +683,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-28T22:53:17.748439+00:00"
+      "source_collected_at": "2026-12-29T07:35:01.516783+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-28T08:19:08.147979+00:00",
-      "score": 17.4,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-28T20:29:11.678380+00:00",
       "score": 17.4,
@@ -986,6 +980,11 @@
     {
       "generated": "2026-12-28T22:53:17.748439+00:00",
       "score": 34.2,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-29T07:35:01.516783+00:00",
+      "score": 31.0,
       "status": "WATCH"
     }
   ],
