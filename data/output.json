@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-29T20:20:00.386814+00:00",
+    "generated": "2026-12-30T07:02:56.553168+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -26,12 +26,59 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 604,
-      "current_14d_weekly_equivalent": 53.0,
-      "baseline_weekly_median": 40.5,
+      "coverage": 602,
+      "current_14d_weekly_equivalent": 53.5,
+      "baseline_weekly_median": 41.0,
       "anomaly_z": 1.87,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "id": "909136-2026",
+          "date": "2026-12-30",
+          "title": "Romania – Cartridges – Acord cadru furnizare muniții de antrenament 5,56 mm",
+          "buyer": "Unitatea Militara 02655",
+          "country": "ROU",
+          "cpv": [
+            "35331500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/909136-2026"
+        },
+        {
+          "id": "908867-2026",
+          "date": "2026-12-30",
+          "title": "Romania – Electronic warfare systems and counter measures – Dispozitiv portabil de suprimare a emisiilor electromagnetice - ECM",
+          "buyer": "Ministerul Apararii Nationale - Unitatea Militara 01836",
+          "country": "ROU",
+          "cpv": [
+            "35730000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/908867-2026"
+        },
+        {
+          "id": "909803-2026",
+          "date": "2026-12-30",
+          "title": "Estonia – Various chemical products – Registreerimismärgid",
+          "buyer": "Riigi Kaitseinvesteeringute Keskus",
+          "country": "EST",
+          "cpv": [
+            "24960000",
+            "34352000",
+            "22450000",
+            "35420000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/909803-2026"
+        },
+        {
+          "id": "909448-2026",
+          "date": "2026-12-30",
+          "title": "Lithuania – Cartridges – 12,7 x 99 mm kalibro šoviniai",
+          "buyer": "Išteklių agentūra prie Lietuvos Respublikos vidaus reikalų ministerijos",
+          "country": "LTU",
+          "cpv": [
+            "35331500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/909448-2026"
+        },
         {
           "id": "907058-2026",
           "date": "2026-12-29",
@@ -91,17 +138,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/904438-2026"
         },
         {
-          "id": "899975-2026",
-          "date": "2026-12-24",
-          "title": "Poland – Weapons, ammunition and associated parts – Provision of ammunition, accessories for service weapons and training equipment and provision of services for service weapons (compact 9x19 mm semi-automatic pistol)",
-          "buyer": "European Border and Coast Guard Agency (FRONTEX)",
-          "country": "POL",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/899975-2026"
-        },
-        {
           "id": "903081-2026",
           "date": "2026-12-24",
           "title": "Lithuania – Weapons, ammunition and associated parts – Automatinių šautuvų G36KA4 ugnies ir garso slopintuvai",
@@ -125,6 +161,17 @@
             "16000000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/900047-2026"
+        },
+        {
+          "id": "899975-2026",
+          "date": "2026-12-24",
+          "title": "Poland – Weapons, ammunition and associated parts – Provision of ammunition, accessories for service weapons and training equipment and provision of services for service weapons (compact 9x19 mm semi-automatic pistol)",
+          "buyer": "European Border and Coast Guard Agency (FRONTEX)",
+          "country": "POL",
+          "cpv": [
+            "35300000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/899975-2026"
         },
         {
           "id": "901284-2026",
@@ -175,60 +222,9 @@
             "35722000"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/902245-2026"
-        },
-        {
-          "id": "894972-2026",
-          "date": "2026-12-23",
-          "title": "Estonia – Ammunition for firearms and warfare – 40mm, 23mm relvade ning 76mm, 40mm ja 23mm laskemoona ostmine koos elutsükli tagamisega",
-          "buyer": "Riigi Kaitseinvesteeringute Keskus",
-          "country": "EST",
-          "cpv": [
-            "35331000",
-            "35320000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/894972-2026"
-        },
-        {
-          "id": "896489-2026",
-          "date": "2026-12-23",
-          "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
-          "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
-          "country": "GRC",
-          "cpv": [
-            "38651000",
-            "42997300",
-            "09331200",
-            "16000000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/896489-2026"
-        },
-        {
-          "id": "897167-2026",
-          "date": "2026-12-23",
-          "title": "Greece – Cameras – Διακήρυξης Ηλεκτρονικού Διεθνούς Διαγωνισμού, με Ανοικτή Διαδικασία μέσω ΕΣΗΔΗΣ, προμήθειας εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά, βάσει τιμής ανά Τμήμα στο πλαίσιο υλοποίησης του έργου «Ερευνητική υποδομή Τμήματος Γεωγραφίας Πανεπιστημίου Αιγαίου» (Κωδικός ΟΠΣ 6038774)",
-          "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
-          "country": "GRC",
-          "cpv": [
-            "38651000",
-            "42997300",
-            "09331200",
-            "16000000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/897167-2026"
-        },
-        {
-          "id": "898492-2026",
-          "date": "2026-12-23",
-          "title": "Spain – Weapons, ammunition and associated parts – Suministro de tres bocas de fuego 155/52 y dos afustes polivalentes de 155 sobre pls",
-          "buyer": "Dirección General del INTA",
-          "country": "ESP",
-          "cpv": [
-            "35300000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/898492-2026"
         }
       ],
-      "source_collected_at": "2026-12-29T20:20:00.386814+00:00"
+      "source_collected_at": "2026-12-30T07:02:56.553168+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -239,8 +235,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 47,
-      "freshness_factor": 0.61,
+      "reporting_lag_days": 48,
+      "freshness_factor": 0.6,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -362,15 +358,6 @@
         },
         {
           "date": "2026-09-29",
-          "award_id": "FA822026FB007",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 11000088.0,
-          "agency": "Department of the Air Force",
-          "description": "ASSP CLS YEAR 1",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-29",
           "award_id": "FA862026FB125",
           "recipient": "BAE SYSTEMS INFORMATION AND ELECTRONIC SYSTEMS INTEGRATION INC.",
           "amount": 10665237.0,
@@ -413,9 +400,18 @@
           "agency": "Department of the Air Force",
           "description": "AFLCMC/WI",
           "naics": "336412"
+        },
+        {
+          "date": "2026-09-29",
+          "award_id": "N0001923F0412",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 6719126.65,
+          "agency": "Department of the Navy",
+          "description": "THE PURPOSE OF THIS MODIFICATION IS TO ESTABLISH THREE (3) NEW FY26 HARPOON DEPOT REPAIR CLINS 0301, 0302 AND 0303 FOR DEFECTIVE SEEKER REPAIRS AND DEFECTIVE SUSTAINER SECTION REPAIRS.",
+          "naics": "336412"
         }
       ],
-      "source_collected_at": "2026-12-29T20:20:00.386814+00:00"
+      "source_collected_at": "2026-12-30T07:02:56.553168+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -426,8 +422,8 @@
       "retained": false,
       "coverage": 85,
       "current_14d_weekly_equivalent": 6.0,
-      "baseline_weekly_median": 15.0,
-      "anomaly_z": -0.49,
+      "baseline_weekly_median": 10.75,
+      "anomaly_z": -0.41,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
         {
@@ -571,7 +567,7 @@
           "age": 19
         }
       ],
-      "source_collected_at": "2026-12-29T20:20:00.386814+00:00"
+      "source_collected_at": "2026-12-30T07:02:56.553168+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -650,7 +646,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-29T20:20:00.386814+00:00"
+      "source_collected_at": "2026-12-30T07:02:56.553168+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -683,15 +679,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-29T20:20:00.386814+00:00"
+      "source_collected_at": "2026-12-30T07:02:56.553168+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-29T07:52:05.239738+00:00",
-      "score": 17.4,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-29T20:48:49.975218+00:00",
       "score": 17.4,
@@ -984,6 +975,11 @@
     },
     {
       "generated": "2026-12-29T20:20:00.386814+00:00",
+      "score": 31.0,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-30T07:02:56.553168+00:00",
       "score": 31.0,
       "status": "WATCH"
     }
