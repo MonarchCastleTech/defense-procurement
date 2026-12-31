@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-31T07:07:06.435610+00:00",
+    "generated": "2026-12-31T20:05:43.470052+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -33,6 +33,17 @@
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
         {
+          "id": "910588-2026",
+          "date": "2026-12-31",
+          "title": "Spain – Bombs – Suministro de bombas BLU-111 C/B",
+          "buyer": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+          "country": "ESP",
+          "cpv": [
+            "35333100"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/910588-2026"
+        },
+        {
           "id": "911431-2026",
           "date": "2026-12-31",
           "title": "Poland – Electronic warfare systems and counter measures – Dostawa stacjonarnego urządzenia do detekcji i neutralizacji bezzałogowych statków powietrznych",
@@ -45,15 +56,15 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/911431-2026"
         },
         {
-          "id": "910588-2026",
+          "id": "912176-2026",
           "date": "2026-12-31",
-          "title": "Spain – Bombs – Suministro de bombas BLU-111 C/B",
+          "title": "Spain – Ammunition for firearms and warfare – Suministro de munición de calibre .338",
           "buyer": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
           "country": "ESP",
           "cpv": [
-            "35333100"
+            "35331000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/910588-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/912176-2026"
         },
         {
           "id": "912179-2026",
@@ -67,15 +78,18 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/912179-2026"
         },
         {
-          "id": "912176-2026",
+          "id": "912907-2026",
           "date": "2026-12-31",
-          "title": "Spain – Ammunition for firearms and warfare – Suministro de munición de calibre .338",
-          "buyer": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
-          "country": "ESP",
+          "title": "Poland – Military vehicles and associated parts – DOSTAWA POJAZDÓW WOJSKOWYCH DLA ŻW (QUAD I MOTOCYKL)",
+          "buyer": "ODDZIAŁ ZABEZPIECZENIA ŻANDARMERII WOJSKOWEJ",
+          "country": "POL",
           "cpv": [
-            "35331000"
+            "35400000",
+            "34113000",
+            "34113300",
+            "34410000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/912176-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/912907-2026"
         },
         {
           "id": "911457-2026",
@@ -133,20 +147,6 @@
             "35331500"
           ],
           "url": "https://ted.europa.eu/en/notice/-/detail/912309-2026"
-        },
-        {
-          "id": "912907-2026",
-          "date": "2026-12-31",
-          "title": "Poland – Military vehicles and associated parts – DOSTAWA POJAZDÓW WOJSKOWYCH DLA ŻW (QUAD I MOTOCYKL)",
-          "buyer": "ODDZIAŁ ZABEZPIECZENIA ŻANDARMERII WOJSKOWEJ",
-          "country": "POL",
-          "cpv": [
-            "35400000",
-            "34113000",
-            "34113300",
-            "34410000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/912907-2026"
         },
         {
           "id": "909136-2026",
@@ -220,7 +220,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/906833-2026"
         }
       ],
-      "source_collected_at": "2026-12-31T07:07:06.435610+00:00"
+      "source_collected_at": "2026-12-31T20:05:43.470052+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -254,160 +254,160 @@
           "naics": "336411"
         },
         {
-          "date": "2026-09-30",
-          "award_id": "W31P4Q26F0023",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 658636208.0,
-          "agency": "Department of the Army",
-          "description": "PRECISION STRIKE MISSILE (PRSM) INCREMENT 1 DELIVERY ORDER FOR FULL RATE PRODUCTION LOT 1, IN SUPPORT OF FISCAL YEAR 2026 REQUIREMENTS.",
-          "naics": "336413"
+          "date": "2026-10-01",
+          "award_id": "FA873023C0025",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 106954077.67,
+          "agency": "Department of the Air Force",
+          "description": "E-7A RAPID PROTOTYPING",
+          "naics": "336411"
         },
         {
-          "date": "2026-09-30",
-          "award_id": "FA865626FB004",
+          "date": "2026-10-01",
+          "award_id": "FA820527FB008",
           "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 345227060.0,
+          "amount": 52333866.0,
           "agency": "Department of the Air Force",
-          "description": "AGM-183A ARRW LOT 1 PROD PHASE, INCL. AUR, CONTAINERS, SPARES, PROG. MGMT., ENG., MANUFACTURING, QUALITY, SUST. SUPP., ICLS, PROD RESTART, ENG. SERVICES, AND OPTIONS FOR FLIGHT TEST MISSILES/SUPPORT, AND LOT 2.",
+          "description": "SERVICE TO COMPLETE MODERNIZATION AND HEAVY MAINTENANCE FOR THE F-22 ON THE FASTER II IDIQ",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-10-01",
+          "award_id": "FA863426CB001",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 8850000.0,
+          "agency": "Department of the Air Force",
+          "description": "F-15 ISRAEL AIRCRAFT PROGRAM",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-10-01",
+          "award_id": "FA863426CB001",
+          "recipient": "THE BOEING COMPANY",
+          "amount": 8850000.0,
+          "agency": "Department of the Air Force",
+          "description": "F-15 ISRAEL AIRCRAFT PROGRAM",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-10-01",
+          "award_id": "FA862914C2403",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 974016.78,
+          "agency": "Department of the Air Force",
+          "description": "COMBAT RESCUE HELICOPTER OPTION EXERCISE",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-10-01",
+          "award_id": "FA861122F0003",
+          "recipient": "LOCKHEED MARTIN CORPORATION",
+          "amount": 546845.0,
+          "agency": "Department of the Air Force",
+          "description": "F-22 PROGRAM - AGILE RELEASES FOR TEST EXECUTION, MODERNIZATION, INTEGRATION, AND SUSTAINMENT",
+          "naics": "336411"
+        },
+        {
+          "date": "2026-10-01",
+          "award_id": "FA248626FB001",
+          "recipient": "TORCH TECHNOLOGIES INC",
+          "amount": 411292.04,
+          "agency": "Department of the Air Force",
+          "description": "ADVANCED AIRBORNE THREAT TARGET CONTROL SYSTEM (AATTCS) SOFTWARE AND SYSTEMS ENGINEERING SUPPORT (SSES) SERVICES.",
           "naics": "332993"
         },
         {
-          "date": "2026-09-30",
-          "award_id": "N0002426C5462",
-          "recipient": "RAYTHEON COMPANY",
-          "amount": 171227210.0,
-          "agency": "Department of the Navy",
-          "description": "(END OF TEXT)",
-          "naics": "336414"
-        },
-        {
-          "date": "2026-09-30",
-          "award_id": "FA868926FB014",
-          "recipient": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.",
-          "amount": 159564280.0,
-          "agency": "Department of the Air Force",
-          "description": "BLOCK 1 AIRCRAFT RECONSTITUTION AND BLOCK 5 IME DEVELOPMENT.",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-30",
-          "award_id": "W58RGZ24C0021",
-          "recipient": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.",
-          "amount": 137730604.66,
-          "agency": "Department of the Army",
-          "description": "PRODUCTION READINESS TEST ASSETS (PRTA)",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-30",
-          "award_id": "W31P4Q23C0036",
-          "recipient": "RAYTHEON COMPANY",
-          "amount": 83610278.29,
-          "agency": "Department of the Army",
-          "description": "REQUIREMENT FOR PHASED ARRAY TRACKING RADAR TO INTERCEPT ON TARGET (PATRIOT) M903 LAUNCHING STATIONS AND GUIDANCE ENHANCED MISSILES (GEM-T).",
-          "naics": "336414"
-        },
-        {
-          "date": "2026-09-30",
-          "award_id": "N0017426C1009",
-          "recipient": "MSI-DEFENCE SYSTEMS US, LLC",
-          "amount": 61286504.0,
-          "agency": "Department of the Navy",
-          "description": "MK88 MOD4 GUN MOUNT (GM), MK48 MOD2 ELECTRO-OPTICAL SIGHT (EOS) AND ASSOCIATED SPARES",
+          "date": "2026-10-01",
+          "award_id": "SPE7L127F0029",
+          "recipient": "TORRENT PHOTONICS, LLC",
+          "amount": 360753.33,
+          "agency": "Defense Logistics Agency",
+          "description": "8512418937!TELESCOPE,ELBOW",
           "naics": "332994"
         },
         {
-          "date": "2026-09-30",
-          "award_id": "N0001926F0259",
-          "recipient": "RAYTHEON COMPANY",
-          "amount": 50988000.0,
-          "agency": "Department of the Navy",
-          "description": "THE PURPOSE OF THIS MODIFICATION IS TO FULLY FUND CLIN 0001",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-30",
-          "award_id": "N0001924F2566",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 50910315.96,
-          "agency": "Department of the Navy",
-          "description": "UCA DEFIN",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-30",
-          "award_id": "SPRTA123C0003",
-          "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-          "amount": 49528808.91,
+          "date": "2026-10-01",
+          "award_id": "SPE4A627F0108",
+          "recipient": "HORNET ACQUISITIONCO, LLC",
+          "amount": 327872.82,
           "agency": "Defense Logistics Agency",
-          "description": "AIRCRAFT ELEVONS   RUDDERS",
+          "description": "8512419411!FAN,TUBEAXIAL",
           "naics": "336413"
         },
         {
-          "date": "2026-09-30",
-          "award_id": "FA812426FB110",
-          "recipient": "ROLLS-ROYCE CORPORATION",
-          "amount": 48870276.84,
+          "date": "2026-10-01",
+          "award_id": "SPE8EF27P0015",
+          "recipient": "ETP PROCUREMENT LLC",
+          "amount": 259984.92,
+          "agency": "Defense Logistics Agency",
+          "description": "8512413347!ADAPTER,BOMB SKID",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-10-01",
+          "award_id": "SPE4AX27FN44T",
+          "recipient": "ASRC FEDERAL FACILITIES LOGISTICS LLC",
+          "amount": 251680.5,
+          "agency": "Defense Logistics Agency",
+          "description": "4573259966!STRAT CONT IST DIV V GA-AF",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-10-01",
+          "award_id": "FA868123FB001",
+          "recipient": "RAYTHEON COMPANY",
+          "amount": 209149.0,
           "agency": "Department of the Air Force",
-          "description": "QUICK ENGINE CHANGE ASSEMBLY (QECA) AND SPARE PGBS",
+          "description": "STORMBREAKER(R) (SDBII, GBU-53/B) SMALL DIAMETER BOMB INCREMENT II DELIVERY ORDER FOR PURCHASE OF LIFE OF TYPE BUYS (LTB) TO SUPPORT OBSOLESCENCE",
+          "naics": "332993"
+        },
+        {
+          "date": "2026-10-01",
+          "award_id": "SPE4AX27F0051",
+          "recipient": "3M COMPANY",
+          "amount": 201380.0,
+          "agency": "Defense Logistics Agency",
+          "description": "8512417923!FILTER,RESPIRATOR,A",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-10-01",
+          "award_id": "SPE8E727F0001",
+          "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+          "amount": 174404.4,
+          "agency": "Defense Logistics Agency",
+          "description": "8512416890!LIGHT SPECIAL PURPO",
+          "naics": "336413"
+        },
+        {
+          "date": "2026-10-01",
+          "award_id": "SPE4AX27F0078",
+          "recipient": "SIKORSKY AIRCRAFT CORPORATION",
+          "amount": 154457.28,
+          "agency": "Defense Logistics Agency",
+          "description": "8512419231!ANTI FLAP ASSY",
           "naics": "336412"
         },
         {
-          "date": "2026-09-30",
-          "award_id": "FA812426F0004",
-          "recipient": "RTX CORPORATION",
-          "amount": 48553677.81,
-          "agency": "Department of the Air Force",
-          "description": "F117 ESS FY26 TASK ORDER",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-30",
-          "award_id": "SPRTA126F0547",
-          "recipient": "GENERAL ELECTRIC COMPANY",
-          "amount": 47762021.56,
+          "date": "2026-10-01",
+          "award_id": "SPE8E727F0002",
+          "recipient": "TRIMAN INDUSTRIES INC",
+          "amount": 141224.0,
           "agency": "Defense Logistics Agency",
-          "description": "J85 COMPRESSOR ROTOR",
-          "naics": "336411"
+          "description": "8512416910!LIGHT,LANDING,AIRCRAFT",
+          "naics": "336413"
         },
         {
-          "date": "2026-09-30",
-          "award_id": "FA873918C5030",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 46467361.0,
+          "date": "2026-10-01",
+          "award_id": "FA865825FB001",
+          "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+          "amount": 125178.0,
           "agency": "Department of the Air Force",
-          "description": "UH-1N REPLACEMENT HELICOPTER",
-          "naics": "336411"
-        },
-        {
-          "date": "2026-09-30",
-          "award_id": "W31P4Q26F0023",
-          "recipient": "LOCKHEED MARTIN CORPORATION",
-          "amount": 43011168.0,
-          "agency": "Department of the Army",
-          "description": "PRECISION STRIKE MISSILE (PRSM) INCREMENT 1 DELIVERY ORDER FOR FULL RATE PRODUCTION LOT 1, IN SUPPORT OF FISCAL YEAR 2026 REQUIREMENTS.",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-30",
-          "award_id": "N0001926C1021",
-          "recipient": "THE BOEING COMPANY",
-          "amount": 42221075.0,
-          "agency": "Department of the Navy",
-          "description": "BOEING IRST FULL RATE PRODUCTION LOT 1 IN SUPPORT OF USN, NAVSUP, AND RAAF",
-          "naics": "336413"
-        },
-        {
-          "date": "2026-09-30",
-          "award_id": "FA862026FB144",
-          "recipient": "FLIGHTSAFETY DEFENSE CORPORATION",
-          "amount": 40200000.0,
-          "agency": "Department of the Air Force",
-          "description": "AFLCMC/WI",
-          "naics": "336413"
+          "description": "SERVICES CONTRACT TO PROVIDE THE FOLLOWING CLOUD BASED AND HYBRID CONNECTED IT SERVICES: OPERATION, MANAGEMENT, DEPLOYMENT, EXPANSION, CONTRACTION, SOFTWARE PURCHASING, LICENSE RENEWAL, PATCHING, SECURING, INFORMATION ASSURANCE, AND CONSULTATION.",
+          "naics": "332993"
         }
       ],
-      "source_collected_at": "2026-12-31T07:07:06.435610+00:00"
+      "source_collected_at": "2026-12-31T20:05:43.470052+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -430,7 +430,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 8
+          "age": 9
         },
         {
           "date": "2026-12-21",
@@ -440,7 +440,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 9
+          "age": 10
         },
         {
           "date": "2026-12-21",
@@ -450,7 +450,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 9
+          "age": 10
         },
         {
           "date": "2026-12-21",
@@ -460,7 +460,7 @@
             "munition"
           ],
           "weight": 3,
-          "age": 9
+          "age": 10
         },
         {
           "date": "2026-12-15",
@@ -470,7 +470,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 15
+          "age": 16
         },
         {
           "date": "2026-12-15",
@@ -480,7 +480,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 15
+          "age": 16
         },
         {
           "date": "2026-12-15",
@@ -490,7 +490,7 @@
             "procurement"
           ],
           "weight": 3,
-          "age": 15
+          "age": 16
         },
         {
           "date": "2026-12-11",
@@ -500,7 +500,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 19
+          "age": 20
         },
         {
           "date": "2026-12-10",
@@ -510,7 +510,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 20
+          "age": 21
         },
         {
           "date": "2026-12-10",
@@ -520,7 +520,7 @@
             "capability"
           ],
           "weight": 2,
-          "age": 20
+          "age": 21
         },
         {
           "date": "2026-12-10",
@@ -530,7 +530,7 @@
             "air-defence"
           ],
           "weight": 3,
-          "age": 20
+          "age": 21
         },
         {
           "date": "2026-12-10",
@@ -540,7 +540,7 @@
             "drone"
           ],
           "weight": 3,
-          "age": 20
+          "age": 21
         },
         {
           "date": "2026-12-10",
@@ -550,7 +550,7 @@
             "capabilities"
           ],
           "weight": 2,
-          "age": 20
+          "age": 21
         },
         {
           "date": "2026-12-10",
@@ -560,10 +560,10 @@
             "capability"
           ],
           "weight": 2,
-          "age": 20
+          "age": 21
         }
       ],
-      "source_collected_at": "2026-12-31T07:07:06.435610+00:00"
+      "source_collected_at": "2026-12-31T20:05:43.470052+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -642,7 +642,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-31T07:07:06.435610+00:00"
+      "source_collected_at": "2026-12-31T20:05:43.470052+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -675,15 +675,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-31T07:07:06.435610+00:00"
+      "source_collected_at": "2026-12-31T20:05:43.470052+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-12-01T02:58:08.182838+00:00",
-      "score": 17.7,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-12-02T03:22:24.816730+00:00",
       "score": 18.6,
@@ -976,6 +971,11 @@
     },
     {
       "generated": "2026-12-31T07:07:06.435610+00:00",
+      "score": 22.1,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-31T20:05:43.470052+00:00",
       "score": 22.1,
       "status": "BASELINE"
     }
