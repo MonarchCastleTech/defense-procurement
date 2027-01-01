@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "defense-procurement",
-    "generated": "2026-12-31T20:05:43.470052+00:00",
+    "generated": "2027-01-01T07:30:13.794875+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–90 days",
@@ -11,25 +11,25 @@
     "source_notes": []
   },
   "warning": {
-    "score": 22.1,
-    "raw_score": 22.1,
+    "score": 21.7,
+    "raw_score": 21.7,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Defense procurement acceleration pressure is baseline at 22.1/100.",
+    "headline": "Defense procurement acceleration pressure is baseline at 21.7/100.",
     "interpretation": "The index detects unusual procurement, policy, industrial-demand and input-cost pressure. It is a screening warning, not a conflict probability or contract forecast."
   },
   "components": {
     "eu_notices": {
       "key": "eu_notices",
-      "score": 31.7,
+      "score": 30.3,
       "status": "WATCH",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 608,
-      "current_14d_weekly_equivalent": 43.0,
-      "baseline_weekly_median": 41.5,
-      "anomaly_z": 0.18,
+      "coverage": 595,
+      "current_14d_weekly_equivalent": 35.5,
+      "baseline_weekly_median": 42.5,
+      "anomaly_z": -3.15,
       "method": "Defense CPV publication velocity over 14 days versus 12 prior weeks.",
       "evidence": [
         {
@@ -78,18 +78,28 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/912179-2026"
         },
         {
-          "id": "912907-2026",
+          "id": "912309-2026",
           "date": "2026-12-31",
-          "title": "Poland – Military vehicles and associated parts – DOSTAWA POJAZDÓW WOJSKOWYCH DLA ŻW (QUAD I MOTOCYKL)",
-          "buyer": "ODDZIAŁ ZABEZPIECZENIA ŻANDARMERII WOJSKOWEJ",
-          "country": "POL",
+          "title": "Slovenia – Ammunition – Naboji 9 x 19 mm",
+          "buyer": "MINISTRSTVO ZA OBRAMBO",
+          "country": "SVN",
           "cpv": [
-            "35400000",
-            "34113000",
-            "34113300",
-            "34410000"
+            "35330000",
+            "35331000",
+            "35331500"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/912907-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/912309-2026"
+        },
+        {
+          "id": "911340-2026",
+          "date": "2026-12-31",
+          "title": "Spain – Ammunition for firearms and warfare – Suministro de munición de calibre .338",
+          "buyer": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+          "country": "ESP",
+          "cpv": [
+            "35331000"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/911340-2026"
         },
         {
           "id": "911457-2026",
@@ -114,17 +124,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/911629-2026"
         },
         {
-          "id": "911340-2026",
-          "date": "2026-12-31",
-          "title": "Spain – Ammunition for firearms and warfare – Suministro de munición de calibre .338",
-          "buyer": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
-          "country": "ESP",
-          "cpv": [
-            "35331000"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/911340-2026"
-        },
-        {
           "id": "912759-2026",
           "date": "2026-12-31",
           "title": "Spain – Infantry fighting vehicles – Suministro vehículo de combate anfibio no tripulado (UXV)",
@@ -136,39 +135,18 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/912759-2026"
         },
         {
-          "id": "912309-2026",
+          "id": "912907-2026",
           "date": "2026-12-31",
-          "title": "Slovenia – Ammunition – Naboji 9 x 19 mm",
-          "buyer": "MINISTRSTVO ZA OBRAMBO",
-          "country": "SVN",
+          "title": "Poland – Military vehicles and associated parts – DOSTAWA POJAZDÓW WOJSKOWYCH DLA ŻW (QUAD I MOTOCYKL)",
+          "buyer": "ODDZIAŁ ZABEZPIECZENIA ŻANDARMERII WOJSKOWEJ",
+          "country": "POL",
           "cpv": [
-            "35330000",
-            "35331000",
-            "35331500"
+            "35400000",
+            "34113000",
+            "34113300",
+            "34410000"
           ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/912309-2026"
-        },
-        {
-          "id": "909136-2026",
-          "date": "2026-12-30",
-          "title": "Romania – Cartridges – Acord cadru furnizare muniții de antrenament 5,56 mm",
-          "buyer": "Unitatea Militara 02655",
-          "country": "ROU",
-          "cpv": [
-            "35331500"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/909136-2026"
-        },
-        {
-          "id": "909448-2026",
-          "date": "2026-12-30",
-          "title": "Lithuania – Cartridges – 12,7 x 99 mm kalibro šoviniai",
-          "buyer": "Išteklių agentūra prie Lietuvos Respublikos vidaus reikalų ministerijos",
-          "country": "LTU",
-          "cpv": [
-            "35331500"
-          ],
-          "url": "https://ted.europa.eu/en/notice/-/detail/909448-2026"
+          "url": "https://ted.europa.eu/en/notice/-/detail/912907-2026"
         },
         {
           "id": "909803-2026",
@@ -196,6 +174,28 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/908867-2026"
         },
         {
+          "id": "909136-2026",
+          "date": "2026-12-30",
+          "title": "Romania – Cartridges – Acord cadru furnizare muniții de antrenament 5,56 mm",
+          "buyer": "Unitatea Militara 02655",
+          "country": "ROU",
+          "cpv": [
+            "35331500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/909136-2026"
+        },
+        {
+          "id": "909448-2026",
+          "date": "2026-12-30",
+          "title": "Lithuania – Cartridges – 12,7 x 99 mm kalibro šoviniai",
+          "buyer": "Išteklių agentūra prie Lietuvos Respublikos vidaus reikalų ministerijos",
+          "country": "LTU",
+          "cpv": [
+            "35331500"
+          ],
+          "url": "https://ted.europa.eu/en/notice/-/detail/909448-2026"
+        },
+        {
           "id": "907058-2026",
           "date": "2026-12-29",
           "title": "Latvia – Police equipment – Šaujamieroču piegāde Jelgavas pašvaldības policijas vajadzībām",
@@ -220,7 +220,7 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/906833-2026"
         }
       ],
-      "source_collected_at": "2026-12-31T20:05:43.470052+00:00"
+      "source_collected_at": "2027-01-01T07:30:13.794875+00:00"
     },
     "us_awards": {
       "key": "us_awards",
@@ -231,8 +231,8 @@
       "retained": false,
       "coverage": 600,
       "latest_observation": "2026-11-12",
-      "reporting_lag_days": 49,
-      "freshness_factor": 0.59,
+      "reporting_lag_days": 50,
+      "freshness_factor": 0.58,
       "current_14d_weekly_equivalent": 0.0,
       "baseline_weekly_median": 0.0,
       "anomaly_z": 0.0,
@@ -407,7 +407,7 @@
           "naics": "332993"
         }
       ],
-      "source_collected_at": "2026-12-31T20:05:43.470052+00:00"
+      "source_collected_at": "2027-01-01T07:30:13.794875+00:00"
     },
     "nato_demand": {
       "key": "nato_demand",
@@ -418,8 +418,8 @@
       "retained": false,
       "coverage": 85,
       "current_14d_weekly_equivalent": 6.0,
-      "baseline_weekly_median": 9.25,
-      "anomaly_z": -0.28,
+      "baseline_weekly_median": 6.0,
+      "anomaly_z": 0.0,
       "method": "Official NATO capability, procurement and production title-language velocity.",
       "evidence": [
         {
@@ -563,7 +563,7 @@
           "age": 21
         }
       ],
-      "source_collected_at": "2026-12-31T20:05:43.470052+00:00"
+      "source_collected_at": "2027-01-01T07:30:13.794875+00:00"
     },
     "acquisition_policy": {
       "key": "acquisition_policy",
@@ -642,7 +642,7 @@
           "abstract": "On behalf of the U.S. Government, DoD is contemplating the renewal of Reciprocal Defense Procurement Agreement with the Ministry of Defence of the United Kingdom. DoD is requesting industry feedback regarding its experience in public defense procurements conducted by or on behalf of the United Kingdom Ministry of Defence or Armed Forces."
         }
       ],
-      "source_collected_at": "2026-12-31T20:05:43.470052+00:00"
+      "source_collected_at": "2027-01-01T07:30:13.794875+00:00"
     },
     "critical_materials": {
       "key": "critical_materials",
@@ -675,15 +675,10 @@
           "url": "https://fred.stlouisfed.org/series/PNICKUSDM"
         }
       ],
-      "source_collected_at": "2026-12-31T20:05:43.470052+00:00"
+      "source_collected_at": "2027-01-01T07:30:13.794875+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-12-02T03:22:24.816730+00:00",
-      "score": 18.6,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-12-03T08:04:34.229240+00:00",
       "score": 15.2,
@@ -977,6 +972,11 @@
     {
       "generated": "2026-12-31T20:05:43.470052+00:00",
       "score": 22.1,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2027-01-01T07:30:13.794875+00:00",
+      "score": 21.7,
       "status": "BASELINE"
     }
   ],
